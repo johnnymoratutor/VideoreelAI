@@ -1,0 +1,78 @@
+{
+  "$schema": "./brand.schema.json",
+  "version": "1.0.0",
+  "brand": {
+    "name": "FotoAprendizaje",
+    "tagline": "Aprende fotografía, creatividad e IA en movimiento",
+    "website": "fotoaprendizaje.com",
+    "handle": "@fotoaprendizaje"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspectRatio": "9:16"
+  },
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuidesInDev": false
+  },
+  "colors": {
+    "background": "#090D16",
+    "backgroundAlt": "#111A2E",
+    "surface": "rgba(17, 24, 39, 0.78)",
+    "surfaceBorder": "rgba(148, 163, 184, 0.24)",
+    "primary": "#38BDF8",
+    "secondary": "#6366F1",
+    "accent": "#F59E0B",
+    "textPrimary": "#F8FAFC",
+    "textSecondary": "#CBD5E1",
+    "badgeBg": "rgba(56, 189, 248, 0.16)",
+    "badgeText": "#7DD3FC",
+    "gradientFrom": "#090D16",
+    "gradientVia": "#13203A",
+    "gradientTo": "#1E1B4B"
+  },
+  "typography": {
+    "headingFamily": "\"Liberation Sans\", \"DejaVu Sans\", system-ui, -apple-system, sans-serif",
+    "bodyFamily": "\"Liberation Sans\", \"DejaVu Sans\", system-ui, -apple-system, sans-serif",
+    "monoFamily": "\"Liberation Mono\", \"DejaVu Sans Mono\", monospace",
+    "headingWeight": 800,
+    "bodyWeight": 500,
+    "titleSize": 84,
+    "subtitleSize": 42,
+    "bodySize": 36,
+    "captionSize": 48,
+    "letterSpacingHeading": -1.5,
+    "lineHeightBody": 1.32
+  },
+  "logo": {
+    "mode": "svg",
+    "assetPath": "brand/fotoaprendizaje-logo.svg",
+    "markText": "FotoAprendizaje",
+    "subLabel": "MOTION AI",
+    "position": "top-left",
+    "scale": 1,
+    "watermarkOpacity": 0.92,
+    "showApertureIcon": true
+  },
+  "animation": {
+    "preset": "cinematic",
+    "spring": {
+      "damping": 18,
+      "stiffness": 120,
+      "mass": 0.9
+    },
+    "transitionStyle": "slide",
+    "transitionDurationFrames": 15,
+    "cameraMotion": {
+      "enabled": true,
+      "zoomRange": 0.06,
+      "panPixels": 22
+    },
+    "speedMultiplier": 1
+  }
+}

@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# Build & caches
+dist/
+out/
+.cache/
+.remotion/
+*.log
+
+# Generated media outputs (keep folder structure, ignore large binaries)
+projects/**/*.mp4
+projects/**/*.mov
+projects/**/*.wav
+projects/**/*.mp3
+projects/**/*.png
+projects/**/*.jpg
+!public/**
+!assets/**
