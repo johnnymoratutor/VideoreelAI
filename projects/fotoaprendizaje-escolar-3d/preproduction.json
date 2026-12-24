@@ -1,0 +1,333 @@
+{
+  "version": "3.0.0",
+  "projectSlug": "fotoaprendizaje-escolar-3d",
+  "updatedAt": "2026-12-24T15:26:21.555Z",
+  "artDirectionSummary": "Pixar and Disney-inspired stylized 3D CGI feature film cinematography with 2.5D parallax compositing, volumetric sunbeams, and warm bokeh · Iluminación: Golden-hour sunlit school classroom and courtyard lighting with soft rim glow and warm lens flare",
+  "visualScript": [
+    {
+      "sceneId": "scene-01-el-recuerdo",
+      "order": 1,
+      "shotCode": "SH-01",
+      "shotType": "medium-close",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Estilo 3D Pixar: Lucas en uniforme escolar mira a la cámara y sonríe bajo rayos de sol dorados mientras la cámara realiza un dolly 3D lento.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "nostalgia",
+      "lightingMood": "golden-hour",
+      "renderMode": "full-bleed-cinema",
+      "environmentId": "env-aula-dorada",
+      "characterIds": [
+        "lucas-student"
+      ],
+      "wardrobeNotes": "Uniforme escolar azul marino + corbata dorada",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "light-leak",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-01: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "referencePlatePath": "school3d/scene1-boy.jpg",
+      "layeredPlate": {
+        "backgroundPath": "school3d/scene1-boy.jpg",
+        "lightDirection": "top-right"
+      },
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-02-la-experiencia",
+      "order": 2,
+      "shotCode": "SH-02",
+      "shotType": "wide",
+      "cameraAngle": "eye-level",
+      "framingRule": "rule-of-thirds-left",
+      "subjectAction": "Estilo 3D Pixar: Lucas, Sofía y Leo ríen juntos en el patio soleado del colegio disfrutando una sesión fotográfica con paralaje y destellos cálidos.",
+      "gazeDirection": "right",
+      "emotionalBeat": "joy",
+      "lightingMood": "golden-hour",
+      "renderMode": "full-bleed-cinema",
+      "environmentId": "env-patio-sesion",
+      "characterIds": [
+        "lucas-student"
+      ],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "whip-pan",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-02: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "referencePlatePath": "school3d/scene2-friends.jpg",
+      "layeredPlate": {
+        "backgroundPath": "school3d/scene2-friends.jpg",
+        "lightDirection": "right"
+      },
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-03-la-fotografia",
+      "order": 3,
+      "shotCode": "SH-03",
+      "shotType": "medium",
+      "cameraAngle": "over-shoulder",
+      "framingRule": "rule-of-thirds-right",
+      "subjectAction": "Estilo 3D Pixar: fotógrafo escolar enfocando a Sofía con cámara DSLR -> destello óptico y sonido de obturador -> revelación 3D del retrato impreso terminado.",
+      "gazeDirection": "left",
+      "emotionalBeat": "joy",
+      "lightingMood": "golden-hour",
+      "renderMode": "full-bleed-cinema",
+      "environmentId": "env-patio-sesion",
+      "characterIds": [],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "shutter-flash",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-03: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "referencePlatePath": "school3d/scene3-photographer.jpg",
+      "layeredPlate": {
+        "backgroundPath": "school3d/scene3-photographer.jpg",
+        "lightDirection": "right"
+      },
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-04-recuerdo-familiar",
+      "order": 4,
+      "shotCode": "SH-04",
+      "shotType": "close-up",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Estilo 3D Pixar: madre emocionada observando la fotografía impresa enmarcada de su hijo Lucas graduándose bajo luz dorada.",
+      "gazeDirection": "right",
+      "emotionalBeat": "nostalgia",
+      "lightingMood": "golden-hour",
+      "renderMode": "full-bleed-cinema",
+      "environmentId": "env-hogar-recuerdo",
+      "characterIds": [
+        "lucas-student"
+      ],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "light-leak",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-04: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "referencePlatePath": "school3d/scene4-family-grad.jpg",
+      "layeredPlate": {
+        "backgroundPath": "school3d/scene4-family-grad.jpg",
+        "lightDirection": "left"
+      },
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-05-cierre-cta",
+      "order": 5,
+      "shotCode": "SH-05",
+      "shotType": "collage",
+      "cameraAngle": "eye-level",
+      "framingRule": "rule-of-thirds-left",
+      "subjectAction": "Galería 3D flotante con las fotografías escolares de Lucas, Sofía y graduación junto al logotipo de FotoAprendizaje y llamada a la acción.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "call-to-action",
+      "lightingMood": "golden-hour",
+      "renderMode": "full-bleed-cinema",
+      "environmentId": "env-hogar-recuerdo",
+      "characterIds": [],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cut",
+      "audioLeadSec": 0,
+      "directorNotes": "Encuadre SH-05: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "referencePlatePath": "school3d/scene3b-sofia-portrait.jpg",
+      "layeredPlate": {
+        "backgroundPath": "school3d/scene3b-sofia-portrait.jpg",
+        "lightDirection": "left"
+      },
+      "captionSafeBottomPx": 355,
+      "approvalStatus": "approved"
+    }
+  ],
+  "characters": [
+    {
+      "id": "lucas-student",
+      "name": "Lucas",
+      "role": "Estudiante en uniforme escolar y graduación (3D Pixar)",
+      "representationMode": "photo-cutout",
+      "referenceImagePath": "school3d/scene1-boy.jpg",
+      "expressionAssetPaths": {},
+      "wardrobeByScene": {
+        "scene-01-el-recuerdo": "Uniforme escolar azul marino + corbata dorada"
+      },
+      "palette": {
+        "primary": "#1E3A5F",
+        "secondary": "#2C1E16",
+        "accent": "#F59E0B"
+      },
+      "personalityNotes": "8-year-old Latin American boy in navy school uniform vest, white shirt, gold tie",
+      "consistencyAnchors": [
+        "Tono de piel: #ECC1A1",
+        "Cabello (short): #2C1E16",
+        "Vestuario base: school-uniform"
+      ],
+      "directorNotes": "Revisar proporciones, paleta y vestuario antes de aprobar el personaje.",
+      "version": 1,
+      "status": "approved",
+      "approvedAt": "2026-12-24T15:24:17.454Z"
+    }
+  ],
+  "environments": [
+    {
+      "id": "env-aula-dorada",
+      "name": "Aula escolar en hora dorada",
+      "locationDescription": "Salón luminoso con pupitres de madera cálida, pizarra suave al fondo y rayos de sol entrando por ventanales altos.",
+      "timeOfDay": "Tarde cálida · Hora dorada",
+      "lightingMood": "golden-hour",
+      "lightDirection": "top-right",
+      "palette": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#FDE68A",
+        "atmosphere": "#FEF3C7"
+      },
+      "depthLayers": {
+        "backgroundPath": "school3d/scene1-boy.jpg"
+      },
+      "directorNotes": "Mantener polvo volumétrico sutil y bokeh cremoso detrás del rostro.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T15:24:17.454Z"
+    },
+    {
+      "id": "env-patio-sesion",
+      "name": "Patio escolar y set fotográfico",
+      "locationDescription": "Patio exterior arbolado con guirnaldas de luz suave, set fotográfico portátil y reflejo cálido en césped.",
+      "timeOfDay": "Atardecer suave",
+      "lightingMood": "golden-hour",
+      "lightDirection": "right",
+      "palette": {
+        "key": "#F59E0B",
+        "shadow": "#1E293B",
+        "accent": "#14B8A6",
+        "atmosphere": "#FFFBEB"
+      },
+      "depthLayers": {
+        "backgroundPath": "school3d/scene2-friends.jpg"
+      },
+      "directorNotes": "Conservar continuidad de uniformes azul marino y luz rasante dorada.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T15:24:17.454Z"
+    },
+    {
+      "id": "env-hogar-recuerdo",
+      "name": "Sala familiar emotiva",
+      "locationDescription": "Interior acogedor con lámpara cálida, estantería de recuerdos en bokeh y foco en el retrato impreso enmarcado.",
+      "timeOfDay": "Interior cálido de tarde",
+      "lightingMood": "warm-interior",
+      "lightDirection": "left",
+      "palette": {
+        "key": "#D97706",
+        "shadow": "#1A120E",
+        "accent": "#FCD34D",
+        "atmosphere": "#FEF3C7"
+      },
+      "depthLayers": {
+        "backgroundPath": "school3d/scene4-family-grad.jpg"
+      },
+      "directorNotes": "Subir intimidad visual con profundidad de campo baja y luz suave en el rostro.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T15:24:17.454Z"
+    }
+  ],
+  "colorScript": [
+    {
+      "sceneId": "scene-01-el-recuerdo",
+      "order": 1,
+      "shotCode": "SH-01",
+      "emotionalBeat": "nostalgia",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-02-la-experiencia",
+      "order": 2,
+      "shotCode": "SH-02",
+      "emotionalBeat": "joy",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-03-la-fotografia",
+      "order": 3,
+      "shotCode": "SH-03",
+      "emotionalBeat": "joy",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-04-recuerdo-familiar",
+      "order": 4,
+      "shotCode": "SH-04",
+      "emotionalBeat": "nostalgia",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-05-cierre-cta",
+      "order": 5,
+      "shotCode": "SH-05",
+      "emotionalBeat": "call-to-action",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    }
+  ],
+  "gate": {
+    "visualScriptApproved": true,
+    "charactersApproved": true,
+    "environmentsApproved": true,
+    "storyboardApproved": true,
+    "animaticApproved": true,
+    "approvedBy": "Director Artístico",
+    "approvedAt": "2026-12-24T15:24:17.454Z",
+    "lastAnimaticPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/fotoaprendizaje-escolar-3d-animatic-540x960.mp4",
+    "lastAnimaticGeneratedAt": "2026-12-24T15:26:21.555Z",
+    "notes": "Pendiente revisión de dirección artística y animatic antes del render HD 1080×1920."
+  }
+}

@@ -1,0 +1,921 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-fotoaprendizaje-escolar-3d",
+    "slug": "fotoaprendizaje-escolar-3d",
+    "title": "FotoAprendizaje · Fotografía Escolar 3D — Recuerdos para toda la vida",
+    "topic": "Video promocional 3D estilo Pixar/Disney de fotografía escolar",
+    "objective": "Transmitir a los padres la importancia de conservar los recuerdos escolares con estética 3D cinematográfica y voz masculina cálida",
+    "audience": "Padres, madres y familias con hijos en etapa escolar",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "cinematic-documentary",
+    "narrativeTone": "inspirador",
+    "language": "es",
+    "targetDurationSec": 35,
+    "totalDurationSec": 39.13,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-23T23:55:00.000Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · EL RECUERDO] Los años escolares pasan volando. Cada mañana y cada sonrisa crecen más rápido de lo que imaginamos.\n[Escena 2 · LA EXPERIENCIA] Pero hay momentos en el colegio, entre amigos y risas, que merecen quedarse guardados para siempre.\n[Escena 3 · LA FOTOGRAFÍA] Cuidamos la luz, el gesto y cada detalle para transformar una sonrisa natural en un retrato inolvidable.\n[Escena 4 · EL RECUERDO FAMILIAR] Con el paso del tiempo, una fotografía impresa se convierte en el tesoro más valioso de toda la familia.\n[Escena 5 · FOTOAPRENDIZAJE ESCOLAR] Creamos recuerdos que duran toda la vida. FotoAprendizaje. Tu historia también merece ser fotografiada.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Pixar and Disney-inspired stylized 3D CGI feature film cinematography with 2.5D parallax compositing, volumetric sunbeams, and warm bokeh",
+    "lighting": "Golden-hour sunlit school classroom and courtyard lighting with soft rim glow and warm lens flare",
+    "colorMood": "Warm amber gold, rich espresso shadows, creamy portrait ivory, and classic navy school uniforms",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#14B8A6",
+    "promptPrefix": "Pixar and Disney-inspired 3D CGI animated film still, 9:16 vertical,",
+    "promptSuffix": "subsurface scattering, golden hour sunbeams, shallow depth of field",
+    "negativePrompt": "flat 2D clip art, harsh lighting, watermark, distorted text"
+  },
+  "characters": [
+    {
+      "id": "lucas-student",
+      "name": "Lucas",
+      "role": "Estudiante en uniforme escolar y graduación (3D Pixar)",
+      "appearancePrompt": "8-year-old Latin American boy in navy school uniform vest, white shirt, gold tie",
+      "referenceImagePath": "school3d/scene1-boy.jpg",
+      "svgTraits": {
+        "skinTone": "#ECC1A1",
+        "hairColor": "#2C1E16",
+        "shirtColor": "#1E3A5F",
+        "accentColor": "#F59E0B",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "child",
+        "hairStyle": "short",
+        "outfit": "school-uniform",
+        "tieColor": "#B45309",
+        "cheekBlush": true
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "plate-3d-boy",
+        "name": "Placa 3D Lucas (Escena 1)",
+        "kind": "local-image",
+        "description": "Render 3D estilizado de Lucas en aula soleada.",
+        "assetPath": "school3d/scene1-boy.jpg"
+      },
+      {
+        "id": "plate-3d-friends",
+        "name": "Placa 3D Sesión Escolar (Escena 2)",
+        "kind": "local-image",
+        "description": "Render 3D de Lucas, Sofía y Leo en el patio escolar.",
+        "assetPath": "school3d/scene2-friends.jpg"
+      },
+      {
+        "id": "plate-3d-photographer",
+        "name": "Placa 3D Fotógrafo y Sofía (Escena 3 Acto 1)",
+        "kind": "local-image",
+        "description": "Fotógrafo escolar encuadrando a Sofía con cámara DSLR.",
+        "assetPath": "school3d/scene3-photographer.jpg"
+      },
+      {
+        "id": "plate-3d-sofia-print",
+        "name": "Placa 3D Retrato Terminado Sofía (Escena 3 Acto 2)",
+        "kind": "local-image",
+        "description": "Retrato escolar terminado de Sofía para revelación en marco 3D.",
+        "assetPath": "school3d/scene3b-sofia-portrait.jpg"
+      },
+      {
+        "id": "plate-3d-family",
+        "name": "Placa 3D Madre con Foto Graduación (Escena 4)",
+        "kind": "local-image",
+        "description": "Madre observando emocionada el retrato enmarcado de Lucas graduándose.",
+        "assetPath": "school3d/scene4-family-grad.jpg"
+      },
+      {
+        "id": "plate-3d-lucas-grad",
+        "name": "Placa 3D Retrato Graduación Lucas (Escena 5)",
+        "kind": "local-image",
+        "description": "Retrato de graduación de Lucas para el collage 3D final.",
+        "assetPath": "school3d/lucas-grad-print.jpg"
+      }
+    ],
+    "backgrounds": [],
+    "graphics": []
+  },
+  "audio": {
+    "narrationMode": "imported",
+    "narrationFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/narration-male-master.wav",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/background-music-3d.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.6,
+    "sfxVolume": 0.55,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -4,
+    "duckingDb": -10,
+    "speakingRateWpm": 170,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-el-recuerdo",
+      "order": 1,
+      "template": "image_spotlight",
+      "durationSec": 8.61,
+      "durationFrames": 258,
+      "visualDescription": "Estilo 3D Pixar: Lucas en uniforme escolar mira a la cámara y sonríe bajo rayos de sol dorados mientras la cámara realiza un dolly 3D lento.",
+      "badge": "EL RECUERDO",
+      "headline": "«Los años escolares pasan volando…»",
+      "subheadline": "Cada sonrisa guarda una etapa irrepetible.",
+      "highlightWords": [
+        "años",
+        "escolares",
+        "volando"
+      ],
+      "narration": {
+        "text": "Los años escolares pasan volando. Cada mañana y cada sonrisa crecen más rápido de lo que imaginamos.",
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/scene-01-el-recuerdo-male.mp3",
+        "wordTimestamps": [
+          {
+            "word": "Los",
+            "startSec": 0.381,
+            "endSec": 0.625
+          },
+          {
+            "word": "años",
+            "startSec": 0.638,
+            "endSec": 0.92
+          },
+          {
+            "word": "escolares",
+            "startSec": 0.932,
+            "endSec": 1.534
+          },
+          {
+            "word": "pasan",
+            "startSec": 1.548,
+            "endSec": 1.907
+          },
+          {
+            "word": "volando",
+            "startSec": 1.919,
+            "endSec": 2.432
+          },
+          {
+            "word": "Cada",
+            "startSec": 3.318,
+            "endSec": 3.562
+          },
+          {
+            "word": "mañana",
+            "startSec": 3.574,
+            "endSec": 4.023
+          },
+          {
+            "word": "y",
+            "startSec": 4.036,
+            "endSec": 4.113
+          },
+          {
+            "word": "cada",
+            "startSec": 4.125,
+            "endSec": 4.407
+          },
+          {
+            "word": "sonrisa",
+            "startSec": 4.42,
+            "endSec": 4.971
+          },
+          {
+            "word": "crecen",
+            "startSec": 4.984,
+            "endSec": 5.381
+          },
+          {
+            "word": "más",
+            "startSec": 5.394,
+            "endSec": 5.638
+          },
+          {
+            "word": "rápido",
+            "startSec": 5.651,
+            "endSec": 6.023
+          },
+          {
+            "word": "de",
+            "startSec": 6.035,
+            "endSec": 6.138
+          },
+          {
+            "word": "lo",
+            "startSec": 6.151,
+            "endSec": 6.254
+          },
+          {
+            "word": "que",
+            "startSec": 6.266,
+            "endSec": 6.369
+          },
+          {
+            "word": "imaginamos",
+            "startSec": 6.381,
+            "endSec": 7.227
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-3d-1",
+          "kind": "local-image",
+          "label": "Estilo 3D Pixar: Lucas en uniforme escolar mira a la cámara y sonríe bajo rayos de sol dorados mientras la cámara realiza un dolly 3D lento.",
+          "preset": "school3d-boy",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l3d-1-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l3d-1-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "cinematicFade",
+        "exit": "fadeOut",
+        "speed": 0.92
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.72,
+        "focusX": 0.5,
+        "focusY": 0.42
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 15,
+        "sfx": "none"
+      },
+      "sfxCues": [],
+      "spotlight": {
+        "caption": "Cada sonrisa guarda una etapa irrepetible.",
+        "cameraSettings": "85mm · f/1.8 · 3D CINEMA",
+        "focusLabel": "AF-C · SONRISA",
+        "showRuleOfThirds": false,
+        "visualPreset": "school3d-boy"
+      }
+    },
+    {
+      "id": "scene-02-la-experiencia",
+      "order": 2,
+      "template": "image_spotlight",
+      "durationSec": 7.48,
+      "durationFrames": 224,
+      "visualDescription": "Estilo 3D Pixar: Lucas, Sofía y Leo ríen juntos en el patio soleado del colegio disfrutando una sesión fotográfica con paralaje y destellos cálidos.",
+      "badge": "LA EXPERIENCIA",
+      "headline": "«Pero hay momentos que merecen quedarse para siempre»",
+      "subheadline": "Amistad, alegría y recuerdos reales en el colegio.",
+      "highlightWords": [
+        "momentos",
+        "siempre"
+      ],
+      "narration": {
+        "text": "Pero hay momentos en el colegio, entre amigos y risas, que merecen quedarse guardados para siempre.",
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/scene-02-la-experiencia-male.mp3",
+        "wordTimestamps": [
+          {
+            "word": "Pero",
+            "startSec": 0.381,
+            "endSec": 0.637
+          },
+          {
+            "word": "hay",
+            "startSec": 0.65,
+            "endSec": 0.753
+          },
+          {
+            "word": "momentos",
+            "startSec": 0.766,
+            "endSec": 1.279
+          },
+          {
+            "word": "en",
+            "startSec": 1.291,
+            "endSec": 1.381
+          },
+          {
+            "word": "el",
+            "startSec": 1.394,
+            "endSec": 1.497
+          },
+          {
+            "word": "colegio",
+            "startSec": 1.509,
+            "endSec": 2.022
+          },
+          {
+            "word": "entre",
+            "startSec": 2.253,
+            "endSec": 2.548
+          },
+          {
+            "word": "amigos",
+            "startSec": 2.56,
+            "endSec": 2.983
+          },
+          {
+            "word": "y",
+            "startSec": 2.996,
+            "endSec": 3.06
+          },
+          {
+            "word": "risas",
+            "startSec": 3.073,
+            "endSec": 3.547
+          },
+          {
+            "word": "que",
+            "startSec": 3.778,
+            "endSec": 3.893
+          },
+          {
+            "word": "merecen",
+            "startSec": 3.906,
+            "endSec": 4.342
+          },
+          {
+            "word": "quedarse",
+            "startSec": 4.355,
+            "endSec": 4.804
+          },
+          {
+            "word": "guardados",
+            "startSec": 4.816,
+            "endSec": 5.38
+          },
+          {
+            "word": "para",
+            "startSec": 5.393,
+            "endSec": 5.598
+          },
+          {
+            "word": "siempre",
+            "startSec": 5.611,
+            "endSec": 6.111
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-3d-2",
+          "kind": "local-image",
+          "label": "Estilo 3D Pixar: Lucas, Sofía y Leo ríen juntos en el patio soleado del colegio disfrutando una sesión fotográfica con paralaje y destellos cálidos.",
+          "preset": "school3d-friends",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l3d-2-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l3d-2-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "parallaxRise",
+        "exit": "fadeOut",
+        "speed": 0.92
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.52,
+        "focusX": 0.5,
+        "focusY": 0.46
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 15,
+        "sfx": "whoosh"
+      },
+      "sfxCues": [],
+      "spotlight": {
+        "caption": "Amistad, alegría y recuerdos reales en el colegio.",
+        "cameraSettings": "85mm · f/1.8 · 3D CINEMA",
+        "focusLabel": "AF-C · SONRISA",
+        "showRuleOfThirds": false,
+        "visualPreset": "school3d-friends"
+      }
+    },
+    {
+      "id": "scene-03-la-fotografia",
+      "order": 3,
+      "template": "image_spotlight",
+      "durationSec": 7.89,
+      "durationFrames": 237,
+      "visualDescription": "Estilo 3D Pixar: fotógrafo escolar enfocando a Sofía con cámara DSLR -> destello óptico y sonido de obturador -> revelación 3D del retrato impreso terminado.",
+      "badge": "LA FOTOGRAFÍA",
+      "headline": "De la sonrisa real al retrato terminado",
+      "subheadline": "Cuidado profesional en cada toma escolar.",
+      "highlightWords": [
+        "sonrisa",
+        "retrato",
+        "terminado"
+      ],
+      "narration": {
+        "text": "Cuidamos la luz, el gesto y cada detalle para transformar una sonrisa natural en un retrato inolvidable.",
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/scene-03-la-fotografia-male.mp3",
+        "wordTimestamps": [
+          {
+            "word": "Cuidamos",
+            "startSec": 0.381,
+            "endSec": 0.907
+          },
+          {
+            "word": "la",
+            "startSec": 0.92,
+            "endSec": 0.997
+          },
+          {
+            "word": "luz",
+            "startSec": 1.009,
+            "endSec": 1.342
+          },
+          {
+            "word": "el",
+            "startSec": 1.612,
+            "endSec": 1.753
+          },
+          {
+            "word": "gesto",
+            "startSec": 1.766,
+            "endSec": 2.099
+          },
+          {
+            "word": "y",
+            "startSec": 2.112,
+            "endSec": 2.176
+          },
+          {
+            "word": "cada",
+            "startSec": 2.189,
+            "endSec": 2.433
+          },
+          {
+            "word": "detalle",
+            "startSec": 2.445,
+            "endSec": 2.919
+          },
+          {
+            "word": "para",
+            "startSec": 2.932,
+            "endSec": 3.176
+          },
+          {
+            "word": "transformar",
+            "startSec": 3.188,
+            "endSec": 3.816
+          },
+          {
+            "word": "una",
+            "startSec": 3.829,
+            "endSec": 3.996
+          },
+          {
+            "word": "sonrisa",
+            "startSec": 4.009,
+            "endSec": 4.535
+          },
+          {
+            "word": "natural",
+            "startSec": 4.547,
+            "endSec": 5.034
+          },
+          {
+            "word": "en",
+            "startSec": 5.047,
+            "endSec": 5.162
+          },
+          {
+            "word": "un",
+            "startSec": 5.175,
+            "endSec": 5.303
+          },
+          {
+            "word": "retrato",
+            "startSec": 5.316,
+            "endSec": 5.765
+          },
+          {
+            "word": "inolvidable",
+            "startSec": 5.778,
+            "endSec": 6.509
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-3d-3",
+          "kind": "local-image",
+          "label": "Estilo 3D Pixar: fotógrafo escolar enfocando a Sofía con cámara DSLR -> destello óptico y sonido de obturador -> revelación 3D del retrato impreso terminado.",
+          "preset": "school3d-shutter",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l3d-3-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l3d-3-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "irisReveal",
+        "exit": "fadeOut",
+        "speed": 0.92
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.5,
+        "focusX": 0.55,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 15,
+        "sfx": "none"
+      },
+      "sfxCues": [
+        {
+          "atSec": 3.63,
+          "type": "shutter",
+          "volume": 0.55
+        }
+      ],
+      "spotlight": {
+        "caption": "Cuidado profesional en cada toma escolar.",
+        "cameraSettings": "85mm · f/1.8 · 3D CINEMA",
+        "focusLabel": "AF-C · SONRISA",
+        "showRuleOfThirds": false,
+        "visualPreset": "school3d-shutter"
+      }
+    },
+    {
+      "id": "scene-04-recuerdo-familiar",
+      "order": 4,
+      "template": "image_spotlight",
+      "durationSec": 7.84,
+      "durationFrames": 235,
+      "visualDescription": "Estilo 3D Pixar: madre emocionada observando la fotografía impresa enmarcada de su hijo Lucas graduándose bajo luz dorada.",
+      "badge": "EL RECUERDO FAMILIAR",
+      "headline": "«Una fotografía puede convertirse en un tesoro familiar»",
+      "subheadline": "Emoción que trasciende generaciones.",
+      "highlightWords": [
+        "fotografía",
+        "tesoro",
+        "familiar"
+      ],
+      "narration": {
+        "text": "Con el paso del tiempo, una fotografía impresa se convierte en el tesoro más valioso de toda la familia.",
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/scene-04-recuerdo-familiar-male.mp3",
+        "wordTimestamps": [
+          {
+            "word": "Con",
+            "startSec": 0.381,
+            "endSec": 0.56
+          },
+          {
+            "word": "el",
+            "startSec": 0.574,
+            "endSec": 0.702
+          },
+          {
+            "word": "paso",
+            "startSec": 0.715,
+            "endSec": 0.997
+          },
+          {
+            "word": "del",
+            "startSec": 1.009,
+            "endSec": 1.188
+          },
+          {
+            "word": "tiempo",
+            "startSec": 1.202,
+            "endSec": 1.638
+          },
+          {
+            "word": "una",
+            "startSec": 1.984,
+            "endSec": 2.163
+          },
+          {
+            "word": "fotografía",
+            "startSec": 2.176,
+            "endSec": 2.804
+          },
+          {
+            "word": "impresa",
+            "startSec": 2.817,
+            "endSec": 3.253
+          },
+          {
+            "word": "se",
+            "startSec": 3.265,
+            "endSec": 3.406
+          },
+          {
+            "word": "convierte",
+            "startSec": 3.419,
+            "endSec": 3.919
+          },
+          {
+            "word": "en",
+            "startSec": 3.932,
+            "endSec": 4.022
+          },
+          {
+            "word": "el",
+            "startSec": 4.034,
+            "endSec": 4.162
+          },
+          {
+            "word": "tesoro",
+            "startSec": 4.175,
+            "endSec": 4.572
+          },
+          {
+            "word": "más",
+            "startSec": 4.586,
+            "endSec": 4.855
+          },
+          {
+            "word": "valioso",
+            "startSec": 4.868,
+            "endSec": 5.304
+          },
+          {
+            "word": "de",
+            "startSec": 5.316,
+            "endSec": 5.444
+          },
+          {
+            "word": "toda",
+            "startSec": 5.457,
+            "endSec": 5.765
+          },
+          {
+            "word": "la",
+            "startSec": 5.778,
+            "endSec": 5.881
+          },
+          {
+            "word": "familia",
+            "startSec": 5.893,
+            "endSec": 6.457
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-3d-4",
+          "kind": "local-image",
+          "label": "Estilo 3D Pixar: madre emocionada observando la fotografía impresa enmarcada de su hijo Lucas graduándose bajo luz dorada.",
+          "preset": "school3d-family",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l3d-4-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l3d-4-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "cinematicFade",
+        "exit": "zoomOutFade",
+        "speed": 0.92
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.65,
+        "focusX": 0.58,
+        "focusY": 0.52
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 15,
+        "sfx": "none"
+      },
+      "sfxCues": [],
+      "spotlight": {
+        "caption": "Emoción que trasciende generaciones.",
+        "cameraSettings": "85mm · f/1.8 · 3D CINEMA",
+        "focusLabel": "AF-C · SONRISA",
+        "showRuleOfThirds": false,
+        "visualPreset": "school3d-family"
+      }
+    },
+    {
+      "id": "scene-05-cierre-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 9.35,
+      "durationFrames": 280,
+      "visualDescription": "Galería 3D flotante con las fotografías escolares de Lucas, Sofía y graduación junto al logotipo de FotoAprendizaje y llamada a la acción.",
+      "badge": "FOTOAPRENDIZAJE ESCOLAR",
+      "headline": "«Creamos recuerdos que duran toda la vida»",
+      "subheadline": "Sesiones escolares con calidez, puntualidad y calidad de estudio.",
+      "highlightWords": [
+        "recuerdos",
+        "toda",
+        "vida"
+      ],
+      "narration": {
+        "text": "Creamos recuerdos que duran toda la vida. FotoAprendizaje. Tu historia también merece ser fotografiada.",
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-3d/audio/scene-05-cierre-cta-male.mp3",
+        "wordTimestamps": [
+          {
+            "word": "Creamos",
+            "startSec": 0.381,
+            "endSec": 0.83
+          },
+          {
+            "word": "recuerdos",
+            "startSec": 0.843,
+            "endSec": 1.343
+          },
+          {
+            "word": "que",
+            "startSec": 1.355,
+            "endSec": 1.47
+          },
+          {
+            "word": "duran",
+            "startSec": 1.484,
+            "endSec": 1.843
+          },
+          {
+            "word": "toda",
+            "startSec": 1.855,
+            "endSec": 2.15
+          },
+          {
+            "word": "la",
+            "startSec": 2.163,
+            "endSec": 2.253
+          },
+          {
+            "word": "vida",
+            "startSec": 2.266,
+            "endSec": 2.651
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 3.536,
+            "endSec": 4.651
+          },
+          {
+            "word": "Tu",
+            "startSec": 5.535,
+            "endSec": 5.65
+          },
+          {
+            "word": "historia",
+            "startSec": 5.663,
+            "endSec": 6.112
+          },
+          {
+            "word": "también",
+            "startSec": 6.125,
+            "endSec": 6.51
+          },
+          {
+            "word": "merece",
+            "startSec": 6.522,
+            "endSec": 6.894
+          },
+          {
+            "word": "ser",
+            "startSec": 6.907,
+            "endSec": 7.138
+          },
+          {
+            "word": "fotografiada",
+            "startSec": 7.15,
+            "endSec": 7.97
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-3d-5",
+          "kind": "local-image",
+          "label": "Galería 3D flotante con las fotografías escolares de Lucas, Sofía y graduación junto al logotipo de FotoAprendizaje y llamada a la acción.",
+          "preset": "school3d-collage",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l3d-5-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l3d-5-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "cinematicFade",
+        "exit": "none",
+        "speed": 0.92
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": [],
+      "cta": {
+        "buttonText": "FotoAprendizaje. Tu historia también merece ser fotografiada.",
+        "summaryPoints": [
+          "Retratos naturales",
+          "Impresión profesional",
+          "Colegios y graduaciones"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      }
+    }
+  ]
+}

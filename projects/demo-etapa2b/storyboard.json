@@ -1,0 +1,1338 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-demo-etapa2b",
+    "slug": "demo-etapa2b",
+    "title": "Cómo dominar la luz y composición con Motion Graphics",
+    "topic": "Cómo dominar la luz y composición con Motion Graphics",
+    "objective": "Enseñar técnicas visuales profesionales aplicables en 30 segundos",
+    "audience": "Fotógrafos, docentes y creadores digitales",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "modern-motion",
+    "narrativeTone": "educativo",
+    "language": "es",
+    "targetDurationSec": 30,
+    "totalDurationSec": 42.3,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-23T19:18:58.119Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · hook] ¿Quieres dominar cómo dominar la luz y composición con motion graphics desde hoy? En segundos verás el método visual que transforma tus resultados.\n[Escena 2 · explainer] El secreto no es el equipo más costoso, sino leer la luz, estructurar los planos y guiar la mirada con intención.\n[Escena 3 · steps_list] Aplica estos tres pasos: busca luz lateral suave, ubica al sujeto en un tercio y limpia por completo el fondo.\n[Escena 4 · comparison] Evita la luz frontal plana y los fondos saturados. Gira cuarenta y cinco grados y deja respirar tu encuadre.\n[Escena 5 · image_spotlight] Observa cómo la cuadrícula de tercios y la luz cálida lateral transforman una escena simple en una toma editorial.\n[Escena 6 · cta_outro] Guarda este video para tu próxima sesión y descubre más guías prácticas en FotoAprendizaje punto com.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "CodeArt-inspired modern motion graphics with geometric depth, kinetic grids, and crisp glass cards",
+    "lighting": "Cool cyan rim glow paired with warm amber kinetic highlights",
+    "colorMood": "Deep obsidian navy with electric sky blue, indigo, and golden amber accents",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern motion graphics editorial frame, geometric vector precision, 9:16 vertical composition,",
+    "promptSuffix": "high contrast, smooth depth parallax, studio lighting, FotoAprendizaje palette",
+    "negativePrompt": "blurry, low resolution, PowerPoint clip art, watermark, distorted text"
+  },
+  "characters": [
+    {
+      "id": "mateo-mentor",
+      "name": "Mateo",
+      "role": "Fotógrafo y mentor de FotoAprendizaje",
+      "appearancePrompt": "Friendly Latin American photography educator in his early 30s, dark stylized hair, thin modern glasses, navy technical jacket with subtle sky-blue accent and camera strap, expressive warm demeanor",
+      "svgTraits": {
+        "skinTone": "#E8B896",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1E3A8A",
+        "accentColor": "#38BDF8",
+        "hasGlasses": true,
+        "hasCameraStrap": true
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [
+      {
+        "id": "mateo-mentor",
+        "name": "Mateo",
+        "role": "Fotógrafo y mentor de FotoAprendizaje",
+        "appearancePrompt": "Friendly Latin American photography educator in his early 30s, dark stylized hair, thin modern glasses, navy technical jacket with subtle sky-blue accent and camera strap, expressive warm demeanor",
+        "svgTraits": {
+          "skinTone": "#E8B896",
+          "hairColor": "#1E293B",
+          "shirtColor": "#1E3A8A",
+          "accentColor": "#38BDF8",
+          "hasGlasses": true,
+          "hasCameraStrap": true
+        }
+      }
+    ],
+    "objects": [
+      {
+        "id": "obj-aperture-lens",
+        "name": "Diafragma vectorial animado",
+        "kind": "camera-prop",
+        "description": "Obturador rotativo multi-hoja sincronizado al ritmo de la escena (recurso vectorial local).",
+        "preset": "aperture"
+      },
+      {
+        "id": "obj-exposure-triangle",
+        "name": "Triángulo de exposición",
+        "kind": "vector",
+        "description": "Diagrama animado de Apertura, Velocidad e ISO con nodo de medición en órbita.",
+        "preset": "exposure-triangle"
+      },
+      {
+        "id": "obj-golden-viewfinder",
+        "name": "Visor fotográfico Hora Dorada",
+        "kind": "vector",
+        "description": "Encuadre editorial con cuadrícula de tercios y retícula AF-C animada.",
+        "preset": "golden-hour"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-primary-studio",
+        "name": "Fondo principal (modern-motion)",
+        "style": "studio-grid",
+        "description": "Fondo multicapa con paralaje, partículas de bokeh y textura acorde al estilo visual."
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-metrics-chart",
+        "name": "Gráfico estadístico animado",
+        "type": "chart",
+        "description": "Barras progresivas y contador KPI con física spring estilo CodeArt."
+      },
+      {
+        "id": "gfx-vector-routes",
+        "name": "Rutas y conectores vectoriales",
+        "type": "path",
+        "description": "Líneas trazadas dinámicamente mediante strokeDashoffset."
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "silent",
+    "narrationVolume": 1,
+    "musicVolume": 0.22,
+    "sfxVolume": 0.55,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -18,
+    "duckingDb": -10,
+    "speakingRateWpm": 175,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 8.59,
+      "durationFrames": 258,
+      "visualDescription": "Apertura estilo modern-motion: diafragma vectorial rotando con máscara animada, titular kinético sobre \"Cómo dominar la luz y composición con Motion Graphics\" y zoom progresivo de cámara.",
+      "badge": "FOTOAPRENDIZAJE · INSTAGRAM REELS",
+      "headline": "Cómo dominar la luz y composición con Motion Graphics",
+      "subheadline": "Guía práctica para fotógrafos, docentes y creadores digitales.",
+      "highlightWords": [
+        "dominar",
+        "composición",
+        "Motion",
+        "Graphics"
+      ],
+      "narration": {
+        "text": "¿Quieres dominar cómo dominar la luz y composición con motion graphics desde hoy? En segundos verás el método visual que transforma tus resultados.",
+        "wordTimestamps": [
+          {
+            "word": "¿Quieres",
+            "startSec": 0.22,
+            "endSec": 0.658
+          },
+          {
+            "word": "dominar",
+            "startSec": 0.658,
+            "endSec": 1.095
+          },
+          {
+            "word": "cómo",
+            "startSec": 1.095,
+            "endSec": 1.345
+          },
+          {
+            "word": "dominar",
+            "startSec": 1.345,
+            "endSec": 1.783
+          },
+          {
+            "word": "la",
+            "startSec": 1.783,
+            "endSec": 1.908
+          },
+          {
+            "word": "luz",
+            "startSec": 1.908,
+            "endSec": 2.096
+          },
+          {
+            "word": "y",
+            "startSec": 2.096,
+            "endSec": 2.221
+          },
+          {
+            "word": "composición",
+            "startSec": 2.221,
+            "endSec": 2.908
+          },
+          {
+            "word": "con",
+            "startSec": 2.908,
+            "endSec": 3.096
+          },
+          {
+            "word": "motion",
+            "startSec": 3.096,
+            "endSec": 3.471
+          },
+          {
+            "word": "graphics",
+            "startSec": 3.471,
+            "endSec": 3.971
+          },
+          {
+            "word": "desde",
+            "startSec": 3.971,
+            "endSec": 4.284
+          },
+          {
+            "word": "hoy?",
+            "startSec": 4.284,
+            "endSec": 4.671
+          },
+          {
+            "word": "En",
+            "startSec": 4.671,
+            "endSec": 4.796
+          },
+          {
+            "word": "segundos",
+            "startSec": 4.796,
+            "endSec": 5.297
+          },
+          {
+            "word": "verás",
+            "startSec": 5.297,
+            "endSec": 5.609
+          },
+          {
+            "word": "el",
+            "startSec": 5.609,
+            "endSec": 5.734
+          },
+          {
+            "word": "método",
+            "startSec": 5.734,
+            "endSec": 6.109
+          },
+          {
+            "word": "visual",
+            "startSec": 6.109,
+            "endSec": 6.484
+          },
+          {
+            "word": "que",
+            "startSec": 6.484,
+            "endSec": 6.672
+          },
+          {
+            "word": "transforma",
+            "startSec": 6.672,
+            "endSec": 7.297
+          },
+          {
+            "word": "tus",
+            "startSec": 7.297,
+            "endSec": 7.485
+          },
+          {
+            "word": "resultados.",
+            "startSec": 7.485,
+            "endSec": 8.31
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook-aperture",
+          "kind": "svg-illustration",
+          "label": "Diafragma fotográfico dinámico",
+          "assetRefId": "obj-aperture-lens",
+          "preset": "aperture",
+          "animationIn": "popScale",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [
+        {
+          "id": "layer-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-primary-studio",
+          "parallaxDepth": -0.6
+        },
+        {
+          "id": "layer-path",
+          "type": "path",
+          "zIndex": 10,
+          "visible": true,
+          "assetRefId": "gfx-vector-routes",
+          "parallaxDepth": -0.2
+        },
+        {
+          "id": "layer-text",
+          "type": "text",
+          "zIndex": 20,
+          "visible": true,
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "layer-caption",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.65,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 15,
+        "sfx": "whoosh"
+      },
+      "sfxCues": [
+        {
+          "atSec": 0.15,
+          "type": "shutter",
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 7.9,
+      "durationFrames": 237,
+      "visualDescription": "Mateo presenta el concepto principal con lip-sync sincronizado junto al triángulo de exposición animado y gráfico estadístico de impacto.",
+      "badge": "CONCEPTO CLAVE · DATOS",
+      "headline": "La técnica dirige la atención",
+      "subheadline": "Objetivo: Enseñar técnicas visuales profesionales aplicables en 30 segundos. Combina luz direccional, encuadre limpio y ritmo visual.",
+      "highlightWords": [
+        "técnica",
+        "atención",
+        "luz"
+      ],
+      "stats": {
+        "title": "Impacto en retención visual",
+        "highlightMetric": {
+          "value": 87,
+          "suffix": "%",
+          "label": "más claridad visual"
+        },
+        "bars": [
+          {
+            "label": "Luz",
+            "value": 92,
+            "accent": true
+          },
+          {
+            "label": "Encuadre",
+            "value": 84
+          },
+          {
+            "label": "Fondo",
+            "value": 78
+          },
+          {
+            "label": "Ritmo",
+            "value": 88,
+            "accent": true
+          }
+        ]
+      },
+      "narration": {
+        "text": "El secreto no es el equipo más costoso, sino leer la luz, estructurar los planos y guiar la mirada con intención.",
+        "wordTimestamps": [
+          {
+            "word": "El",
+            "startSec": 0.22,
+            "endSec": 0.372
+          },
+          {
+            "word": "secreto",
+            "startSec": 0.372,
+            "endSec": 0.904
+          },
+          {
+            "word": "no",
+            "startSec": 0.904,
+            "endSec": 1.056
+          },
+          {
+            "word": "es",
+            "startSec": 1.056,
+            "endSec": 1.208
+          },
+          {
+            "word": "el",
+            "startSec": 1.208,
+            "endSec": 1.36
+          },
+          {
+            "word": "equipo",
+            "startSec": 1.36,
+            "endSec": 1.815
+          },
+          {
+            "word": "más",
+            "startSec": 1.815,
+            "endSec": 2.043
+          },
+          {
+            "word": "costoso,",
+            "startSec": 2.043,
+            "endSec": 2.697
+          },
+          {
+            "word": "sino",
+            "startSec": 2.697,
+            "endSec": 3.001
+          },
+          {
+            "word": "leer",
+            "startSec": 3.001,
+            "endSec": 3.305
+          },
+          {
+            "word": "la",
+            "startSec": 3.305,
+            "endSec": 3.457
+          },
+          {
+            "word": "luz,",
+            "startSec": 3.457,
+            "endSec": 3.806
+          },
+          {
+            "word": "estructurar",
+            "startSec": 3.806,
+            "endSec": 4.642
+          },
+          {
+            "word": "los",
+            "startSec": 4.642,
+            "endSec": 4.87
+          },
+          {
+            "word": "planos",
+            "startSec": 4.87,
+            "endSec": 5.326
+          },
+          {
+            "word": "y",
+            "startSec": 5.326,
+            "endSec": 5.477
+          },
+          {
+            "word": "guiar",
+            "startSec": 5.477,
+            "endSec": 5.857
+          },
+          {
+            "word": "la",
+            "startSec": 5.857,
+            "endSec": 6.009
+          },
+          {
+            "word": "mirada",
+            "startSec": 6.009,
+            "endSec": 6.465
+          },
+          {
+            "word": "con",
+            "startSec": 6.465,
+            "endSec": 6.693
+          },
+          {
+            "word": "intención.",
+            "startSec": 6.693,
+            "endSec": 7.62
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mateo-mentor",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp-triangle",
+          "kind": "svg-illustration",
+          "label": "Triángulo de exposición interactivo",
+          "assetRefId": "obj-exposure-triangle",
+          "preset": "exposure-triangle",
+          "animationIn": "slideLeft",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [
+        {
+          "id": "layer-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-primary-studio",
+          "parallaxDepth": -0.6
+        },
+        {
+          "id": "layer-path",
+          "type": "path",
+          "zIndex": 10,
+          "visible": true,
+          "assetRefId": "gfx-vector-routes",
+          "parallaxDepth": -0.2
+        },
+        {
+          "id": "layer-text",
+          "type": "text",
+          "zIndex": 20,
+          "visible": true,
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "layer-caption",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        },
+        {
+          "id": "layer-chart",
+          "type": "chart",
+          "zIndex": 22,
+          "visible": true,
+          "assetRefId": "gfx-metrics-chart",
+          "parallaxDepth": 0.25
+        },
+        {
+          "id": "layer-char",
+          "type": "character",
+          "zIndex": 25,
+          "visible": true,
+          "assetRefId": "mateo-mentor",
+          "parallaxDepth": 0.3
+        }
+      ],
+      "animations": {
+        "entrance": "parallaxRise",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.5,
+        "focusX": 0.55,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 14,
+        "sfx": "whoosh"
+      },
+      "sfxCues": [
+        {
+          "atSec": 0.4,
+          "type": "pop",
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 7.56,
+      "durationFrames": 227,
+      "visualDescription": "Lista animada de 3 pasos con líneas conectadas por ruta SVG, tarjetas progresivas y resaltado activo del paso actual.",
+      "badge": "MÉTODO EN 3 PASOS",
+      "headline": "Flujo práctico antes de disparar",
+      "highlightWords": [
+        "3",
+        "pasos",
+        "disparar"
+      ],
+      "bullets": [
+        {
+          "title": "1. Busca luz direccional suave",
+          "detail": "Ventanas laterales o la hora dorada esculpen volumen natural.",
+          "icon": "sun"
+        },
+        {
+          "title": "2. Aplica la regla de tercios",
+          "detail": "Sitúa al sujeto en puntos de fuerza para un encuadre equilibrado.",
+          "icon": "grid"
+        },
+        {
+          "title": "3. Limpia el fondo y separa planos",
+          "detail": "Elimina distracciones y abre el diafragma para destacar tu historia.",
+          "icon": "aperture"
+        }
+      ],
+      "narration": {
+        "text": "Aplica estos tres pasos: busca luz lateral suave, ubica al sujeto en un tercio y limpia por completo el fondo.",
+        "wordTimestamps": [
+          {
+            "word": "Aplica",
+            "startSec": 0.22,
+            "endSec": 0.664
+          },
+          {
+            "word": "estos",
+            "startSec": 0.664,
+            "endSec": 1.034
+          },
+          {
+            "word": "tres",
+            "startSec": 1.034,
+            "endSec": 1.33
+          },
+          {
+            "word": "pasos:",
+            "startSec": 1.33,
+            "endSec": 1.818
+          },
+          {
+            "word": "busca",
+            "startSec": 1.818,
+            "endSec": 2.189
+          },
+          {
+            "word": "luz",
+            "startSec": 2.189,
+            "endSec": 2.411
+          },
+          {
+            "word": "lateral",
+            "startSec": 2.411,
+            "endSec": 2.929
+          },
+          {
+            "word": "suave,",
+            "startSec": 2.929,
+            "endSec": 3.417
+          },
+          {
+            "word": "ubica",
+            "startSec": 3.417,
+            "endSec": 3.787
+          },
+          {
+            "word": "al",
+            "startSec": 3.787,
+            "endSec": 3.935
+          },
+          {
+            "word": "sujeto",
+            "startSec": 3.935,
+            "endSec": 4.379
+          },
+          {
+            "word": "en",
+            "startSec": 4.379,
+            "endSec": 4.527
+          },
+          {
+            "word": "un",
+            "startSec": 4.527,
+            "endSec": 4.675
+          },
+          {
+            "word": "tercio",
+            "startSec": 4.675,
+            "endSec": 5.119
+          },
+          {
+            "word": "y",
+            "startSec": 5.119,
+            "endSec": 5.267
+          },
+          {
+            "word": "limpia",
+            "startSec": 5.267,
+            "endSec": 5.711
+          },
+          {
+            "word": "por",
+            "startSec": 5.711,
+            "endSec": 5.933
+          },
+          {
+            "word": "completo",
+            "startSec": 5.933,
+            "endSec": 6.525
+          },
+          {
+            "word": "el",
+            "startSec": 6.525,
+            "endSec": 6.673
+          },
+          {
+            "word": "fondo.",
+            "startSec": 6.673,
+            "endSec": 7.28
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [
+        {
+          "id": "layer-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-primary-studio",
+          "parallaxDepth": -0.6
+        },
+        {
+          "id": "layer-path",
+          "type": "path",
+          "zIndex": 10,
+          "visible": true,
+          "assetRefId": "gfx-vector-routes",
+          "parallaxDepth": -0.2
+        },
+        {
+          "id": "layer-text",
+          "type": "text",
+          "zIndex": 20,
+          "visible": true,
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "layer-caption",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.55
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "pop"
+      },
+      "sfxCues": [
+        {
+          "atSec": 0.5,
+          "type": "pop",
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 7.21,
+      "durationFrames": 216,
+      "visualDescription": "Comparativa cinematográfica dividida: tarjeta de error común en rojo frente a técnica profesional en esmeralda con divisor VS animado.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "El ajuste que cambia todo",
+      "highlightWords": [
+        "ajuste",
+        "cambia",
+        "todo"
+      ],
+      "comparison": {
+        "leftLabel": "EVITA ESTO",
+        "leftTitle": "Luz dura frontal",
+        "leftPoints": [
+          "Sujeto centrado sin aire visual",
+          "Fondo recargado que distrae",
+          "Sombras planas sin profundidad"
+        ],
+        "rightLabel": "HAZ ESTO",
+        "rightTitle": "Luz lateral 45°",
+        "rightPoints": [
+          "Sujeto en punto fuerte de tercio",
+          "Fondo limpio con desenfoque suave",
+          "Volumen y contraste cinematográfico"
+        ]
+      },
+      "narration": {
+        "text": "Evita la luz frontal plana y los fondos saturados. Gira cuarenta y cinco grados y deja respirar tu encuadre.",
+        "wordTimestamps": [
+          {
+            "word": "Evita",
+            "startSec": 0.22,
+            "endSec": 0.564
+          },
+          {
+            "word": "la",
+            "startSec": 0.564,
+            "endSec": 0.702
+          },
+          {
+            "word": "luz",
+            "startSec": 0.702,
+            "endSec": 0.909
+          },
+          {
+            "word": "frontal",
+            "startSec": 0.909,
+            "endSec": 1.391
+          },
+          {
+            "word": "plana",
+            "startSec": 1.391,
+            "endSec": 1.736
+          },
+          {
+            "word": "y",
+            "startSec": 1.736,
+            "endSec": 1.873
+          },
+          {
+            "word": "los",
+            "startSec": 1.873,
+            "endSec": 2.08
+          },
+          {
+            "word": "fondos",
+            "startSec": 2.08,
+            "endSec": 2.493
+          },
+          {
+            "word": "saturados.",
+            "startSec": 2.493,
+            "endSec": 3.334
+          },
+          {
+            "word": "Gira",
+            "startSec": 3.334,
+            "endSec": 3.609
+          },
+          {
+            "word": "cuarenta",
+            "startSec": 3.609,
+            "endSec": 4.161
+          },
+          {
+            "word": "y",
+            "startSec": 4.161,
+            "endSec": 4.298
+          },
+          {
+            "word": "cinco",
+            "startSec": 4.298,
+            "endSec": 4.643
+          },
+          {
+            "word": "grados",
+            "startSec": 4.643,
+            "endSec": 5.056
+          },
+          {
+            "word": "y",
+            "startSec": 5.056,
+            "endSec": 5.194
+          },
+          {
+            "word": "deja",
+            "startSec": 5.194,
+            "endSec": 5.47
+          },
+          {
+            "word": "respirar",
+            "startSec": 5.47,
+            "endSec": 6.021
+          },
+          {
+            "word": "tu",
+            "startSec": 6.021,
+            "endSec": 6.158
+          },
+          {
+            "word": "encuadre.",
+            "startSec": 6.158,
+            "endSec": 6.93
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [
+        {
+          "id": "layer-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-primary-studio",
+          "parallaxDepth": -0.6
+        },
+        {
+          "id": "layer-path",
+          "type": "path",
+          "zIndex": 10,
+          "visible": true,
+          "assetRefId": "gfx-vector-routes",
+          "parallaxDepth": -0.2
+        },
+        {
+          "id": "layer-text",
+          "type": "text",
+          "zIndex": 20,
+          "visible": true,
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "layer-caption",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "kineticPop",
+        "exit": "slideLeftOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "flip",
+        "durationFrames": 15,
+        "sfx": "whoosh"
+      },
+      "sfxCues": [
+        {
+          "atSec": 0.6,
+          "type": "whoosh",
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "scene-05-spotlight",
+      "order": 5,
+      "template": "image_spotlight",
+      "durationSec": 7.21,
+      "durationFrames": 216,
+      "visualDescription": "Visor editorial en Hora Dorada con efecto Ken Burns, trazado de cuadrícula de tercios, bloqueo AF-C animado y telemetría EXIF.",
+      "badge": "ENCUADRE EN ACCIÓN",
+      "headline": "Hora Dorada + Regla de Tercios",
+      "highlightWords": [
+        "Hora",
+        "Dorada",
+        "Tercios"
+      ],
+      "spotlight": {
+        "caption": "Punto de interés bloqueado en el tercio superior derecho con luz cálida lateral.",
+        "cameraSettings": "50mm · f/1.8 · 1/500s · ISO 100",
+        "focusLabel": "AF-C LOCK · ROSTRO",
+        "showRuleOfThirds": true,
+        "visualPreset": "golden-hour"
+      },
+      "narration": {
+        "text": "Observa cómo la cuadrícula de tercios y la luz cálida lateral transforman una escena simple en una toma editorial.",
+        "wordTimestamps": [
+          {
+            "word": "Observa",
+            "startSec": 0.22,
+            "endSec": 0.693
+          },
+          {
+            "word": "cómo",
+            "startSec": 0.693,
+            "endSec": 0.964
+          },
+          {
+            "word": "la",
+            "startSec": 0.964,
+            "endSec": 1.099
+          },
+          {
+            "word": "cuadrícula",
+            "startSec": 1.099,
+            "endSec": 1.776
+          },
+          {
+            "word": "de",
+            "startSec": 1.776,
+            "endSec": 1.911
+          },
+          {
+            "word": "tercios",
+            "startSec": 1.911,
+            "endSec": 2.385
+          },
+          {
+            "word": "y",
+            "startSec": 2.385,
+            "endSec": 2.52
+          },
+          {
+            "word": "la",
+            "startSec": 2.52,
+            "endSec": 2.655
+          },
+          {
+            "word": "luz",
+            "startSec": 2.655,
+            "endSec": 2.858
+          },
+          {
+            "word": "cálida",
+            "startSec": 2.858,
+            "endSec": 3.264
+          },
+          {
+            "word": "lateral",
+            "startSec": 3.264,
+            "endSec": 3.737
+          },
+          {
+            "word": "transforman",
+            "startSec": 3.737,
+            "endSec": 4.481
+          },
+          {
+            "word": "una",
+            "startSec": 4.481,
+            "endSec": 4.684
+          },
+          {
+            "word": "escena",
+            "startSec": 4.684,
+            "endSec": 5.09
+          },
+          {
+            "word": "simple",
+            "startSec": 5.09,
+            "endSec": 5.496
+          },
+          {
+            "word": "en",
+            "startSec": 5.496,
+            "endSec": 5.631
+          },
+          {
+            "word": "una",
+            "startSec": 5.631,
+            "endSec": 5.834
+          },
+          {
+            "word": "toma",
+            "startSec": 5.834,
+            "endSec": 6.105
+          },
+          {
+            "word": "editorial.",
+            "startSec": 6.105,
+            "endSec": 6.93
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-spotlight-golden",
+          "kind": "svg-illustration",
+          "label": "Escena fotográfica en hora dorada",
+          "assetRefId": "obj-golden-viewfinder",
+          "preset": "golden-hour",
+          "animationIn": "tiltIn",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [
+        {
+          "id": "layer-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-primary-studio",
+          "parallaxDepth": -0.6
+        },
+        {
+          "id": "layer-path",
+          "type": "path",
+          "zIndex": 10,
+          "visible": true,
+          "assetRefId": "gfx-vector-routes",
+          "parallaxDepth": -0.2
+        },
+        {
+          "id": "layer-text",
+          "type": "text",
+          "zIndex": 20,
+          "visible": true,
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "layer-caption",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "irisReveal",
+        "exit": "zoomOutFade",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.7,
+        "focusX": 0.64,
+        "focusY": 0.36
+      },
+      "transitionOut": {
+        "type": "clockWipe",
+        "durationFrames": 15,
+        "sfx": "chime"
+      },
+      "sfxCues": [
+        {
+          "atSec": 0.9,
+          "type": "shutter",
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "scene-06-cta",
+      "order": 6,
+      "template": "cta_outro",
+      "durationSec": 6.19,
+      "durationFrames": 186,
+      "visualDescription": "Cierre de marca FotoAprendizaje con Mateo sonriendo, píldoras de resumen y botón pulsante con sitio web y handle.",
+      "badge": "SIGUIENTE NIVEL",
+      "headline": "Practica hoy mismo",
+      "subheadline": "Guarda esta guía y aplica estas claves en tu próxima sesión creativa.",
+      "highlightWords": [
+        "Practica",
+        "hoy"
+      ],
+      "cta": {
+        "buttonText": "Explora más cursos en FotoAprendizaje",
+        "summaryPoints": [
+          "Luz direccional",
+          "Regla de tercios",
+          "Fondo limpio"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Guarda este video para tu próxima sesión y descubre más guías prácticas en FotoAprendizaje punto com.",
+        "wordTimestamps": [
+          {
+            "word": "Guarda",
+            "startSec": 0.22,
+            "endSec": 0.603
+          },
+          {
+            "word": "este",
+            "startSec": 0.603,
+            "endSec": 0.858
+          },
+          {
+            "word": "video",
+            "startSec": 0.858,
+            "endSec": 1.177
+          },
+          {
+            "word": "para",
+            "startSec": 1.177,
+            "endSec": 1.432
+          },
+          {
+            "word": "tu",
+            "startSec": 1.432,
+            "endSec": 1.56
+          },
+          {
+            "word": "próxima",
+            "startSec": 1.56,
+            "endSec": 2.006
+          },
+          {
+            "word": "sesión",
+            "startSec": 2.006,
+            "endSec": 2.389
+          },
+          {
+            "word": "y",
+            "startSec": 2.389,
+            "endSec": 2.516
+          },
+          {
+            "word": "descubre",
+            "startSec": 2.516,
+            "endSec": 3.027
+          },
+          {
+            "word": "más",
+            "startSec": 3.027,
+            "endSec": 3.218
+          },
+          {
+            "word": "guías",
+            "startSec": 3.218,
+            "endSec": 3.537
+          },
+          {
+            "word": "prácticas",
+            "startSec": 3.537,
+            "endSec": 4.111
+          },
+          {
+            "word": "en",
+            "startSec": 4.111,
+            "endSec": 4.239
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 4.239,
+            "endSec": 5.196
+          },
+          {
+            "word": "punto",
+            "startSec": 5.196,
+            "endSec": 5.515
+          },
+          {
+            "word": "com.",
+            "startSec": 5.515,
+            "endSec": 5.91
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mateo-mentor",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [
+        {
+          "id": "layer-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-primary-studio",
+          "parallaxDepth": -0.6
+        },
+        {
+          "id": "layer-path",
+          "type": "path",
+          "zIndex": 10,
+          "visible": true,
+          "assetRefId": "gfx-vector-routes",
+          "parallaxDepth": -0.2
+        },
+        {
+          "id": "layer-text",
+          "type": "text",
+          "zIndex": 20,
+          "visible": true,
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "layer-caption",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        },
+        {
+          "id": "layer-char",
+          "type": "character",
+          "zIndex": 25,
+          "visible": true,
+          "assetRefId": "mateo-mentor",
+          "parallaxDepth": 0.3
+        }
+      ],
+      "animations": {
+        "entrance": "kineticPop",
+        "exit": "none",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": [
+        {
+          "atSec": 0.2,
+          "type": "chime",
+          "volume": 0.5
+        }
+      ]
+    }
+  ]
+}

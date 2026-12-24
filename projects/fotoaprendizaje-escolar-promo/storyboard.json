@@ -1,0 +1,1010 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-fotoaprendizaje-escolar-promo",
+    "slug": "fotoaprendizaje-escolar-promo",
+    "title": "FotoAprendizaje · Fotografía Escolar — Recuerdos para toda la vida",
+    "topic": "Fotografía escolar profesional para conservar los recuerdos de los hijos",
+    "objective": "Transmitir a los padres la importancia de conservar los recuerdos de la etapa escolar y promocionar los servicios de fotografía escolar de FotoAprendizaje",
+    "audience": "Padres, madres y familias con hijos en etapa escolar",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "cinematic-documentary",
+    "narrativeTone": "inspirador",
+    "language": "es",
+    "targetDurationSec": 35,
+    "totalDurationSec": 35.03,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-23T19:58:00.000Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · El recuerdo] Los años escolares pasan volando. Cada mañana y cada sonrisa crecen más rápido de lo que imaginamos.\n[Escena 2 · La experiencia] Pero hay momentos en el colegio, entre amigos y risas, que merecen quedarse guardados para siempre.\n[Escena 3 · La fotografía] Cuidamos la luz, el gesto y cada detalle para transformar una sonrisa natural en un retrato inolvidable.\n[Escena 4 · El recuerdo familiar] Con el paso del tiempo, una fotografía impresa se convierte en el tesoro más valioso de toda la familia.\n[Escena 5 · El cierre] Creamos recuerdos que duran toda la vida. FotoAprendizaje. Tu historia también merece ser fotografiada.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Warm cinematic editorial school photography storytelling with sunlit golden-hour tones, clean framing, and authentic joyful emotion",
+    "lighting": "Soft warm afternoon sunlight streaming through school windows and courtyard arches with gentle golden bokeh",
+    "colorMood": "Rich warm espresso charcoal paired with sunlit amber gold, ivory print borders, and soft navy school uniforms",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#14B8A6",
+    "promptPrefix": "Warm cinematic school photography vertical 9:16 frame, natural daylight, authentic joyful expressions,",
+    "promptSuffix": "golden hour glow, shallow depth of field, timeless family print aesthetic",
+    "negativePrompt": "cold clinical lighting, static slides, harsh flash, watermark, distorted features"
+  },
+  "characters": [
+    {
+      "id": "lucas-student",
+      "name": "Lucas",
+      "role": "Estudiante de primaria en uniforme escolar (también protagonista en su foto de graduación)",
+      "appearancePrompt": "Cheerful 9-year-old boy wearing a neat navy school uniform vest, white collared shirt, warm gold tie, short dark brown hair, warm natural smile",
+      "svgTraits": {
+        "skinTone": "#ECC1A1",
+        "hairColor": "#2C1E16",
+        "shirtColor": "#1E3A5F",
+        "accentColor": "#F59E0B",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "child",
+        "hairStyle": "short",
+        "outfit": "school-uniform",
+        "tieColor": "#B45309",
+        "cheekBlush": true
+      }
+    },
+    {
+      "id": "sofia-student",
+      "name": "Sofía",
+      "role": "Estudiante retratada en sesión fotográfica escolar",
+      "appearancePrompt": "Joyful 8-year-old girl wearing a neat navy school uniform, warm amber hair ribbons in pigtails, bright expressive eyes and natural smile",
+      "svgTraits": {
+        "skinTone": "#E3B390",
+        "hairColor": "#241712",
+        "shirtColor": "#1E3A5F",
+        "accentColor": "#FBBF24",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "child",
+        "hairStyle": "ponytail",
+        "outfit": "school-uniform",
+        "tieColor": "#D97706",
+        "cheekBlush": true
+      }
+    },
+    {
+      "id": "leo-student",
+      "name": "Leo",
+      "role": "Compañero de colegio en sesión fotográfica grupal",
+      "appearancePrompt": "Smiling 9-year-old schoolmate with curly dark hair and navy school uniform enjoying photo day",
+      "svgTraits": {
+        "skinTone": "#C9936B",
+        "hairColor": "#1C1411",
+        "shirtColor": "#1E3A5F",
+        "accentColor": "#F59E0B",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "child",
+        "hairStyle": "curls",
+        "outfit": "school-uniform",
+        "tieColor": "#B45309",
+        "cheekBlush": true
+      }
+    },
+    {
+      "id": "mateo-photographer",
+      "name": "Mateo",
+      "role": "Fotógrafo escolar profesional de FotoAprendizaje",
+      "appearancePrompt": "Friendly school photographer with modern glasses, navy technical jacket, and professional camera on strap capturing authentic child portraits",
+      "svgTraits": {
+        "skinTone": "#E8B896",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1E3A8A",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    },
+    {
+      "id": "elena-mother",
+      "name": "Elena",
+      "role": "Madre orgullosa observando el retrato impreso de graduación de su hijo",
+      "appearancePrompt": "Warm smiling mother in a soft terracotta knit cardigan admiring a framed graduation photograph of her son Lucas",
+      "svgTraits": {
+        "skinTone": "#E4B594",
+        "hairColor": "#3B2318",
+        "shirtColor": "#9A3412",
+        "accentColor": "#FDE68A",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "adult",
+        "hairStyle": "wavy",
+        "outfit": "casual-warm",
+        "cheekBlush": true
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-school-portrait-print",
+        "name": "Retrato escolar impreso enmarcado",
+        "kind": "vector",
+        "description": "Marco fotográfico editorial con brillo cálido animado para retratos de Sofía y Lucas.",
+        "preset": "school-shutter-transform"
+      },
+      {
+        "id": "obj-graduation-frame",
+        "name": "Foto impresa de graduación",
+        "kind": "vector",
+        "description": "Fotografía enmarcada en madera cálida con Lucas graduándose.",
+        "preset": "school-family-treasure"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-warm-cinema",
+        "name": "Atmósfera cinematográfica cálida",
+        "style": "film-grain",
+        "description": "Fondo editorial cálido en tonos espresso y luz dorada con bokeh flotante."
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-school-collage",
+        "name": "Collage flotante de 3 fotografías escolares",
+        "type": "illustration",
+        "description": "Composición en abanico con paralaje mostrando los retratos consistentes de Lucas y Sofía."
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "imported",
+    "narrationVolume": 1,
+    "musicVolume": 0.6,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -4,
+    "duckingDb": -10,
+    "speakingRateWpm": 175,
+    "loudnessTargetLufs": -14,
+    "narrationFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/narration-master.wav",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/background-music.wav"
+  },
+  "scenes": [
+    {
+      "id": "scene-01-el-recuerdo",
+      "order": 1,
+      "template": "image_spotlight",
+      "durationSec": 7.76,
+      "visualDescription": "Un niño vestido con uniforme escolar (Lucas) mira a la cámara y sonríe bajo luz cálida natural mientras la cámara se acerca suavemente.",
+      "badge": "EL RECUERDO",
+      "headline": "«Los años escolares pasan volando…»",
+      "subheadline": "Cada sonrisa guarda una etapa irrepetible.",
+      "highlightWords": [
+        "años",
+        "escolares",
+        "volando"
+      ],
+      "spotlight": {
+        "caption": "Retrato escolar con luz cálida de ventana y acercamiento cinematográfico lento.",
+        "cameraSettings": "85mm · f/1.8 · 1/400s · ISO 100",
+        "focusLabel": "AF-C · SONRISA",
+        "showRuleOfThirds": false,
+        "visualPreset": "school-portrait-boy"
+      },
+      "narration": {
+        "text": "Los años escolares pasan volando. Cada mañana y cada sonrisa crecen más rápido de lo que imaginamos.",
+        "wordTimestamps": [
+          {
+            "word": "Los",
+            "startSec": 0.346,
+            "endSec": 0.554
+          },
+          {
+            "word": "años",
+            "startSec": 0.566,
+            "endSec": 0.821
+          },
+          {
+            "word": "escolares",
+            "startSec": 0.832,
+            "endSec": 1.422
+          },
+          {
+            "word": "pasan",
+            "startSec": 1.434,
+            "endSec": 1.758
+          },
+          {
+            "word": "volando",
+            "startSec": 1.77,
+            "endSec": 2.21
+          },
+          {
+            "word": "Cada",
+            "startSec": 3.005,
+            "endSec": 3.202
+          },
+          {
+            "word": "mañana",
+            "startSec": 3.213,
+            "endSec": 3.653
+          },
+          {
+            "word": "y",
+            "startSec": 3.664,
+            "endSec": 3.757
+          },
+          {
+            "word": "cada",
+            "startSec": 3.768,
+            "endSec": 3.999
+          },
+          {
+            "word": "sonrisa",
+            "startSec": 4.012,
+            "endSec": 4.475
+          },
+          {
+            "word": "crecen",
+            "startSec": 4.486,
+            "endSec": 4.833
+          },
+          {
+            "word": "más",
+            "startSec": 4.845,
+            "endSec": 5.042
+          },
+          {
+            "word": "rápido",
+            "startSec": 5.053,
+            "endSec": 5.412
+          },
+          {
+            "word": "de",
+            "startSec": 5.424,
+            "endSec": 5.517
+          },
+          {
+            "word": "lo",
+            "startSec": 5.528,
+            "endSec": 5.621
+          },
+          {
+            "word": "que",
+            "startSec": 5.632,
+            "endSec": 5.736
+          },
+          {
+            "word": "imaginamos",
+            "startSec": 5.748,
+            "endSec": 6.5
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/scene-01-el-recuerdo.mp3"
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "lucas-student",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": false
+      },
+      "visuals": [
+        {
+          "id": "vis-school-01",
+          "kind": "svg-illustration",
+          "label": "Lucas en uniforme escolar",
+          "preset": "school-portrait-boy",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l-01-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-warm-cinema",
+          "parallaxDepth": -0.5
+        },
+        {
+          "id": "l-01-char",
+          "type": "character",
+          "zIndex": 15,
+          "visible": true,
+          "assetRefId": "lucas-student",
+          "parallaxDepth": 0.15
+        },
+        {
+          "id": "l-01-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "cinematicFade",
+        "exit": "fadeOut",
+        "speed": 0.9
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.75,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 15,
+        "sfx": "none"
+      },
+      "sfxCues": [],
+      "durationFrames": 233
+    },
+    {
+      "id": "scene-02-la-experiencia",
+      "order": 2,
+      "template": "image_spotlight",
+      "durationSec": 6.68,
+      "visualDescription": "Lucas, Sofía y Leo comparten alegres en el patio soleado del colegio durante una sesión fotográfica escolar con destellos suaves de cámara.",
+      "badge": "LA EXPERIENCIA",
+      "headline": "«Pero hay momentos que merecen quedarse para siempre»",
+      "subheadline": "Amistad, alegría y recuerdos reales en el colegio.",
+      "highlightWords": [
+        "momentos",
+        "siempre"
+      ],
+      "spotlight": {
+        "caption": "Sesión fotográfica grupal llena de espontaneidad y luz natural.",
+        "cameraSettings": "50mm · f/2.0 · 1/640s · ISO 160",
+        "focusLabel": "SESIÓN ESCOLAR",
+        "showRuleOfThirds": false,
+        "visualPreset": "school-friends-session"
+      },
+      "narration": {
+        "text": "Pero hay momentos en el colegio, entre amigos y risas, que merecen quedarse guardados para siempre.",
+        "wordTimestamps": [
+          {
+            "word": "Pero",
+            "startSec": 0.346,
+            "endSec": 0.485
+          },
+          {
+            "word": "hay",
+            "startSec": 0.497,
+            "endSec": 0.59
+          },
+          {
+            "word": "momentos",
+            "startSec": 0.601,
+            "endSec": 1.029
+          },
+          {
+            "word": "en",
+            "startSec": 1.041,
+            "endSec": 1.122
+          },
+          {
+            "word": "el",
+            "startSec": 1.133,
+            "endSec": 1.237
+          },
+          {
+            "word": "colegio",
+            "startSec": 1.249,
+            "endSec": 1.689
+          },
+          {
+            "word": "entre",
+            "startSec": 1.955,
+            "endSec": 2.175
+          },
+          {
+            "word": "amigos",
+            "startSec": 2.187,
+            "endSec": 2.58
+          },
+          {
+            "word": "y",
+            "startSec": 2.592,
+            "endSec": 2.673
+          },
+          {
+            "word": "risas",
+            "startSec": 2.684,
+            "endSec": 3.112
+          },
+          {
+            "word": "que",
+            "startSec": 3.379,
+            "endSec": 3.483
+          },
+          {
+            "word": "merecen",
+            "startSec": 3.494,
+            "endSec": 3.888
+          },
+          {
+            "word": "quedarse",
+            "startSec": 3.9,
+            "endSec": 4.305
+          },
+          {
+            "word": "guardados",
+            "startSec": 4.316,
+            "endSec": 4.814
+          },
+          {
+            "word": "para",
+            "startSec": 4.825,
+            "endSec": 4.987
+          },
+          {
+            "word": "siempre",
+            "startSec": 4.999,
+            "endSec": 5.427
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/scene-02-la-experiencia.mp3"
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-school-02",
+          "kind": "svg-illustration",
+          "label": "Niños compartiendo en sesión escolar",
+          "preset": "school-friends-session",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l-02-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-warm-cinema",
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l-02-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "parallaxRise",
+        "exit": "fadeOut",
+        "speed": 0.95
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 15,
+        "sfx": "whoosh"
+      },
+      "sfxCues": [],
+      "durationFrames": 200
+    },
+    {
+      "id": "scene-03-la-fotografia",
+      "order": 3,
+      "template": "image_spotlight",
+      "durationSec": 7.01,
+      "visualDescription": "El fotógrafo escolar Mateo encuadra a Sofía a través del visor; tras un suave destello de obturador la escena se transforma elegantemente en su fotografía impresa terminada.",
+      "badge": "LA FOTOGRAFÍA",
+      "headline": "De la sonrisa real al retrato terminado",
+      "subheadline": "Cuidado profesional en cada toma escolar.",
+      "highlightWords": [
+        "sonrisa",
+        "retrato",
+        "terminado"
+      ],
+      "spotlight": {
+        "caption": "Transición del disparo en vivo al retrato escolar impreso y enmarcado.",
+        "cameraSettings": "85mm · f/2.0 · 1/500s · ISO 100",
+        "focusLabel": "AF-C · RETRATO",
+        "showRuleOfThirds": false,
+        "visualPreset": "school-shutter-transform"
+      },
+      "narration": {
+        "text": "Cuidamos la luz, el gesto y cada detalle para transformar una sonrisa natural en un retrato inolvidable.",
+        "wordTimestamps": [
+          {
+            "word": "Cuidamos",
+            "startSec": 0.346,
+            "endSec": 0.751
+          },
+          {
+            "word": "la",
+            "startSec": 0.763,
+            "endSec": 0.867
+          },
+          {
+            "word": "luz",
+            "startSec": 0.879,
+            "endSec": 1.192
+          },
+          {
+            "word": "el",
+            "startSec": 1.469,
+            "endSec": 1.608
+          },
+          {
+            "word": "gesto",
+            "startSec": 1.619,
+            "endSec": 1.92
+          },
+          {
+            "word": "y",
+            "startSec": 1.932,
+            "endSec": 2.025
+          },
+          {
+            "word": "cada",
+            "startSec": 2.036,
+            "endSec": 2.256
+          },
+          {
+            "word": "detalle",
+            "startSec": 2.268,
+            "endSec": 2.685
+          },
+          {
+            "word": "para",
+            "startSec": 2.696,
+            "endSec": 2.881
+          },
+          {
+            "word": "transformar",
+            "startSec": 2.893,
+            "endSec": 3.414
+          },
+          {
+            "word": "una",
+            "startSec": 3.425,
+            "endSec": 3.575
+          },
+          {
+            "word": "sonrisa",
+            "startSec": 3.587,
+            "endSec": 4.027
+          },
+          {
+            "word": "natural",
+            "startSec": 4.038,
+            "endSec": 4.443
+          },
+          {
+            "word": "en",
+            "startSec": 4.455,
+            "endSec": 4.559
+          },
+          {
+            "word": "un",
+            "startSec": 4.571,
+            "endSec": 4.675
+          },
+          {
+            "word": "retrato",
+            "startSec": 4.687,
+            "endSec": 5.081
+          },
+          {
+            "word": "inolvidable",
+            "startSec": 5.092,
+            "endSec": 5.74
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/scene-03-la-fotografia.mp3"
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-school-03",
+          "kind": "svg-illustration",
+          "assetRefId": "obj-school-portrait-print",
+          "label": "Transición de cámara a fotografía terminada de Sofía",
+          "preset": "school-shutter-transform",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l-03-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-warm-cinema",
+          "parallaxDepth": -0.4
+        },
+        {
+          "id": "l-03-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "irisReveal",
+        "exit": "fadeOut",
+        "speed": 0.95
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.5,
+        "focusX": 0.55,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 15,
+        "sfx": "none"
+      },
+      "sfxCues": [
+        {
+          "atSec": 3.5,
+          "type": "shutter",
+          "volume": 0.55
+        }
+      ],
+      "durationFrames": 210
+    },
+    {
+      "id": "scene-04-recuerdo-familiar",
+      "order": 4,
+      "template": "image_spotlight",
+      "durationSec": 7.01,
+      "visualDescription": "Una madre (Elena) observa emocionada la fotografía impresa y enmarcada de su hijo Lucas graduándose, envuelta en luz cálida dorada.",
+      "badge": "EL RECUERDO FAMILIAR",
+      "headline": "«Una fotografía puede convertirse en un tesoro familiar»",
+      "subheadline": "Emoción que trasciende generaciones.",
+      "highlightWords": [
+        "fotografía",
+        "tesoro",
+        "familiar"
+      ],
+      "spotlight": {
+        "caption": "Madre admirando el retrato impreso de graduación de Lucas.",
+        "cameraSettings": "50mm · f/1.4 · LUZ CÁLIDA",
+        "focusLabel": "TESORO FAMILIAR",
+        "showRuleOfThirds": false,
+        "visualPreset": "school-family-treasure"
+      },
+      "narration": {
+        "text": "Con el paso del tiempo, una fotografía impresa se convierte en el tesoro más valioso de toda la familia.",
+        "wordTimestamps": [
+          {
+            "word": "Con",
+            "startSec": 0.346,
+            "endSec": 0.485
+          },
+          {
+            "word": "el",
+            "startSec": 0.497,
+            "endSec": 0.624
+          },
+          {
+            "word": "paso",
+            "startSec": 0.636,
+            "endSec": 0.868
+          },
+          {
+            "word": "del",
+            "startSec": 0.879,
+            "endSec": 1.029
+          },
+          {
+            "word": "tiempo",
+            "startSec": 1.041,
+            "endSec": 1.365
+          },
+          {
+            "word": "una",
+            "startSec": 1.654,
+            "endSec": 1.804
+          },
+          {
+            "word": "fotografía",
+            "startSec": 1.816,
+            "endSec": 2.36
+          },
+          {
+            "word": "impresa",
+            "startSec": 2.372,
+            "endSec": 2.719
+          },
+          {
+            "word": "se",
+            "startSec": 2.731,
+            "endSec": 2.847
+          },
+          {
+            "word": "convierte",
+            "startSec": 2.858,
+            "endSec": 3.39
+          },
+          {
+            "word": "en",
+            "startSec": 3.402,
+            "endSec": 3.495
+          },
+          {
+            "word": "el",
+            "startSec": 3.506,
+            "endSec": 3.633
+          },
+          {
+            "word": "tesoro",
+            "startSec": 3.645,
+            "endSec": 3.992
+          },
+          {
+            "word": "más",
+            "startSec": 4.004,
+            "endSec": 4.282
+          },
+          {
+            "word": "valioso",
+            "startSec": 4.293,
+            "endSec": 4.71
+          },
+          {
+            "word": "de",
+            "startSec": 4.721,
+            "endSec": 4.871
+          },
+          {
+            "word": "toda",
+            "startSec": 4.883,
+            "endSec": 5.126
+          },
+          {
+            "word": "la",
+            "startSec": 5.138,
+            "endSec": 5.231
+          },
+          {
+            "word": "familia",
+            "startSec": 5.242,
+            "endSec": 5.751
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/scene-04-recuerdo-familiar.mp3"
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-school-04",
+          "kind": "svg-illustration",
+          "assetRefId": "obj-graduation-frame",
+          "label": "Elena observando foto de graduación de Lucas",
+          "preset": "school-family-treasure",
+          "animationIn": "fadeUp",
+          "idleMotion": "none"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l-04-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-warm-cinema",
+          "parallaxDepth": -0.45
+        },
+        {
+          "id": "l-04-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "cinematicFade",
+        "exit": "zoomOutFade",
+        "speed": 0.9
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.65,
+        "focusX": 0.62,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 15,
+        "sfx": "none"
+      },
+      "sfxCues": [],
+      "durationFrames": 210
+    },
+    {
+      "id": "scene-05-cierre-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 8.6,
+      "visualDescription": "Composición elegante en abanico de las fotografías escolares de Lucas, Sofía y graduación junto al logotipo de FotoAprendizaje y la llamada a la acción.",
+      "badge": "FOTOAPRENDIZAJE ESCOLAR",
+      "headline": "«Creamos recuerdos que duran toda la vida»",
+      "subheadline": "Sesiones escolares con calidez, puntualidad y calidad de estudio.",
+      "highlightWords": [
+        "recuerdos",
+        "toda",
+        "vida"
+      ],
+      "cta": {
+        "buttonText": "FotoAprendizaje. Tu historia también merece ser fotografiada.",
+        "summaryPoints": [
+          "Retratos naturales",
+          "Impresión profesional",
+          "Colegios y graduaciones"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Creamos recuerdos que duran toda la vida. FotoAprendizaje. Tu historia también merece ser fotografiada.",
+        "wordTimestamps": [
+          {
+            "word": "Creamos",
+            "startSec": 0.346,
+            "endSec": 0.74
+          },
+          {
+            "word": "recuerdos",
+            "startSec": 0.751,
+            "endSec": 1.214
+          },
+          {
+            "word": "que",
+            "startSec": 1.226,
+            "endSec": 1.33
+          },
+          {
+            "word": "duran",
+            "startSec": 1.342,
+            "endSec": 1.678
+          },
+          {
+            "word": "toda",
+            "startSec": 1.689,
+            "endSec": 1.932
+          },
+          {
+            "word": "la",
+            "startSec": 1.944,
+            "endSec": 2.037
+          },
+          {
+            "word": "vida",
+            "startSec": 2.048,
+            "endSec": 2.361
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 3.156,
+            "endSec": 4.302
+          },
+          {
+            "word": "Tu",
+            "startSec": 5.111,
+            "endSec": 5.18
+          },
+          {
+            "word": "historia",
+            "startSec": 5.192,
+            "endSec": 5.586
+          },
+          {
+            "word": "también",
+            "startSec": 5.597,
+            "endSec": 5.979
+          },
+          {
+            "word": "merece",
+            "startSec": 5.991,
+            "endSec": 6.35
+          },
+          {
+            "word": "ser",
+            "startSec": 6.361,
+            "endSec": 6.558
+          },
+          {
+            "word": "fotografiada",
+            "startSec": 6.569,
+            "endSec": 7.321
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-escolar-promo/audio/scene-05-cierre-cta.mp3"
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-school-05",
+          "kind": "svg-illustration",
+          "assetRefId": "gfx-school-collage",
+          "label": "Collage elegante de fotografías escolares",
+          "preset": "school-collage-outro",
+          "animationIn": "fadeUp",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [
+        {
+          "id": "l-05-bg",
+          "type": "background",
+          "zIndex": 0,
+          "visible": true,
+          "assetRefId": "bg-warm-cinema",
+          "parallaxDepth": -0.35
+        },
+        {
+          "id": "l-05-collage",
+          "type": "graphic",
+          "zIndex": 20,
+          "visible": true,
+          "assetRefId": "gfx-school-collage",
+          "parallaxDepth": 0.2
+        },
+        {
+          "id": "l-05-cap",
+          "type": "caption",
+          "zIndex": 40,
+          "visible": true,
+          "parallaxDepth": 0
+        }
+      ],
+      "animations": {
+        "entrance": "cinematicFade",
+        "exit": "none",
+        "speed": 0.95
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": [],
+      "durationFrames": 258
+    }
+  ]
+}

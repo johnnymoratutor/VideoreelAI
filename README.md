@@ -1,38 +1,44 @@
 # FotoAprendizaje Motion AI
 
-Sistema modular de producción audiovisual automatizada para generar videos verticales **9:16 (`1080×1920`)** en formato **MP4** usando **React**, **Remotion**, **TypeScript** y **FFmpeg**, con soporte opcional para el ecosistema **Google AI** (Gemini, Imagen, Veo y Google Cloud TTS).
+Sistema modular de producción audiovisual automatizada para generar videos verticales **9:16 (`1080×1920`)** en formato **MP4** usando **React**, **Remotion**, **TypeScript** y **FFmpeg**, con integración opcional y controlada para el ecosistema **Google AI** (Gemini, Imagen, Veo y Google Cloud TTS).
 
-## Estado actual — Etapa 1
+## Capacidades implementadas (Etapa 1 + Etapa 2A — Modo Local \$0)
 
-- Entorno verificado con `pnpm`, TypeScript estricto, React 19, Remotion 4 y FFmpeg/FFprobe.
-- Identidad visual moderna y 100% editable en `config/brand-fotoaprendizaje.json` (colores, tipografías, logotipo, zonas seguras y estilos de animación).
-- Guardia de seguridad para operar en modo **local (\$0)** por defecto sin activar ni consumir APIs de pago.
-- Composición de demostración vertical `1080×1920` (9:16, 30 fps) con renderizado automatizado y posprocesado FFmpeg (`+faststart`, `H.264 yuv420p`, `AAC 48kHz`).
+- **Identidad editable:** `config/brand-fotoaprendizaje.json` (colores, tipografías, logotipo SVG, zonas seguras 9:16 y física de animación).
+- **Storyboard editable (`storyboard.json`):** Contrato Zod (`VideoProjectSpec`) con escenas independientes, `StyleBible` y fichas de personaje (`CharacterSheet`).
+- **6 plantillas visuales 9:16:** `hook`, `explainer`, `steps_list`, `comparison`, `image_spotlight` y `cta_outro`.
+- **Motor de animación profesional:** `CameraRig`, `CharacterRig` SVG con expresiones y *lip-sync*, `KineticText`, `MotionObject`, ilustraciones editoriales animadas, `DynamicCaptions` sincronizados palabra por palabra y transiciones cinematográficas (`@remotion/transitions`).
+- **Audio y FFmpeg:** Soporte de importación `.wav` y `.mp3` con medición vía `ffprobe`, pista silenciosa limpia cuando no existe audio, mezcla con *auto-ducking*, normalización `-14 LUFS`, `H.264 High`, **`yuv420p`** y `+faststart`.
+- **Ecosistema Google AI preparado (deshabilitado por defecto):** Adaptador `GeminiScriptProvider` usando `@google/genai` con *Structured Outputs*, `--dry-run`, caché SHA-256 y doble guardia de seguridad (`MOTION_AI_MODE=google` + `MOTION_AI_ALLOW_PAID_APIS=true`).
 
 ## Comandos
 
 ```bash
-# Verificar herramientas y configuración local ($0)
+# Verificar entorno y guardias de costo $0
 pnpm verify:env
 
-# Verificar tipos TypeScript
+# Verificar tipos TypeScript y ejecutar pruebas unitarias
 pnpm typecheck
-
-# Ejecutar pruebas automatizadas
 pnpm test
 
-# Renderizar el video de demostración 1080x1920 en MP4
+# Etapa 1 (preservada): renderizar demo corto de 6s
 pnpm render:demo
 
-# Abrir Remotion Studio (previsualización interactiva)
+# Etapa 2A: planificar storyboard editable local ($0)
+pnpm motion:plan --topic "3 claves de luz y composición para fotos profesionales" --slug mi-reel
+
+# Probar prompt de Gemini sin consumir créditos ni red (--dry-run)
+pnpm motion:plan --topic "Cómo dominar el triángulo de exposición" --provider gemini --dry-run
+
+# Validar cualquier storyboard.json editable
+pnpm motion:validate projects/mi-reel/storyboard.json
+
+# Renderizar storyboard a MP4 1080x1920 (yuv420p + capturas por escena)
+pnpm motion:render projects/mi-reel/storyboard.json
+
+# Renderizar demo completo Etapa 2A (>= 30s, 6 plantillas)
+pnpm render:stage2-demo
+
+# Abrir Remotion Studio
 pnpm studio
 ```
-
-## Personalización de marca
-
-Edita `config/brand-fotoaprendizaje.json` para modificar:
-- `colors`: paleta de fondo, superficies, gradientes y acentos.
-- `typography`: familias tipográficas, pesos y escala de tamaños.
-- `logo`: modo (`svg`, `image` o `wordmark`), ruta del archivo en `public/`, texto y escala.
-- `animation`: preset (`cinematic`, `snappy`, `gentle`, `editorial`), física `spring`, estilo de transición y movimiento de cámara.
-- `safeZones`: márgenes seguros para Reels, TikTok y YouTube Shorts.
