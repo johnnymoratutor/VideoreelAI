@@ -160,6 +160,8 @@ export const visualPresetSchema = z.enum([
   'golden-hour',
   'ai-spark',
   'ai-workflow',
+  'school-session',
+  'retouch-layers',
   'school-portrait-boy',
   'school-friends-session',
   'school-shutter-transform',

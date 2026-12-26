@@ -1,11 +1,15 @@
 import React from 'react';
+import { useCurrentFrame } from 'remotion';
 import { type BrandConfig } from '../../../core/schema/brand.schema';
 import {
   type CharacterSheet,
   type StoryboardScene,
 } from '../../../core/schema/storyboard.schema';
 import { CharacterRig } from '../characters/CharacterRig';
-import { EditorialIllustration } from '../illustrations/EditorialIllustrations';
+import {
+  EditorialIllustration,
+  type EditorialIllustrationPreset,
+} from '../illustrations/EditorialIllustrations';
 import { AnimatedChart } from '../motion/AnimatedChart';
 import { AnimatedMask } from '../motion/AnimatedMask';
 import { KineticText } from '../motion/KineticText';
@@ -18,11 +22,32 @@ export interface ExplainerTemplateProps {
   character?: CharacterSheet;
 }
 
+const VALID_PRESETS = new Set<string>([
+  'aperture',
+  'exposure-triangle',
+  'golden-hour',
+  'rule-of-thirds',
+  'ai-spark',
+  'ai-workflow',
+  'school-session',
+  'retouch-layers',
+]);
+
 export const ExplainerSceneTemplate: React.FC<ExplainerTemplateProps> = ({
   scene,
   brand,
   character,
 }) => {
+  const frame = useCurrentFrame();
+  const rawPreset = scene.visuals[0]?.preset;
+  const resolvedPreset: EditorialIllustrationPreset =
+    rawPreset && VALID_PRESETS.has(rawPreset)
+      ? (rawPreset as EditorialIllustrationPreset)
+      : 'exposure-triangle';
+
+  const cardTiltY = Math.sin(frame / 26) * 2.5;
+  const accentSweep = ((frame * 5) % 440) - 80;
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
       {scene.badge ? (
@@ -74,7 +99,7 @@ export const ExplainerSceneTemplate: React.FC<ExplainerTemplateProps> = ({
         </AnimatedMask>
       ) : null}
 
-      {/* Visual split: live AnimatedChart OR exposure illustration + speaking CharacterRig */}
+      {/* Visual split: topic-authentic AnimatedChart OR category-specific animated illustration + speaking CharacterRig */}
       <div
         style={{
           display: 'flex',
@@ -84,7 +109,7 @@ export const ExplainerSceneTemplate: React.FC<ExplainerTemplateProps> = ({
           marginTop: 6,
         }}
       >
-        <ParallaxLayer depth={0.22} driftX={16} driftY={14} style={{ flex: 1 }}>
+        <ParallaxLayer depth={0.24} driftX={16} driftY={14} style={{ flex: 1 }}>
           {scene.stats ? (
             <AnimatedChart stats={scene.stats} brand={brand} delayFrames={14} />
           ) : (
@@ -92,24 +117,39 @@ export const ExplainerSceneTemplate: React.FC<ExplainerTemplateProps> = ({
               brand={brand}
               animationIn="slideRight"
               idleMotion="float"
-              delayFrames={16}
+              delayFrames={12}
               style={{
+                position: 'relative',
+                overflow: 'hidden',
                 display: 'flex',
                 justifyContent: 'center',
-                padding: '20px 14px',
+                padding: '18px 12px',
                 borderRadius: 28,
-                backgroundColor: 'rgba(15, 23, 42, 0.72)',
-                border: `1.5px solid ${brand.colors.primary}44`,
+                backgroundColor: 'rgba(15, 23, 42, 0.78)',
+                border: `1.5px solid ${brand.colors.primary}55`,
+                boxShadow: `0 22px 46px rgba(0,0,0,0.42)`,
+                transform: `perspective(900px) rotateY(${cardTiltY.toFixed(2)}deg)`,
               }}
             >
-              <EditorialIllustration preset="exposure-triangle" brand={brand} />
+              {/* Glowing light sweep along top edge */}
+              <div
+                style={{
+                  position: 'absolute',
+                  top: 0,
+                  left: accentSweep,
+                  width: 140,
+                  height: 3,
+                  background: `linear-gradient(90deg, transparent, ${brand.colors.accent}, transparent)`,
+                }}
+              />
+              <EditorialIllustration preset={resolvedPreset} brand={brand} compact />
             </MotionObject>
           )}
         </ParallaxLayer>
 
         {character ? (
-          <ParallaxLayer depth={0.32} driftX={12} driftY={18}>
-            <MotionObject brand={brand} animationIn="slideLeft" delayFrames={10}>
+          <ParallaxLayer depth={0.34} driftX={12} driftY={18}>
+            <MotionObject brand={brand} animationIn="slideLeft" delayFrames={8}>
               <CharacterRig
                 character={character}
                 brand={brand}

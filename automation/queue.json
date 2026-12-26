@@ -1,0 +1,153 @@
+{
+  "version": "4.0.0",
+  "updatedAt": "2026-12-25T20:48:58.952Z",
+  "lastCategoryCursor": 3,
+  "items": [
+    {
+      "id": "post-2026-w52-1-camaras",
+      "idempotencyKey": "a72897db3ddc1782ec450279",
+      "weekId": "2026-W52",
+      "slotIndex": 0,
+      "category": "camaras",
+      "topicId": "cam-triangulo-exposicion",
+      "topicTitle": "Triángulo de exposición sin enredos: apertura, velocidad e ISO",
+      "projectSlug": "auto-a1-triangulo-exposicion-2026-w52",
+      "storyboardPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-a1-triangulo-exposicion-2026-w52/storyboard.json",
+      "mp4Path": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-a1-triangulo-exposicion-2026-w52/auto-a1-triangulo-exposicion-2026-w52-9x16.mp4",
+      "scheduledIso": "2026-12-25T16:00:00.000Z",
+      "scheduledLocalLabel": "Viernes 2026-12-25 12:00 (RD · UTC-4)",
+      "timezone": "America/Santo_Domingo",
+      "status": "scheduled",
+      "publishMode": "dry-run",
+      "copy": {
+        "hookLine": "¿Tus fotos salen oscuras o borrosas? Domina los 3 ajustes que controlan toda fotografía.",
+        "learningSummary": "Cada foto depende del equilibrio entre apertura, velocidad de obturación e ISO. Cuando mueves uno, compensas con otro. En este video de manejo de cámaras repasamos apertura (f/), velocidad (1/s), iso inteligente para que puedas aplicarlo desde tu próxima sesión.",
+        "practicalTip": "Consejo práctico: Practica hoy en modo Prioridad de Apertura (A o Av) fijando ISO automático con límite máximo de 1600 y velocidad mínima de 1/125 s.",
+        "engagementQuestion": "¿Cuál de los tres ajustes te costó más entender al principio: apertura, velocidad o ISO?",
+        "followCta": "Guarda este video para volver a consultarlo y sigue a @fotoaprendizaje si quieres seguir aprendiendo fotografía con explicaciones claras y reales cada semana.",
+        "hashtags": [
+          "#FotoAprendizaje",
+          "#TrianguloDeExposicion",
+          "#AprenderFotografia",
+          "#ModoManual",
+          "#FotografiaParaPrincipiantes",
+          "#CursoDeFotografia"
+        ],
+        "fullCaption": "¿Tus fotos salen oscuras o borrosas? Domina los 3 ajustes que controlan toda fotografía.\n\nCada foto depende del equilibrio entre apertura, velocidad de obturación e ISO. Cuando mueves uno, compensas con otro. En este video de manejo de cámaras repasamos apertura (f/), velocidad (1/s), iso inteligente para que puedas aplicarlo desde tu próxima sesión.\n\nConsejo práctico: Practica hoy en modo Prioridad de Apertura (A o Av) fijando ISO automático con límite máximo de 1600 y velocidad mínima de 1/125 s.\n\n¿Cuál de los tres ajustes te costó más entender al principio: apertura, velocidad o ISO?\n\nGuarda este video para volver a consultarlo y sigue a @fotoaprendizaje si quieres seguir aprendiendo fotografía con explicaciones claras y reales cada semana.\n\n#FotoAprendizaje #TrianguloDeExposicion #AprenderFotografia #ModoManual #FotografiaParaPrincipiantes #CursoDeFotografia",
+        "characterCount": 874
+      },
+      "qualityCheck": {
+        "passed": true,
+        "ffprobeValid": true,
+        "continuityScore": 70,
+        "durationSec": 49.23,
+        "fileSizeMb": 21.57,
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "errors": []
+      },
+      "attempts": 0,
+      "createdAt": "2026-12-24T19:42:15.136Z",
+      "updatedAt": "2026-12-24T20:10:49.841Z"
+    },
+    {
+      "id": "post-2026-w53-2-fotografia-escolar",
+      "idempotencyKey": "c3344d3abd492b728fea1fb1",
+      "weekId": "2026-W53",
+      "slotIndex": 1,
+      "category": "fotografia-escolar",
+      "topicId": "esc-conseguir-primer-colegio",
+      "topicTitle": "Cómo conseguir tu primer colegio y organizar una sesión escolar rentable",
+      "projectSlug": "auto-b1-conseguir-primer-colegio-2026-w53",
+      "storyboardPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-b1-conseguir-primer-colegio-2026-w53/storyboard.json",
+      "mp4Path": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-b1-conseguir-primer-colegio-2026-w53/auto-b1-conseguir-primer-colegio-2026-w53-9x16.mp4",
+      "scheduledIso": "2026-12-28T16:00:00.000Z",
+      "scheduledLocalLabel": "Lunes 2026-12-28 12:00 (RD · UTC-4)",
+      "timezone": "America/Santo_Domingo",
+      "status": "published",
+      "publishMode": "live",
+      "copy": {
+        "hookLine": "¿Quieres vivir de la fotografía escolar? 3 pasos probados para cerrar tu primer colegio sin improvisar.",
+        "learningSummary": "La dirección quiere cero caos en el horario de clases, trato respetuoso con los niños y entregas impecables para las familias. En este video de fotografía escolar repasamos muestra física, logística por curso, paquetes escalonados para que puedas aplicarlo desde tu próxima sesión.",
+        "practicalTip": "Consejo práctico: Antes de visitar un colegio, lleva un dossier impreso de 4 páginas con un cronograma de ejemplo y dos retratos escolares en papel mate fine-art.",
+        "engagementQuestion": "¿Ya trabajas en fotografía escolar o te gustaría cerrar tu primer colegio este año?",
+        "followCta": "Guarda este video para volver a consultarlo y sigue a @fotoaprendizaje si quieres seguir aprendiendo fotografía con explicaciones claras y reales cada semana.",
+        "hashtags": [
+          "#FotoAprendizaje",
+          "#FotografiaEscolar",
+          "#NegocioFotografico",
+          "#FotografosEscolares",
+          "#EmprenderEnFotografia",
+          "#Graduaciones"
+        ],
+        "fullCaption": "¿Quieres vivir de la fotografía escolar? 3 pasos probados para cerrar tu primer colegio sin improvisar.\n\nLa dirección quiere cero caos en el horario de clases, trato respetuoso con los niños y entregas impecables para las familias. En este video de fotografía escolar repasamos muestra física, logística por curso, paquetes escalonados para que puedas aplicarlo desde tu próxima sesión.\n\nConsejo práctico: Antes de visitar un colegio, lleva un dossier impreso de 4 páginas con un cronograma de ejemplo y dos retratos escolares en papel mate fine-art.\n\n¿Ya trabajas en fotografía escolar o te gustaría cerrar tu primer colegio este año?\n\nGuarda este video para volver a consultarlo y sigue a @fotoaprendizaje si quieres seguir aprendiendo fotografía con explicaciones claras y reales cada semana.\n\n#FotoAprendizaje #FotografiaEscolar #NegocioFotografico #FotografosEscolares #EmprenderEnFotografia #Graduaciones",
+        "characterCount": 910
+      },
+      "qualityCheck": {
+        "passed": true,
+        "ffprobeValid": true,
+        "continuityScore": 70,
+        "durationSec": 50.97,
+        "fileSizeMb": 24.18,
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "errors": []
+      },
+      "attempts": 1,
+      "publishedMediaId": "make-c3344d3abd49",
+      "publishedAt": "2026-12-25T20:48:58.951Z",
+      "createdAt": "2026-12-24T19:42:27.495Z",
+      "updatedAt": "2026-12-25T20:48:58.952Z"
+    },
+    {
+      "id": "post-2026-w53-3-retoque",
+      "idempotencyKey": "e8cf1d957cf0d0a0dd6e35b3",
+      "weekId": "2026-W53",
+      "slotIndex": 2,
+      "category": "retoque",
+      "topicId": "ret-piel-natural-photoshop",
+      "topicTitle": "Retoque natural de piel y color en Photoshop sin perder textura real",
+      "projectSlug": "auto-c1-retoque-piel-natural-2026-w53",
+      "storyboardPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-c1-retoque-piel-natural-2026-w53/storyboard.json",
+      "mp4Path": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-c1-retoque-piel-natural-2026-w53/auto-c1-retoque-piel-natural-2026-w53-9x16.mp4",
+      "scheduledIso": "2026-12-30T22:00:00.000Z",
+      "scheduledLocalLabel": "Miércoles 2026-12-30 18:00 (RD · UTC-4)",
+      "timezone": "America/Santo_Domingo",
+      "status": "scheduled",
+      "publishMode": "dry-run",
+      "copy": {
+        "hookLine": "¡Deja de dejar la piel como plástico! El secreto del retoque editorial que conserva cada poro.",
+        "learningSummary": "Cuando corriges rojeces y sombras por separado de los poros, el rostro luce descansado, luminoso y cien por ciento humano. En este video de retoque fotográfico repasamos limpieza puntual, tono sin borrar poros, color y contraste real para que puedas aplicarlo desde tu próxima sesión.",
+        "practicalTip": "Consejo práctico: Al terminar cualquier retoque de piel, baja la opacidad del grupo de retoque al 70% y aléjate un metro de la pantalla: si se ve natural de lejos y de cerca, está listo.",
+        "engagementQuestion": "¿Qué técnica prefieres para retocar retratos: separación de frecuencias o Dodge & Burn?",
+        "followCta": "Guarda este video para volver a consultarlo y sigue a @fotoaprendizaje si quieres seguir aprendiendo fotografía con explicaciones claras y reales cada semana.",
+        "hashtags": [
+          "#FotoAprendizaje",
+          "#RetoqueFotografico",
+          "#PhotoshopEnEspanol",
+          "#RetoqueDePiel",
+          "#EdicionFotografica",
+          "#FotografiaDeRetrato"
+        ],
+        "fullCaption": "¡Deja de dejar la piel como plástico! El secreto del retoque editorial que conserva cada poro.\n\nCuando corriges rojeces y sombras por separado de los poros, el rostro luce descansado, luminoso y cien por ciento humano. En este video de retoque fotográfico repasamos limpieza puntual, tono sin borrar poros, color y contraste real para que puedas aplicarlo desde tu próxima sesión.\n\nConsejo práctico: Al terminar cualquier retoque de piel, baja la opacidad del grupo de retoque al 70% y aléjate un metro de la pantalla: si se ve natural de lejos y de cerca, está listo.\n\n¿Qué técnica prefieres para retocar retratos: separación de frecuencias o Dodge & Burn?\n\nGuarda este video para volver a consultarlo y sigue a @fotoaprendizaje si quieres seguir aprendiendo fotografía con explicaciones claras y reales cada semana.\n\n#FotoAprendizaje #RetoqueFotografico #PhotoshopEnEspanol #RetoqueDePiel #EdicionFotografica #FotografiaDeRetrato",
+        "characterCount": 931
+      },
+      "qualityCheck": {
+        "passed": true,
+        "ffprobeValid": true,
+        "continuityScore": 70,
+        "durationSec": 49.37,
+        "fileSizeMb": 21.94,
+        "width": 1080,
+        "height": 1920,
+        "pixFmt": "yuv420p",
+        "errors": []
+      },
+      "attempts": 0,
+      "createdAt": "2026-12-24T19:42:41.381Z",
+      "updatedAt": "2026-12-24T20:10:49.977Z"
+    }
+  ]
+}

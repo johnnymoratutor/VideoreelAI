@@ -1,0 +1,25 @@
+{
+  "timezone": "America/Santo_Domingo",
+  "utcOffsetHours": -4,
+  "videosPerWeek": 3,
+  "noRepeatWeeks": 8,
+  "igHandle": "@fotoaprendizaje",
+  "website": "fotoaprendizaje.com",
+  "publishMode": "dry-run",
+  "loginRoute": "make-webhook",
+  "maxRetries": 3,
+  "slots": [
+    {
+      "dayOfWeek": 1,
+      "timeHHmm": "12:00"
+    },
+    {
+      "dayOfWeek": 3,
+      "timeHHmm": "18:00"
+    },
+    {
+      "dayOfWeek": 5,
+      "timeHHmm": "12:00"
+    }
+  ]
+}

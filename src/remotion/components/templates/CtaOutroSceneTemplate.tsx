@@ -1,4 +1,5 @@
 import React from 'react';
+import { interpolate, useCurrentFrame } from 'remotion';
 import { type BrandConfig } from '../../../core/schema/brand.schema';
 import {
   type CharacterSheet,
@@ -22,6 +23,7 @@ export const CtaOutroSceneTemplate: React.FC<CtaOutroTemplateProps> = ({
   character,
   characters = [],
 }) => {
+  const frame = useCurrentFrame();
   const cta = scene.cta ?? {
     buttonText: 'Aprende más en FotoAprendizaje',
     summaryPoints: ['Práctica guiada', 'Comunidad activa'],
@@ -30,6 +32,8 @@ export const CtaOutroSceneTemplate: React.FC<CtaOutroTemplateProps> = ({
   };
 
   const hasSchoolCollage = scene.visuals.some((v) => v.preset === 'school-collage-outro');
+  const ringPulse = (frame % 48) / 48;
+  const sheenX = interpolate((frame % 70) / 70, [0, 1], [-220, 1020]);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24, textAlign: 'center' }}>
@@ -42,16 +46,31 @@ export const CtaOutroSceneTemplate: React.FC<CtaOutroTemplateProps> = ({
           />
         </MotionObject>
       ) : character ? (
-        <MotionObject brand={brand} animationIn="popScale" delayFrames={4}>
-          <CharacterRig
-            character={character}
-            brand={brand}
-            expression={scene.character?.expression ?? 'happy'}
-            lipSyncEnabled={scene.character?.lipSyncEnabled ?? true}
-            wordTimestamps={scene.narration.wordTimestamps}
-            scale={0.95}
+        <div style={{ position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+          {/* Concentric radiating pulse ring behind waving mentor */}
+          <div
+            style={{
+              position: 'absolute',
+              width: 310,
+              height: 310,
+              borderRadius: '50%',
+              border: `2.5px solid ${brand.colors.accent}`,
+              opacity: interpolate(ringPulse, [0, 0.2, 1], [0, 0.55, 0]),
+              transform: `scale(${interpolate(ringPulse, [0, 1], [0.78, 1.32]).toFixed(3)})`,
+              pointerEvents: 'none',
+            }}
           />
-        </MotionObject>
+          <MotionObject brand={brand} animationIn="popScale" delayFrames={4}>
+            <CharacterRig
+              character={character}
+              brand={brand}
+              expression={scene.character?.expression ?? 'happy'}
+              lipSyncEnabled={scene.character?.lipSyncEnabled ?? true}
+              wordTimestamps={scene.narration.wordTimestamps}
+              scale={0.95}
+            />
+          </MotionObject>
+        </div>
       ) : null}
 
       <KineticText
@@ -95,6 +114,7 @@ export const CtaOutroSceneTemplate: React.FC<CtaOutroTemplateProps> = ({
                 fontWeight: 700,
                 fontSize: 22,
                 color: brand.colors.textPrimary,
+                transform: `translateY(${(Math.sin(frame / 14 + idx * 1.4) * 3).toFixed(1)}px)`,
               }}
             >
               ✓ {pt}
@@ -103,10 +123,12 @@ export const CtaOutroSceneTemplate: React.FC<CtaOutroTemplateProps> = ({
         ))}
       </div>
 
-      {/* Pulsing CTA banner */}
-      <MotionObject brand={brand} animationIn="popScale" idleMotion="pulse" delayFrames={26} style={{ width: '100%' }}>
+      {/* Pulsing CTA banner with glossy animated light sheen */}
+      <MotionObject brand={brand} animationIn="popScale" idleMotion="pulse" delayFrames={24} style={{ width: '100%' }}>
         <div
           style={{
+            position: 'relative',
+            overflow: 'hidden',
             padding: '24px 30px',
             borderRadius: 24,
             background: `linear-gradient(90deg, ${brand.colors.accent}, #FDE68A)`,
@@ -115,14 +137,26 @@ export const CtaOutroSceneTemplate: React.FC<CtaOutroTemplateProps> = ({
             fontWeight: 800,
             fontSize: 30,
             lineHeight: 1.24,
-            boxShadow: `0 20px 44px ${brand.colors.accent}38`,
+            boxShadow: `0 20px 44px ${brand.colors.accent}45`,
           }}
         >
+          <div
+            style={{
+              position: 'absolute',
+              top: -20,
+              left: sheenX,
+              width: 140,
+              height: 160,
+              background: 'linear-gradient(90deg, transparent, rgba(255,255,255,0.62), transparent)',
+              transform: 'rotate(20deg)',
+              pointerEvents: 'none',
+            }}
+          />
           {cta.buttonText}
         </div>
       </MotionObject>
 
-      <MotionObject brand={brand} animationIn="fadeUp" delayFrames={32} style={{ width: '100%' }}>
+      <MotionObject brand={brand} animationIn="fadeUp" delayFrames={30} style={{ width: '100%' }}>
         <div
           style={{
             display: 'flex',

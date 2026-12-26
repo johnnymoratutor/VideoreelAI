@@ -24,6 +24,18 @@ import {
   type RenderAnimaticResult,
   type RenderStoryboardResult,
 } from '../media/render-service';
+import { EDITORIAL_TOPIC_BANK } from '../automation/editorial/topic-bank';
+import {
+  readSavedConnectionReport,
+  verifyInstagramConnection,
+} from '../automation/instagram/connect';
+import { fetchReelInsights } from '../automation/instagram/insights';
+import {
+  dispatchScheduledPublications,
+  runWeeklyEditorialBatch,
+} from '../automation/orchestrator/weekly-runner';
+import { AutomationStore } from '../automation/queue/store';
+import { CATEGORY_LABELS } from '../automation/schema/automation.schema';
 
 interface ExportJobState {
   jobId: string;
@@ -620,6 +632,144 @@ export function createStudioApiServer(): http.Server {
           'Access-Control-Allow-Origin': '*',
         });
         createReadStream(mp4Path).pipe(res);
+        return;
+      }
+
+      // =========================================================================
+      // STAGE 4: AUTOMATION & EDITORIAL CONTROL PANEL API (STRICT DRY-RUN LOCK)
+      // =========================================================================
+      const automationStore = new AutomationStore();
+
+      if (method === 'GET' && pathname === '/api/automation/state') {
+        const [config, queue, history, projects, connection] = await Promise.all([
+          automationStore.loadConfig(),
+          automationStore.loadQueue(),
+          automationStore.loadHistory(),
+          listSavedProjects(),
+          readSavedConnectionReport(),
+        ]);
+        sendJson(res, 200, {
+          config,
+          queue,
+          history,
+          categories: CATEGORY_LABELS,
+          topicCount: EDITORIAL_TOPIC_BANK.length,
+          liveCredentialsConfigured: Boolean(process.env.INSTAGRAM_ACCESS_TOKEN),
+          connection,
+          projects,
+        });
+        return;
+      }
+
+      if (method === 'POST' && pathname === '/api/automation/verify-connection') {
+        const cfg = await automationStore.loadConfig();
+        const report = await verifyInstagramConnection({ targetHandle: cfg.igHandle });
+        sendJson(res, report.connected ? 200 : 400, { report });
+        return;
+      }
+
+      if (method === 'POST' && pathname === '/api/automation/config') {
+        const body = await readJsonBody(req);
+        const saved = await automationStore.saveConfig({
+          slots: Array.isArray(body.slots)
+            ? (body.slots as Array<{ dayOfWeek: number; timeHHmm: string }>)
+            : undefined,
+          noRepeatWeeks:
+            typeof body.noRepeatWeeks === 'number' ? body.noRepeatWeeks : undefined,
+          igHandle: typeof body.igHandle === 'string' ? body.igHandle : undefined,
+          // Never allow turning live mode on via web API without explicit env unlock
+          publishMode: 'dry-run',
+        });
+        sendJson(res, 200, { config: saved });
+        return;
+      }
+
+      if (method === 'POST' && pathname === '/api/automation/run-weekly') {
+        const body = await readJsonBody(req);
+        const result = await runWeeklyEditorialBatch({
+          renderVideos: Boolean(body.renderVideos),
+          store: automationStore,
+        });
+        sendJson(res, 200, result);
+        return;
+      }
+
+      if (method === 'POST' && pathname === '/api/automation/publish-dry-run') {
+        const body = await readJsonBody(req);
+        const cfg = await automationStore.loadConfig();
+        if (cfg.publishMode === 'live' && process.env.INSTAGRAM_PUBLISH_MODE === 'live') {
+          sendJson(res, 403, {
+            error: 'Este endpoint es exclusivo de simulación DRY-RUN.',
+          });
+          return;
+        }
+        const outcome = await dispatchScheduledPublications({
+          includeFutureInDryRun: body.includeFutureInDryRun !== false,
+          store: automationStore,
+        });
+        sendJson(res, 200, outcome);
+        return;
+      }
+
+      if (method === 'GET' && pathname === '/api/automation/insights') {
+        const [config, history] = await Promise.all([
+          automationStore.loadConfig(),
+          automationStore.loadHistory(),
+        ]);
+        const mediaIds = history.entries
+          .map((e) => e.mediaId)
+          .filter((id): id is string => Boolean(id))
+          .slice(0, 12);
+        const snapshots = await Promise.all(
+          mediaIds.map(async (mediaId) => ({
+            mediaId,
+            ...(await fetchReelInsights(mediaId, config)),
+          })),
+        );
+        sendJson(res, 200, { snapshots });
+        return;
+      }
+
+      const postCopyMatch = pathname.match(/^\/api\/automation\/posts\/([a-zA-Z0-9_-]+)\/copy$/);
+      if (method === 'POST' && postCopyMatch) {
+        const postId = postCopyMatch[1]!;
+        const body = await readJsonBody(req);
+        const item = await automationStore.updatePostCopy(postId, String(body.fullCaption ?? ''));
+        sendJson(res, 200, { item });
+        return;
+      }
+
+      const postVideoMatch = pathname.match(/^\/api\/automation\/posts\/([a-zA-Z0-9_-]+)\/video$/);
+      if (method === 'POST' && postVideoMatch) {
+        const postId = postVideoMatch[1]!;
+        const body = await readJsonBody(req);
+        const slug = assertSafeSlug(String(body.projectSlug ?? ''));
+        const sbPath = path.join(PROJECTS_ROOT, slug, 'storyboard.json');
+        if (!existsSync(sbPath)) {
+          sendJson(res, 404, { error: `No existe storyboard.json para "${slug}".` });
+          return;
+        }
+        const candidateMp4 = path.join(PROJECTS_ROOT, slug, `${slug}-9x16.mp4`);
+        const item = await automationStore.replacePostVideo(
+          postId,
+          slug,
+          sbPath,
+          existsSync(candidateMp4) ? candidateMp4 : undefined,
+        );
+        sendJson(res, 200, { item });
+        return;
+      }
+
+      const postCancelMatch = pathname.match(/^\/api\/automation\/posts\/([a-zA-Z0-9_-]+)\/cancel$/);
+      if (method === 'POST' && postCancelMatch) {
+        const postId = postCancelMatch[1]!;
+        const body = await readJsonBody(req);
+        const reason =
+          typeof body.reason === 'string' && body.reason.trim()
+            ? body.reason.trim()
+            : 'Cancelada por el usuario';
+        const item = await automationStore.cancelPost(postId, reason);
+        sendJson(res, 200, { item });
         return;
       }
 

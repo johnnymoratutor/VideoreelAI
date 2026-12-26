@@ -1,0 +1,20 @@
+[
+  {
+    "id": "shot-1-hook",
+    "text": "Tus fotos salen oscuras o movidas? El secreto profesional está en solo tres controles.",
+    "wav": "projects/prototipo-3d-triangulo/audio/shot-1-hook.wav",
+    "durationSec": 5.503
+  },
+  {
+    "id": "shot-2-triangle",
+    "text": "Apertura para la luz y el desenfoque, velocidad para congelar el movimiento, y el iso para la sensibilidad.",
+    "wav": "projects/prototipo-3d-triangulo/audio/shot-2-triangle.wav",
+    "durationSec": 6.911
+  },
+  {
+    "id": "shot-3-cta",
+    "text": "Domina el triángulo de exposición aquí en Foto Aprendizaje.",
+    "wav": "projects/prototipo-3d-triangulo/audio/shot-3-cta.wav",
+    "durationSec": 3.838
+  }
+]

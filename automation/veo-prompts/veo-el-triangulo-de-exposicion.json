@@ -1,0 +1,58 @@
+{
+  "topic": "El Triángulo de Exposición",
+  "slug": "veo-el-triangulo-de-exposicion",
+  "category": "Manejo de Cámaras",
+  "aspectRatio": "9:16",
+  "masterReferenceFile": "johnny-pixar-master-ref.jpg",
+  "characterAnchor": "3D Disney Pixar animated character strictly matching the attached reference image of Johnny: warm golden-brown skin, crisp close-cropped curly dark short fade haircut, bold matte-black rectangular Wayfarer eyeglasses, neat dark mustache and sculpted salt-and-pepper chin beard, warm charismatic smile, wearing a tailored brown leather moto jacket over a dark charcoal crewneck t-shirt and a black-and-red DSLR camera strap around his neck",
+  "shots": [
+    {
+      "shotNumber": 1,
+      "id": "shot-01-hook",
+      "title": "Gancho visual (0–8s)",
+      "durationSec": 8,
+      "setting": "cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind",
+      "cameraDirection": "Medium close-up, slow cinematic dolly-in at eye level",
+      "veoPrompt": "3D Disney Pixar animated character strictly matching the attached reference image of Johnny: warm golden-brown skin, crisp close-cropped curly dark short fade haircut, bold matte-black rectangular Wayfarer eyeglasses, neat dark mustache and sculpted salt-and-pepper chin beard, warm charismatic smile, wearing a tailored brown leather moto jacket over a dark charcoal crewneck t-shirt and a black-and-red DSLR camera strap around his neck. He stands inside a cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind, holding his mirrorless camera with one hand and gesturing warmly toward the viewer with the other as he asks an intriguing question about \"El Triángulo de Exposición\". Medium close-up shot with a smooth slow dolly-in and shallow depth of field. Vertical 9:16 cinema framing, Pixar feature-film lighting, smooth organic hand gestures and natural eye blinks, speaking expressively toward the camera with friendly energy. CRITICAL: ZERO on-screen text, ZERO subtitles, ZERO logos, ZERO watermarks, silent/ambient audio only (no garbled speech needed because external studio voiceover will be synced).",
+      "spanishNarration": "¿Sabías que dominar el triángulo de exposición puede transformar por completo la calidad de tus fotografías desde hoy?",
+      "overlayTitle": "EL TRIÁNGULO DE EXPOSICIÓN",
+      "overlayHighlight": "CLAVE PROFESIONAL"
+    },
+    {
+      "shotNumber": 2,
+      "id": "shot-02-demo",
+      "title": "Demostración con cámara (8–16s)",
+      "durationSec": 8,
+      "setting": "cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind",
+      "cameraDirection": "Three-quarter medium shot shifting slightly toward the camera lens",
+      "veoPrompt": "3D Disney Pixar animated character strictly matching the attached reference image of Johnny: warm golden-brown skin, crisp close-cropped curly dark short fade haircut, bold matte-black rectangular Wayfarer eyeglasses, neat dark mustache and sculpted salt-and-pepper chin beard, warm charismatic smile, wearing a tailored brown leather moto jacket over a dark charcoal crewneck t-shirt and a black-and-red DSLR camera strap around his neck. Inside the same cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind, he raises his mirrorless camera slightly and adjusts the lens aperture ring while smiling and explaining the core technique of \"El Triángulo de Exposición\" with expressive hand motions. Subtle 3D orbital camera drift and golden rim light reflecting off the glass lens. Vertical 9:16 cinema framing, Pixar feature-film lighting, smooth organic hand gestures and natural eye blinks, speaking expressively toward the camera with friendly energy. CRITICAL: ZERO on-screen text, ZERO subtitles, ZERO logos, ZERO watermarks, silent/ambient audio only (no garbled speech needed because external studio voiceover will be synced).",
+      "spanishNarration": "El secreto no está en tener el equipo más caro, sino en controlar la luz y el ajuste exacto antes de presionar el obturador.",
+      "overlayTitle": "AJUSTE EN CÁMARA",
+      "overlayHighlight": "LUZ + CONTROL"
+    },
+    {
+      "shotNumber": 3,
+      "id": "shot-03-result",
+      "title": "Aplicación práctica (16–24s)",
+      "durationSec": 8,
+      "setting": "cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind",
+      "cameraDirection": "Dynamic medium shot with slight upward heroic angle",
+      "veoPrompt": "3D Disney Pixar animated character strictly matching the attached reference image of Johnny: warm golden-brown skin, crisp close-cropped curly dark short fade haircut, bold matte-black rectangular Wayfarer eyeglasses, neat dark mustache and sculpted salt-and-pepper chin beard, warm charismatic smile, wearing a tailored brown leather moto jacket over a dark charcoal crewneck t-shirt and a black-and-red DSLR camera strap around his neck. Inside the same cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind, he checks the back screen of his camera, lights up with an excited Pixar smile of satisfaction, and looks back up at the viewer pointing warmly to emphasize a practical tip about \"El Triángulo de Exposición\". Warm golden sunlight glow and rich cinema bokeh. Vertical 9:16 cinema framing, Pixar feature-film lighting, smooth organic hand gestures and natural eye blinks, speaking expressively toward the camera with friendly energy. CRITICAL: ZERO on-screen text, ZERO subtitles, ZERO logos, ZERO watermarks, silent/ambient audio only (no garbled speech needed because external studio voiceover will be synced).",
+      "spanishNarration": "Aplica este ajuste en tu próxima sesión y verás cómo tus imágenes ganan nitidez, color y emoción real.",
+      "overlayTitle": "RESULTADO REAL",
+      "overlayHighlight": "APLÍCALO HOY"
+    },
+    {
+      "shotNumber": 4,
+      "id": "shot-04-cta",
+      "title": "Cierre y llamada a la acción (24–32s)",
+      "durationSec": 8,
+      "setting": "cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind",
+      "cameraDirection": "Warm close-up portrait, gentle push-in with confident friendly nod",
+      "veoPrompt": "3D Disney Pixar animated character strictly matching the attached reference image of Johnny: warm golden-brown skin, crisp close-cropped curly dark short fade haircut, bold matte-black rectangular Wayfarer eyeglasses, neat dark mustache and sculpted salt-and-pepper chin beard, warm charismatic smile, wearing a tailored brown leather moto jacket over a dark charcoal crewneck t-shirt and a black-and-red DSLR camera strap around his neck. Inside the same cozy modern photography studio with warm golden tungsten softbox on the left, subtle cyan rim light on the right, shelves with vintage cameras and creamy cinematic bokeh behind, warm close-up portrait as he holds his camera comfortably at chest height, smiles warmly with bright expressive eyes, gives a friendly thumbs-up/open-hand welcoming gesture, and nods with confidence toward the viewer. Vertical 9:16 cinema framing, Pixar feature-film lighting, smooth organic hand gestures and natural eye blinks, speaking expressively toward the camera with friendly energy. CRITICAL: ZERO on-screen text, ZERO subtitles, ZERO logos, ZERO watermarks, silent/ambient audio only (no garbled speech needed because external studio voiceover will be synced).",
+      "spanishNarration": "Guarda este consejo y síguenos en Foto Aprendizaje para llevar tu fotografía al siguiente nivel.",
+      "overlayTitle": "FOTOAPRENDIZAJE",
+      "overlayHighlight": "@fotoaprendizaje"
+    }
+  ]
+}

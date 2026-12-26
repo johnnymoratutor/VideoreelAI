@@ -1,0 +1,266 @@
+{
+  "version": "3.0.0",
+  "projectSlug": "auto-e1-composicion-mirada-tercios-2026-w53",
+  "updatedAt": "2026-12-24T19:25:57.339Z",
+  "artDirectionSummary": "Motion graphics educativo profesional FotoAprendizaje · Categoría E: Consejos y educación fotográfica · Iluminación: Estudio editorial moderno con acentos cálidos dorados y cian",
+  "visualScript": [
+    {
+      "sceneId": "scene-01-hook",
+      "order": 1,
+      "shotCode": "SH-01",
+      "shotType": "medium-close",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Gancho de 3 segundos con tipografía cinética y gráfico rule-of-thirds.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "wonder",
+      "lightingMood": "golden-hour",
+      "renderMode": "motion-template",
+      "environmentId": "env-principal",
+      "characterIds": [
+        "mentor-fotoaprendizaje"
+      ],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "match-zoom",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-01: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-02-explainer",
+      "order": 2,
+      "shotCode": "SH-02",
+      "shotType": "medium",
+      "cameraAngle": "eye-level",
+      "framingRule": "rule-of-thirds-left",
+      "subjectAction": "Explicación clara con mentor animado y dato verificado: La regla de los tercios divide el encuadre en 9 zonas; situar los ojos cerca de las intersecciones superiores crea equilibrio visual..",
+      "gazeDirection": "right",
+      "emotionalBeat": "warmth",
+      "lightingMood": "golden-hour",
+      "renderMode": "motion-template",
+      "environmentId": "env-principal",
+      "characterIds": [
+        "mentor-fotoaprendizaje"
+      ],
+      "wardrobeNotes": "Vestuario estándar (jacket)",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "whip-pan",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-02: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-03-steps",
+      "order": 3,
+      "shotCode": "SH-03",
+      "shotType": "wide",
+      "cameraAngle": "over-shoulder",
+      "framingRule": "rule-of-thirds-right",
+      "subjectAction": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "gazeDirection": "left",
+      "emotionalBeat": "wonder",
+      "lightingMood": "golden-hour",
+      "renderMode": "motion-template",
+      "environmentId": "env-principal",
+      "characterIds": [],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cross-dissolve",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-03: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-04-comparison",
+      "order": 4,
+      "shotCode": "SH-04",
+      "shotType": "wide",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Comparativa visual clara entre error común y técnica profesional.",
+      "gazeDirection": "right",
+      "emotionalBeat": "wonder",
+      "lightingMood": "golden-hour",
+      "renderMode": "motion-template",
+      "environmentId": "env-principal",
+      "characterIds": [
+        "mentor-fotoaprendizaje"
+      ],
+      "wardrobeNotes": "",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cross-dissolve",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Encuadre SH-04: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "captionSafeBottomPx": 340,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-05-cta",
+      "order": 5,
+      "shotCode": "SH-05",
+      "shotType": "collage",
+      "cameraAngle": "eye-level",
+      "framingRule": "rule-of-thirds-left",
+      "subjectAction": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "call-to-action",
+      "lightingMood": "golden-hour",
+      "renderMode": "motion-template",
+      "environmentId": "env-principal",
+      "characterIds": [
+        "mentor-fotoaprendizaje"
+      ],
+      "wardrobeNotes": "Vestuario estándar (jacket)",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1C1410",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cut",
+      "audioLeadSec": 0,
+      "directorNotes": "Encuadre SH-05: mantener legibilidad total dentro de zonas seguras 9:16.",
+      "captionSafeBottomPx": 355,
+      "approvalStatus": "approved"
+    }
+  ],
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "representationMode": "vector-rig",
+      "expressionAssetPaths": {},
+      "wardrobeByScene": {
+        "scene-02-explainer": "Vestuario estándar (jacket)",
+        "scene-05-cta": "Vestuario estándar (jacket)"
+      },
+      "palette": {
+        "primary": "#1D4ED8",
+        "secondary": "#1E293B",
+        "accent": "#F59E0B"
+      },
+      "personalityNotes": "Friendly photography instructor with camera strap and warm editorial look",
+      "consistencyAnchors": [
+        "Tono de piel: #E8BC96",
+        "Cabello (short): #1E293B",
+        "Vestuario base: jacket"
+      ],
+      "directorNotes": "Revisar proporciones, paleta y vestuario antes de aprobar el personaje.",
+      "version": 1,
+      "status": "approved",
+      "approvedAt": "2026-12-24T19:25:57.339Z"
+    }
+  ],
+  "environments": [
+    {
+      "id": "env-principal",
+      "name": "Escenario principal · illustrated-storytelling",
+      "locationDescription": "Motion graphics educativo profesional FotoAprendizaje · Categoría E: Consejos y educación fotográfica. Atmósfera: Contraste editorial nítido, tipografía cinética y diagramas animados.",
+      "timeOfDay": "Estudio editorial moderno con acentos cálidos dorados y cian",
+      "lightingMood": "golden-hour",
+      "lightDirection": "top-right",
+      "palette": {
+        "key": "#F59E0B",
+        "shadow": "#090D16",
+        "accent": "#38BDF8",
+        "atmosphere": "#E2E8F0"
+      },
+      "depthLayers": {},
+      "directorNotes": "Escenario base editable; puedes cargar capas locales bg/mid/fg para paralaje 2.5D real.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T19:25:57.339Z"
+    }
+  ],
+  "colorScript": [
+    {
+      "sceneId": "scene-01-hook",
+      "order": 1,
+      "shotCode": "SH-01",
+      "emotionalBeat": "wonder",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-02-explainer",
+      "order": 2,
+      "shotCode": "SH-02",
+      "emotionalBeat": "warmth",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-03-steps",
+      "order": 3,
+      "shotCode": "SH-03",
+      "emotionalBeat": "wonder",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-04-comparison",
+      "order": 4,
+      "shotCode": "SH-04",
+      "emotionalBeat": "wonder",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-05-cta",
+      "order": 5,
+      "shotCode": "SH-05",
+      "emotionalBeat": "call-to-action",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1C1410",
+      "accentColor": "#F59E0B",
+      "lightingMood": "golden-hour"
+    }
+  ],
+  "gate": {
+    "visualScriptApproved": true,
+    "charactersApproved": true,
+    "environmentsApproved": true,
+    "storyboardApproved": true,
+    "animaticApproved": true,
+    "approvedBy": "Automatización Editorial Etapa 4",
+    "approvedAt": "2026-12-24T19:25:57.339Z",
+    "notes": "Pendiente revisión de dirección artística y animatic antes del render HD 1080×1920."
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "version": "3.0.0",
+  "projectSlug": "fotoaprendizaje-campana-escolar-2026",
+  "updatedAt": "2026-12-24T18:33:15.274Z",
+  "artDirectionSummary": "Refinamiento publicitario v2: 11 beats cinematográficos (cortes A→B con cambio real de encuadre y mirada), travelling lateral, dolly-follow, rack-focus, grúa cenital orbital, capas de paralaje Z en primer plano (ventana, follaje dorado, rayos de sol y bokeh cálido) y mezcla musical cálida conservando la locución existente.",
+  "visualScript": [
+    {
+      "sceneId": "scene-01-tiempo",
+      "order": 1,
+      "shotCode": "SH-01",
+      "shotType": "medium-close",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Beat A: Travelling lateral en aula soleada con marco de ventana desenfocado en primer plano mientras Mateo sonríe con su mochila.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "nostalgia",
+      "lightingMood": "golden-hour",
+      "renderMode": "layered-25d",
+      "environmentId": "env-aula-manana",
+      "characterIds": [
+        "mateo-alumno"
+      ],
+      "wardrobeNotes": "Uniforme escolar azul marino con doble ribete dorado + camisa blanca + corbata rayada + mochila (Beat A → Primer plano íntimo Beat B).",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1F1711",
+        "accent": "#FDE68A",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cross-dissolve",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Corte A→B a primer plano 85mm (char-mateo-ref.jpg) para conexión emocional directa con el espectador.",
+      "referencePlatePath": "projects/fotoaprendizaje-campana-escolar-2026/sh01-aula-mateo.jpg",
+      "layeredPlate": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh01-aula-mateo.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-window-mullion.png",
+        "lightDirection": "left"
+      },
+      "cinemaMotion": {
+        "cameraChoreography": "travelling-right",
+        "organicHandheld": true,
+        "depthPullFocus": true,
+        "foregroundOpacity": 0.72
+      },
+      "secondaryBeat": {
+        "platePath": "projects/fotoaprendizaje-campana-escolar-2026/char-mateo-ref.jpg",
+        "splitRatio": 0.5,
+        "cutStyle": "rack-focus",
+        "cameraChoreography": "dolly-follow",
+        "focusX": 0.5,
+        "focusY": 0.4,
+        "baseScale": 1.03,
+        "actionNote": "Beat B: Corte a primer plano íntimo 85mm de Mateo mirando directo a cámara con respiración orgánica."
+      },
+      "captionSafeBottomPx": 365,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-02-infancia",
+      "order": 2,
+      "shotCode": "SH-02",
+      "shotType": "wide",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Beat A: Travelling amplio por el patio arbolado con follaje dorado desenfocado cruzando en primer plano.",
+      "gazeDirection": "right",
+      "emotionalBeat": "joy",
+      "lightingMood": "golden-hour",
+      "renderMode": "layered-25d",
+      "environmentId": "env-patio-ladrillo",
+      "characterIds": [
+        "mateo-alumno"
+      ],
+      "wardrobeNotes": "Mismo uniforme azul marino con doble ribete dorado junto a sus dos compañeros.",
+      "colorSwatch": {
+        "key": "#F59E0B",
+        "shadow": "#1E1914",
+        "accent": "#FCD34D",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cross-dissolve",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Travelling izquierdo con follaje en paralaje 2.25x seguido de reencuadre cercano a las risas de los tres niños.",
+      "referencePlatePath": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg",
+      "layeredPlate": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-golden-foliage.png",
+        "lightDirection": "top-right"
+      },
+      "cinemaMotion": {
+        "cameraChoreography": "travelling-left",
+        "organicHandheld": true,
+        "depthPullFocus": true,
+        "foregroundOpacity": 0.78
+      },
+      "secondaryBeat": {
+        "platePath": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg",
+        "splitRatio": 0.52,
+        "cutStyle": "soft-dissolve",
+        "cameraChoreography": "dolly-follow",
+        "focusX": 0.5,
+        "focusY": 0.45,
+        "baseScale": 1.24,
+        "actionNote": "Beat B: Reencuadre íntimo siguiendo la risa espontánea de Mateo y sus compañeros."
+      },
+      "captionSafeBottomPx": 365,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-03-oficio",
+      "order": 3,
+      "shotCode": "SH-03",
+      "shotType": "medium",
+      "cameraAngle": "over-shoulder",
+      "framingRule": "rule-of-thirds-right",
+      "subjectAction": "Beat A: Rack-focus sobre el hombro de Daniel encuadrando con su cámara mirrorless y correa de cuero.",
+      "gazeDirection": "left",
+      "emotionalBeat": "wonder",
+      "lightingMood": "golden-hour",
+      "renderMode": "layered-25d",
+      "environmentId": "env-patio-ladrillo",
+      "characterIds": [
+        "daniel-fotografo",
+        "mateo-alumno"
+      ],
+      "wardrobeNotes": "Daniel en lino carbón arrodillado a la altura de Mateo; mismo patio de ladrillo de SH-02.",
+      "colorSwatch": {
+        "key": "#EA9A2A",
+        "shadow": "#1B1713",
+        "accent": "#FDE68A",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "shutter-flash",
+      "audioLeadSec": -0.15,
+      "directorNotes": "Plano-contraplano óptico: arranca en cámara/manos de Daniel y empuja al rostro sonriente de Mateo antes del destello shutter-flash.",
+      "referencePlatePath": "projects/fotoaprendizaje-campana-escolar-2026/sh03-fotografo-sesion.jpg",
+      "layeredPlate": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh03-fotografo-sesion.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-golden-foliage.png",
+        "lightDirection": "back-rim"
+      },
+      "cinemaMotion": {
+        "cameraChoreography": "rack-focus-glide",
+        "organicHandheld": true,
+        "depthPullFocus": true,
+        "foregroundOpacity": 0.52
+      },
+      "secondaryBeat": {
+        "platePath": "projects/fotoaprendizaje-campana-escolar-2026/sh03-fotografo-sesion.jpg",
+        "splitRatio": 0.52,
+        "cutStyle": "rack-focus",
+        "cameraChoreography": "dolly-follow",
+        "focusX": 0.78,
+        "focusY": 0.39,
+        "baseScale": 1.32,
+        "actionNote": "Beat B: Acercamiento al gesto espontáneo de Mateo justo antes del destello y clic DSLR."
+      },
+      "captionSafeBottomPx": 365,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-04-retrato",
+      "order": 4,
+      "shotCode": "SH-04",
+      "shotType": "detail",
+      "cameraAngle": "eye-level",
+      "framingRule": "centered-portrait",
+      "subjectAction": "Beat A: Travelling macro deslizándose por la madera de roble y el álbum de lino bajo rayos de sol móviles.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "warmth",
+      "lightingMood": "warm-interior",
+      "renderMode": "layered-25d",
+      "environmentId": "env-sala-hogar",
+      "characterIds": [
+        "mateo-alumno"
+      ],
+      "wardrobeNotes": "Retrato fine-art impreso de Mateo en marco de roble natural junto al álbum de lino.",
+      "colorSwatch": {
+        "key": "#D97706",
+        "shadow": "#241911",
+        "accent": "#FDE68A",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "light-leak",
+      "audioLeadSec": -0.25,
+      "directorNotes": "Rayos solares en paralaje sobre el vidrio y marco seguidos de revelación centrada de la sonrisa de Mateo.",
+      "referencePlatePath": "projects/fotoaprendizaje-campana-escolar-2026/sh04-retrato-impreso.jpg",
+      "layeredPlate": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh04-retrato-impreso.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-sunbeam-shadows.png",
+        "lightDirection": "left"
+      },
+      "cinemaMotion": {
+        "cameraChoreography": "travelling-right",
+        "organicHandheld": true,
+        "depthPullFocus": true,
+        "foregroundOpacity": 0.85
+      },
+      "secondaryBeat": {
+        "platePath": "projects/fotoaprendizaje-campana-escolar-2026/sh04-retrato-impreso.jpg",
+        "splitRatio": 0.48,
+        "cutStyle": "soft-dissolve",
+        "cameraChoreography": "rack-focus-glide",
+        "focusX": 0.48,
+        "focusY": 0.46,
+        "baseScale": 1.16,
+        "actionNote": "Beat B: Cambio de profundidad revelando en foco nítido la sonrisa impresa de Mateo."
+      },
+      "captionSafeBottomPx": 365,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-05-tesoro",
+      "order": 5,
+      "shotCode": "SH-05",
+      "shotType": "close-up",
+      "cameraAngle": "eye-level",
+      "framingRule": "rule-of-thirds-right",
+      "subjectAction": "Beat A: Cámara en mano íntima acompañando a Camila mientras contempla con ternura el retrato enmarcado de Mateo.",
+      "gazeDirection": "down",
+      "emotionalBeat": "pride",
+      "lightingMood": "warm-interior",
+      "renderMode": "layered-25d",
+      "environmentId": "env-sala-hogar",
+      "characterIds": [
+        "camila-mama",
+        "mateo-alumno"
+      ],
+      "wardrobeNotes": "Camila en cárdigan crema y camel en sala iluminada; cambio real de mirada de retrato hacia cámara en Beat B.",
+      "colorSwatch": {
+        "key": "#D97706",
+        "shadow": "#1D1510",
+        "accent": "#FCD34D",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "light-leak",
+      "audioLeadSec": -0.2,
+      "directorNotes": "Clímax emocional: Beat A mirada hacia abajo al retrato → Beat B (char-camila-ref.jpg) levanta la mirada con sonrisa llena de orgullo materno.",
+      "referencePlatePath": "projects/fotoaprendizaje-campana-escolar-2026/sh05-mama-recuerdo.jpg",
+      "layeredPlate": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh05-mama-recuerdo.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-sunbeam-shadows.png",
+        "lightDirection": "left"
+      },
+      "cinemaMotion": {
+        "cameraChoreography": "handheld-intimate",
+        "organicHandheld": true,
+        "depthPullFocus": true,
+        "foregroundOpacity": 0.65
+      },
+      "secondaryBeat": {
+        "platePath": "projects/fotoaprendizaje-campana-escolar-2026/char-camila-ref.jpg",
+        "splitRatio": 0.54,
+        "cutStyle": "rack-focus",
+        "cameraChoreography": "dolly-follow",
+        "focusX": 0.48,
+        "focusY": 0.36,
+        "baseScale": 1.04,
+        "actionNote": "Beat B: Camila levanta la mirada hacia cámara con cálido orgullo familiar antes de la fuga de luz dorada."
+      },
+      "captionSafeBottomPx": 365,
+      "approvalStatus": "approved"
+    },
+    {
+      "sceneId": "scene-06-cierre",
+      "order": 6,
+      "shotCode": "SH-06",
+      "shotType": "collage",
+      "cameraAngle": "high-angle",
+      "framingRule": "leading-lines",
+      "subjectAction": "Grúa cenital orbital suave revelando las 3 fotografías impresas distintas de Mateo, caja de recuerdos en lino y cierre de marca FotoAprendizaje.",
+      "gazeDirection": "camera",
+      "emotionalBeat": "call-to-action",
+      "lightingMood": "warm-interior",
+      "renderMode": "layered-25d",
+      "environmentId": "env-mesa-recuerdos",
+      "characterIds": [
+        "mateo-alumno"
+      ],
+      "wardrobeNotes": "Tres recuerdos distintos del día escolar de Mateo, cero fotos duplicadas.",
+      "colorSwatch": {
+        "key": "#B45309",
+        "shadow": "#1A120C",
+        "accent": "#F59E0B",
+        "temperature": "warm"
+      },
+      "motivatedTransitionOut": "cut",
+      "audioLeadSec": 0,
+      "directorNotes": "Cierre publicitario tipo grúa cenital orbital con bokeh cálido en primer plano, logotipo oficial y tarjeta CTA.",
+      "referencePlatePath": "projects/fotoaprendizaje-campana-escolar-2026/sh06-cierre-galeria.jpg",
+      "layeredPlate": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh06-cierre-galeria.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-warm-bokeh.png",
+        "lightDirection": "top-right"
+      },
+      "cinemaMotion": {
+        "cameraChoreography": "orbital-crane",
+        "organicHandheld": true,
+        "depthPullFocus": true,
+        "foregroundOpacity": 0.72
+      },
+      "captionSafeBottomPx": 370,
+      "approvalStatus": "approved"
+    }
+  ],
+  "characters": [
+    {
+      "id": "mateo-alumno",
+      "name": "Mateo",
+      "role": "Estudiante protagonista (7 años)",
+      "representationMode": "photo-cutout",
+      "referenceImagePath": "projects/fotoaprendizaje-campana-escolar-2026/char-mateo-ref.jpg",
+      "expressionAssetPaths": {
+        "happy": "projects/fotoaprendizaje-campana-escolar-2026/sh01-aula-mateo.jpg",
+        "closeup": "projects/fotoaprendizaje-campana-escolar-2026/char-mateo-ref.jpg",
+        "excited": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg"
+      },
+      "wardrobeByScene": {
+        "scene-01-tiempo": "Uniforme azul marino con doble ribete dorado + corbata rayada + mochila (Beat A→B)",
+        "scene-02-infancia": "Uniforme azul marino con doble ribete dorado + corbata rayada",
+        "scene-03-oficio": "Uniforme azul marino con doble ribete dorado + corbata rayada",
+        "scene-04-retrato": "Retrato fine-art enmarcado en roble",
+        "scene-05-tesoro": "Retrato fine-art en manos de Camila",
+        "scene-06-cierre": "3 impresiones distintas del mismo uniforme escolar"
+      },
+      "palette": {
+        "primary": "#1E3A5F",
+        "secondary": "#271B14",
+        "accent": "#F59E0B"
+      },
+      "personalityNotes": "Niño alegre, expresivo, sonrisa espontánea con hoyuelos sutiles, mirada cálida y natural.",
+      "consistencyAnchors": [
+        "Rostro y hoyuelos exactos de char-mateo-ref.jpg",
+        "Chaleco tejido azul marino con doble ribete dorado en cuello V",
+        "Camisa blanca escolar + corbata azul marino con rayas doradas",
+        "Cabello castaño oscuro corto ligeramente despeinado"
+      ],
+      "directorNotes": "Aprobado; ampliado con corte a primer plano íntimo en SH-01B.",
+      "version": 2,
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    },
+    {
+      "id": "camila-mama",
+      "name": "Camila",
+      "role": "Madre de Mateo (34 años)",
+      "representationMode": "photo-cutout",
+      "referenceImagePath": "projects/fotoaprendizaje-campana-escolar-2026/char-camila-ref.jpg",
+      "expressionAssetPaths": {
+        "tender": "projects/fotoaprendizaje-campana-escolar-2026/sh05-mama-recuerdo.jpg",
+        "pride": "projects/fotoaprendizaje-campana-escolar-2026/char-camila-ref.jpg"
+      },
+      "wardrobeByScene": {
+        "scene-05-tesoro": "Cárdigan tejido crema y camel (Beat A contemplando foto → Beat B mirada a cámara)"
+      },
+      "palette": {
+        "primary": "#D6B792",
+        "secondary": "#4A3122",
+        "accent": "#F59E0B"
+      },
+      "personalityNotes": "Madre cálida, emotiva y serena; progresión de mirada del retrato hacia el espectador.",
+      "consistencyAnchors": [
+        "Rostro y cabello castaño ondulado a los hombros de char-camila-ref.jpg",
+        "Cárdigan tejido crema con franja camel",
+        "Luz lateral cálida de ventana en sala familiar"
+      ],
+      "directorNotes": "Aprobado; ampliado con cambio real de mirada en SH-05B.",
+      "version": 2,
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    },
+    {
+      "id": "daniel-fotografo",
+      "name": "Daniel",
+      "role": "Fotógrafo escolar de FotoAprendizaje",
+      "representationMode": "photo-cutout",
+      "referenceImagePath": "projects/fotoaprendizaje-campana-escolar-2026/sh03-fotografo-sesion.jpg",
+      "expressionAssetPaths": {},
+      "wardrobeByScene": {
+        "scene-03-oficio": "Camisa de lino gris carbón remangada + correa de cuero + cámara mirrorless"
+      },
+      "palette": {
+        "primary": "#374151",
+        "secondary": "#2B221D",
+        "accent": "#F59E0B"
+      },
+      "personalityNotes": "Cercano, paciente y profesional; encuadre a la altura de los ojos del estudiante.",
+      "consistencyAnchors": [
+        "Camisa lino gris carbón",
+        "Cámara mirrorless negra con correa de cuero café",
+        "Encuadre a la altura de los ojos del estudiante"
+      ],
+      "directorNotes": "Aprobado; reforzado con rack-focus desde el lente hasta la sonrisa de Mateo.",
+      "version": 2,
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    }
+  ],
+  "environments": [
+    {
+      "id": "env-aula-manana",
+      "name": "Aula escolar en luz de mañana",
+      "locationDescription": "Salón escolar cálido con ventanales altos, pupitres de madera y rayos de sol matutinos.",
+      "timeOfDay": "Mañana dorada",
+      "lightingMood": "golden-hour",
+      "lightDirection": "left",
+      "palette": {
+        "key": "#F59E0B",
+        "shadow": "#1F1711",
+        "accent": "#FDE68A",
+        "atmosphere": "#FEF3C7"
+      },
+      "depthLayers": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh01-aula-mateo.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-window-mullion.png"
+      },
+      "directorNotes": "Incluye capa de marco de ventana desenfocado en primer plano para travelling con paralaje Z.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    },
+    {
+      "id": "env-patio-ladrillo",
+      "name": "Patio escolar arbolado de ladrillo",
+      "locationDescription": "Patio clásico de colegio con arquitectura en ladrillo cálido y árboles filtrando luz dorada.",
+      "timeOfDay": "Hora dorada (tarde)",
+      "lightingMood": "golden-hour",
+      "lightDirection": "top-right",
+      "palette": {
+        "key": "#F59E0B",
+        "shadow": "#1E1914",
+        "accent": "#FCD34D",
+        "atmosphere": "#FFFBEB"
+      },
+      "depthLayers": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-golden-foliage.png"
+      },
+      "directorNotes": "Incluye capa de follaje dorado desenfocado cruzando la lente en SH-02 y SH-03.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    },
+    {
+      "id": "env-sala-hogar",
+      "name": "Sala familiar acogedora",
+      "locationDescription": "Sala luminosa junto a ventana con cortinas claras, estantería cálida en bokeh y mesa de roble.",
+      "timeOfDay": "Tarde cálida en interior",
+      "lightingMood": "warm-interior",
+      "lightDirection": "left",
+      "palette": {
+        "key": "#D97706",
+        "shadow": "#1D1510",
+        "accent": "#FDE68A",
+        "atmosphere": "#FEF3C7"
+      },
+      "depthLayers": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh05-mama-recuerdo.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-sunbeam-shadows.png"
+      },
+      "directorNotes": "Incluye capa de rayos de sol en movimiento diagonal sobre SH-04 y SH-05.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    },
+    {
+      "id": "env-mesa-recuerdos",
+      "name": "Mesa editorial de recuerdos (Nogal)",
+      "locationDescription": "Madera de nogal oscura con luz oblicua, tres fotos impresas distintas y caja de recuerdos en lino.",
+      "timeOfDay": "Luz dorada oblicua",
+      "lightingMood": "warm-interior",
+      "lightDirection": "top-right",
+      "palette": {
+        "key": "#B45309",
+        "shadow": "#1A120C",
+        "accent": "#F59E0B",
+        "atmosphere": "#FEF3C7"
+      },
+      "depthLayers": {
+        "backgroundPath": "projects/fotoaprendizaje-campana-escolar-2026/sh06-cierre-galeria.jpg",
+        "foregroundPath": "projects/fotoaprendizaje-campana-escolar-2026/fx/fg-warm-bokeh.png"
+      },
+      "directorNotes": "Incluye capa de bokeh cálido flotante durante la grúa cenital orbital de cierre.",
+      "status": "approved",
+      "approvedAt": "2026-12-24T16:19:38.000Z"
+    }
+  ],
+  "colorScript": [
+    {
+      "sceneId": "scene-01-tiempo",
+      "order": 1,
+      "shotCode": "SH-01",
+      "emotionalBeat": "nostalgia",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1F1711",
+      "accentColor": "#FDE68A",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-02-infancia",
+      "order": 2,
+      "shotCode": "SH-02",
+      "emotionalBeat": "joy",
+      "temperature": "warm",
+      "keyColor": "#F59E0B",
+      "shadowColor": "#1E1914",
+      "accentColor": "#FCD34D",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-03-oficio",
+      "order": 3,
+      "shotCode": "SH-03",
+      "emotionalBeat": "wonder",
+      "temperature": "warm",
+      "keyColor": "#EA9A2A",
+      "shadowColor": "#1B1713",
+      "accentColor": "#FDE68A",
+      "lightingMood": "golden-hour"
+    },
+    {
+      "sceneId": "scene-04-retrato",
+      "order": 4,
+      "shotCode": "SH-04",
+      "emotionalBeat": "warmth",
+      "temperature": "warm",
+      "keyColor": "#D97706",
+      "shadowColor": "#241911",
+      "accentColor": "#FDE68A",
+      "lightingMood": "warm-interior"
+    },
+    {
+      "sceneId": "scene-05-tesoro",
+      "order": 5,
+      "shotCode": "SH-05",
+      "emotionalBeat": "pride",
+      "temperature": "warm",
+      "keyColor": "#D97706",
+      "shadowColor": "#1D1510",
+      "accentColor": "#FCD34D",
+      "lightingMood": "warm-interior"
+    },
+    {
+      "sceneId": "scene-06-cierre",
+      "order": 6,
+      "shotCode": "SH-06",
+      "emotionalBeat": "call-to-action",
+      "temperature": "warm",
+      "keyColor": "#B45309",
+      "shadowColor": "#1A120C",
+      "accentColor": "#F59E0B",
+      "lightingMood": "warm-interior"
+    }
+  ],
+  "gate": {
+    "visualScriptApproved": true,
+    "charactersApproved": true,
+    "environmentsApproved": true,
+    "storyboardApproved": true,
+    "animaticApproved": false,
+    "lastAnimaticPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/fotoaprendizaje-campana-escolar-2026-animatic-540x960.mp4",
+    "lastAnimaticGeneratedAt": "2026-12-24T18:33:15.274Z",
+    "notes": "Refinamiento v2 listo en Animatic de comparación (11 beats + travelling + paralaje FG + mezcla cálida). Render HD bloqueado hasta aprobar el nuevo Animatic."
+  }
+}

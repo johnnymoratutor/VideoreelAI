@@ -3,6 +3,7 @@ import { Player, type PlayerRef } from '@remotion/player';
 import {
   ArrowDown,
   ArrowUp,
+  CalendarClock,
   CheckCircle2,
   Clapperboard,
   Compass,
@@ -55,12 +56,13 @@ import { DEFAULT_STORYBOARD_SPEC } from '../remotion/compositions/default-storyb
 import { StoryboardReel } from '../remotion/compositions/StoryboardReel';
 import { brandConfig } from '../remotion/theme/brand';
 import { VISUAL_STYLE_LIST } from '../remotion/theme/visual-styles';
+import { AutomationDashboard } from './components/automation/AutomationDashboard';
 import {
   PreProductionWorkspace,
   type AnimaticExportState,
 } from './components/preproduction/PreProductionWorkspace';
 
-type CenterTab = 'preprod' | 'storyboard' | 'script' | 'editor' | 'assets';
+type CenterTab = 'preprod' | 'storyboard' | 'script' | 'editor' | 'assets' | 'automation';
 type PreviewMode = 'production' | 'animatic';
 
 interface ExportStatus {
@@ -214,6 +216,25 @@ export const App: React.FC = () => {
     const updated = applyVisualStyleToSpec(spec, nextStyle);
     await persistSpec(updated);
     setStatusNote(`Plantilla visual aplicada: ${nextStyle} (escenas conservadas).`);
+  }
+
+  async function handleOpenProjectSlug(slug: string): Promise<void> {
+    setStatusNote(`Cargando proyecto "${slug}" en el estudio...`);
+    try {
+      const res = await fetch(`/api/projects/${encodeURIComponent(slug)}`);
+      const data = await res.json();
+      if (!res.ok || !data.spec) {
+        throw new Error(data.error || `No se pudo abrir "${slug}".`);
+      }
+      setSpec(data.spec);
+      setSelectedSceneId(data.spec.scenes[0]?.id ?? '');
+      setPreprod(generatePreProductionPackage(data.spec));
+      setPreviewMode('production');
+      setActiveTab('storyboard');
+      setStatusNote(`Proyecto "${data.spec.meta.title}" cargado desde la cola editorial.`);
+    } catch (err) {
+      setStatusNote(err instanceof Error ? err.message : 'Error abriendo proyecto.');
+    }
   }
 
   async function handleAudioUpload(kind: 'narration' | 'music', file: File | null): Promise<void> {
@@ -679,9 +700,22 @@ export const App: React.FC = () => {
             >
               <Layers size={14} /> Recursos
             </button>
+            <button
+              type="button"
+              className={`tab ${activeTab === 'automation' ? 'active' : ''}`}
+              onClick={() => setActiveTab('automation')}
+            >
+              <CalendarClock size={14} /> Automatización IG
+            </button>
           </div>
 
           <div style={{ fontSize: 12, color: '#94a3b8' }}>{statusNote}</div>
+
+          {activeTab === 'automation' ? (
+            <AutomationDashboard
+              onOpenProjectSlug={(slug) => void handleOpenProjectSlug(slug)}
+            />
+          ) : null}
 
           {activeTab === 'preprod' ? (
             <PreProductionWorkspace

@@ -21,5 +21,10 @@ projects/**/*.wav
 projects/**/*.mp3
 projects/**/*.png
 projects/**/*.jpg
-!public/**
+automation/voice/*.wav
+automation/voice/*.mp3
+automation/audio/*.wav
+public/clips/*.mp4
+public/audio/*.mp3
+public/audio/*.wav
 !assets/**

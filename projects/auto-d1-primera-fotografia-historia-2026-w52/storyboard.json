@@ -1,0 +1,1005 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-auto-d1-primera-fotografia-historia-2026-w52",
+    "slug": "auto-d1-primera-fotografia-historia-2026-w52",
+    "title": "La primera fotografía de la historia tardó 8 horas en exponerse",
+    "topic": "La primera fotografía de la historia tardó 8 horas en exponerse",
+    "objective": "Educar en Cultura general fotográfica y hacer crecer @fotoaprendizaje",
+    "audience": "Fotógrafos principiantes, emprendedores y apasionados de la fotografía",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "cinematic-documentary",
+    "narrativeTone": "documental",
+    "language": "es",
+    "targetDurationSec": 36,
+    "totalDurationSec": 50.07,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T19:25:57.326Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · GANCHO] Hoy tomamos una foto en una milésima de segundo, pero la primera fotografía permanente de la historia necesitó más de ocho horas de exposición.\n[Escena 2 · CLAVE] Nicéphore Niépce usó una cámara oscura y una placa metálica con betún de Judea. Como el sol cruzó el cielo durante la toma, iluminó los dos lados del tejado a la vez.\n[Escena 3 · PASO A PASO] En mil ochocientos veintiséis nació la heliografía. En mil ochocientos treinta y nueve el daguerrotipo popularizó el retrato. Y en mil ochocientos ochenta y ocho Kodak acercó la cámara a las familias.\n[Escena 4 · COMPARATIVA] La tecnología cambió por completo, pero el propósito sigue siendo el mismo: detener el tiempo para no olvidar.\n[Escena 5 · CIERRE] Cada vez que presionas el obturador continúas dos siglos de historia. Sigue a FotoAprendizaje para más cultura fotográfica.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Motion graphics educativo profesional FotoAprendizaje · Categoría D: Cultura general fotográfica",
+    "lighting": "Estudio editorial moderno con acentos cálidos dorados y cian",
+    "colorMood": "Contraste editorial nítido, tipografía cinética y diagramas animados",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern photography education motion graphics, 9:16 vertical,",
+    "promptSuffix": "clean vector diagrams, crisp typography, FotoAprendizaje palette",
+    "negativePrompt": "static slideshow, blurry text, watermark"
+  },
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "appearancePrompt": "Friendly photography instructor with camera strap and warm editorial look",
+      "svgTraits": {
+        "skinTone": "#E8BC96",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1D4ED8",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-golden-hour",
+        "name": "Diagrama golden-hour",
+        "kind": "vector",
+        "description": "Recurso vectorial educativo para La primera fotografía de la historia tardó 8 horas en exponerse",
+        "preset": "golden-hour"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-editorial-studio",
+        "name": "Fondo Motion Studio",
+        "style": "studio-grid",
+        "description": "Fondo animado con paralaje y geometría limpia"
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-steps-card",
+        "name": "Tarjetas paso a paso",
+        "type": "card",
+        "description": "Secuencia animada de 3 pasos prácticos"
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "silent",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/automation/audio/educational-bg-music.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.55,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -6,
+    "duckingDb": -10,
+    "speakingRateWpm": 155,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 9.99,
+      "durationFrames": 300,
+      "visualDescription": "Gancho de 3 segundos con tipografía cinética y gráfico golden-hour.",
+      "badge": "D · CULTURA GENERAL FOTOGRÁFICA",
+      "headline": "¿Sabías que la primera foto tardó 8 horas?",
+      "subheadline": "El increíble origen de la fotografía en 1826.",
+      "highlightWords": [
+        "¿Sabías",
+        "que",
+        "la"
+      ],
+      "narration": {
+        "text": "Hoy tomamos una foto en una milésima de segundo, pero la primera fotografía permanente de la historia necesitó más de ocho horas de exposición.",
+        "wordTimestamps": [
+          {
+            "word": "Hoy",
+            "startSec": 0.22,
+            "endSec": 0.452
+          },
+          {
+            "word": "tomamos",
+            "startSec": 0.452,
+            "endSec": 0.993
+          },
+          {
+            "word": "una",
+            "startSec": 0.993,
+            "endSec": 1.225
+          },
+          {
+            "word": "foto",
+            "startSec": 1.225,
+            "endSec": 1.534
+          },
+          {
+            "word": "en",
+            "startSec": 1.534,
+            "endSec": 1.688
+          },
+          {
+            "word": "una",
+            "startSec": 1.688,
+            "endSec": 1.92
+          },
+          {
+            "word": "milésima",
+            "startSec": 1.92,
+            "endSec": 2.538
+          },
+          {
+            "word": "de",
+            "startSec": 2.538,
+            "endSec": 2.693
+          },
+          {
+            "word": "segundo,",
+            "startSec": 2.693,
+            "endSec": 3.358
+          },
+          {
+            "word": "pero",
+            "startSec": 3.358,
+            "endSec": 3.667
+          },
+          {
+            "word": "la",
+            "startSec": 3.667,
+            "endSec": 3.821
+          },
+          {
+            "word": "primera",
+            "startSec": 3.821,
+            "endSec": 4.362
+          },
+          {
+            "word": "fotografía",
+            "startSec": 4.362,
+            "endSec": 5.135
+          },
+          {
+            "word": "permanente",
+            "startSec": 5.135,
+            "endSec": 5.908
+          },
+          {
+            "word": "de",
+            "startSec": 5.908,
+            "endSec": 6.062
+          },
+          {
+            "word": "la",
+            "startSec": 6.062,
+            "endSec": 6.217
+          },
+          {
+            "word": "historia",
+            "startSec": 6.217,
+            "endSec": 6.835
+          },
+          {
+            "word": "necesitó",
+            "startSec": 6.835,
+            "endSec": 7.453
+          },
+          {
+            "word": "más",
+            "startSec": 7.453,
+            "endSec": 7.685
+          },
+          {
+            "word": "de",
+            "startSec": 7.685,
+            "endSec": 7.84
+          },
+          {
+            "word": "ocho",
+            "startSec": 7.84,
+            "endSec": 8.149
+          },
+          {
+            "word": "horas",
+            "startSec": 8.149,
+            "endSec": 8.535
+          },
+          {
+            "word": "de",
+            "startSec": 8.535,
+            "endSec": 8.69
+          },
+          {
+            "word": "exposición.",
+            "startSec": 8.69,
+            "endSec": 9.71
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook",
+          "kind": "svg-illustration",
+          "label": "golden-hour",
+          "preset": "golden-hour",
+          "animationIn": "popScale",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 13.09,
+      "durationFrames": 393,
+      "visualDescription": "Explicación clara con mentor animado y dato verificado: Joseph Nicéphore Niépce creó \"Vista desde la ventana en Le Gras\" alrededor de 1826–1827 en Francia..",
+      "badge": "CONCEPTO CLAVE",
+      "headline": "De una placa de metal al bolsillo",
+      "subheadline": "Joseph Nicéphore Niépce creó \"Vista desde la ventana en Le Gras\" alrededor de 1826–1827 en Francia.",
+      "highlightWords": [
+        "De",
+        "una",
+        "placa"
+      ],
+      "narration": {
+        "text": "Nicéphore Niépce usó una cámara oscura y una placa metálica con betún de Judea. Como el sol cruzó el cielo durante la toma, iluminó los dos lados del tejado a la vez.",
+        "wordTimestamps": [
+          {
+            "word": "Nicéphore",
+            "startSec": 0.22,
+            "endSec": 1.018
+          },
+          {
+            "word": "Niépce",
+            "startSec": 1.018,
+            "endSec": 1.55
+          },
+          {
+            "word": "usó",
+            "startSec": 1.55,
+            "endSec": 1.816
+          },
+          {
+            "word": "una",
+            "startSec": 1.816,
+            "endSec": 2.082
+          },
+          {
+            "word": "cámara",
+            "startSec": 2.082,
+            "endSec": 2.614
+          },
+          {
+            "word": "oscura",
+            "startSec": 2.614,
+            "endSec": 3.146
+          },
+          {
+            "word": "y",
+            "startSec": 3.146,
+            "endSec": 3.323
+          },
+          {
+            "word": "una",
+            "startSec": 3.323,
+            "endSec": 3.589
+          },
+          {
+            "word": "placa",
+            "startSec": 3.589,
+            "endSec": 4.032
+          },
+          {
+            "word": "metálica",
+            "startSec": 4.032,
+            "endSec": 4.742
+          },
+          {
+            "word": "con",
+            "startSec": 4.742,
+            "endSec": 5.008
+          },
+          {
+            "word": "betún",
+            "startSec": 5.008,
+            "endSec": 5.451
+          },
+          {
+            "word": "de",
+            "startSec": 5.451,
+            "endSec": 5.628
+          },
+          {
+            "word": "Judea.",
+            "startSec": 5.628,
+            "endSec": 6.355
+          },
+          {
+            "word": "Como",
+            "startSec": 6.355,
+            "endSec": 6.71
+          },
+          {
+            "word": "el",
+            "startSec": 6.71,
+            "endSec": 6.887
+          },
+          {
+            "word": "sol",
+            "startSec": 6.887,
+            "endSec": 7.153
+          },
+          {
+            "word": "cruzó",
+            "startSec": 7.153,
+            "endSec": 7.597
+          },
+          {
+            "word": "el",
+            "startSec": 7.597,
+            "endSec": 7.774
+          },
+          {
+            "word": "cielo",
+            "startSec": 7.774,
+            "endSec": 8.217
+          },
+          {
+            "word": "durante",
+            "startSec": 8.217,
+            "endSec": 8.838
+          },
+          {
+            "word": "la",
+            "startSec": 8.838,
+            "endSec": 9.015
+          },
+          {
+            "word": "toma,",
+            "startSec": 9.015,
+            "endSec": 9.512
+          },
+          {
+            "word": "iluminó",
+            "startSec": 9.512,
+            "endSec": 10.132
+          },
+          {
+            "word": "los",
+            "startSec": 10.132,
+            "endSec": 10.398
+          },
+          {
+            "word": "dos",
+            "startSec": 10.398,
+            "endSec": 10.664
+          },
+          {
+            "word": "lados",
+            "startSec": 10.664,
+            "endSec": 11.108
+          },
+          {
+            "word": "del",
+            "startSec": 11.108,
+            "endSec": 11.374
+          },
+          {
+            "word": "tejado",
+            "startSec": 11.374,
+            "endSec": 11.906
+          },
+          {
+            "word": "a",
+            "startSec": 11.906,
+            "endSec": 12.083
+          },
+          {
+            "word": "la",
+            "startSec": 12.083,
+            "endSec": 12.26
+          },
+          {
+            "word": "vez.",
+            "startSec": 12.26,
+            "endSec": 12.81
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp",
+          "kind": "svg-illustration",
+          "label": "golden-hour",
+          "preset": "golden-hour",
+          "animationIn": "fadeUp",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 13.09,
+      "durationFrames": 393,
+      "visualDescription": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "badge": "PASO A PASO",
+      "headline": "3 hitos que cambiaron la luz",
+      "subheadline": "Aplícalo hoy mismo en tu próxima sesión.",
+      "highlightWords": [
+        "3",
+        "hitos",
+        "que"
+      ],
+      "bullets": [
+        {
+          "title": "1826 · Niépce",
+          "detail": "Primera imagen permanente sobre peltre tras ~8 horas de luz.",
+          "icon": "history"
+        },
+        {
+          "title": "1839 · Daguerrotipo",
+          "detail": "Reduce el tiempo a minutos y hace famoso el retrato.",
+          "icon": "camera"
+        },
+        {
+          "title": "1888 · Rollo portátil",
+          "detail": "Lleva la fotografía fuera del estudio hacia las familias.",
+          "icon": "film"
+        }
+      ],
+      "narration": {
+        "text": "En mil ochocientos veintiséis nació la heliografía. En mil ochocientos treinta y nueve el daguerrotipo popularizó el retrato. Y en mil ochocientos ochenta y ocho Kodak acercó la cámara a las familias.",
+        "wordTimestamps": [
+          {
+            "word": "En",
+            "startSec": 0.22,
+            "endSec": 0.36
+          },
+          {
+            "word": "mil",
+            "startSec": 0.36,
+            "endSec": 0.571
+          },
+          {
+            "word": "ochocientos",
+            "startSec": 0.571,
+            "endSec": 1.342
+          },
+          {
+            "word": "veintiséis",
+            "startSec": 1.342,
+            "endSec": 2.043
+          },
+          {
+            "word": "nació",
+            "startSec": 2.043,
+            "endSec": 2.393
+          },
+          {
+            "word": "la",
+            "startSec": 2.393,
+            "endSec": 2.533
+          },
+          {
+            "word": "heliografía.",
+            "startSec": 2.533,
+            "endSec": 3.529
+          },
+          {
+            "word": "En",
+            "startSec": 3.529,
+            "endSec": 3.669
+          },
+          {
+            "word": "mil",
+            "startSec": 3.669,
+            "endSec": 3.879
+          },
+          {
+            "word": "ochocientos",
+            "startSec": 3.879,
+            "endSec": 4.65
+          },
+          {
+            "word": "treinta",
+            "startSec": 4.65,
+            "endSec": 5.141
+          },
+          {
+            "word": "y",
+            "startSec": 5.141,
+            "endSec": 5.281
+          },
+          {
+            "word": "nueve",
+            "startSec": 5.281,
+            "endSec": 5.632
+          },
+          {
+            "word": "el",
+            "startSec": 5.632,
+            "endSec": 5.772
+          },
+          {
+            "word": "daguerrotipo",
+            "startSec": 5.772,
+            "endSec": 6.613
+          },
+          {
+            "word": "popularizó",
+            "startSec": 6.613,
+            "endSec": 7.314
+          },
+          {
+            "word": "el",
+            "startSec": 7.314,
+            "endSec": 7.454
+          },
+          {
+            "word": "retrato.",
+            "startSec": 7.454,
+            "endSec": 8.169
+          },
+          {
+            "word": "Y",
+            "startSec": 8.169,
+            "endSec": 8.31
+          },
+          {
+            "word": "en",
+            "startSec": 8.31,
+            "endSec": 8.45
+          },
+          {
+            "word": "mil",
+            "startSec": 8.45,
+            "endSec": 8.66
+          },
+          {
+            "word": "ochocientos",
+            "startSec": 8.66,
+            "endSec": 9.431
+          },
+          {
+            "word": "ochenta",
+            "startSec": 9.431,
+            "endSec": 9.922
+          },
+          {
+            "word": "y",
+            "startSec": 9.922,
+            "endSec": 10.062
+          },
+          {
+            "word": "ocho",
+            "startSec": 10.062,
+            "endSec": 10.342
+          },
+          {
+            "word": "Kodak",
+            "startSec": 10.342,
+            "endSec": 10.693
+          },
+          {
+            "word": "acercó",
+            "startSec": 10.693,
+            "endSec": 11.114
+          },
+          {
+            "word": "la",
+            "startSec": 11.114,
+            "endSec": 11.254
+          },
+          {
+            "word": "cámara",
+            "startSec": 11.254,
+            "endSec": 11.674
+          },
+          {
+            "word": "a",
+            "startSec": 11.674,
+            "endSec": 11.815
+          },
+          {
+            "word": "las",
+            "startSec": 11.815,
+            "endSec": 12.025
+          },
+          {
+            "word": "familias.",
+            "startSec": 12.025,
+            "endSec": 12.81
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 7.8,
+      "durationFrames": 234,
+      "visualDescription": "Comparativa visual clara entre error común y técnica profesional.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "1826 vs. Hoy",
+      "subheadline": "La diferencia técnica se nota desde el primer disparo.",
+      "highlightWords": [
+        "1826",
+        "vs.",
+        "Hoy"
+      ],
+      "comparison": {
+        "leftLabel": "Heliografía 1826",
+        "leftTitle": "8 horas de exposición",
+        "leftPoints": [
+          "Placa metálica única sin copias",
+          "Solo arquitectura inmóvil a pleno sol"
+        ],
+        "rightLabel": "Era digital actual",
+        "rightTitle": "1/4000 s en tu mano",
+        "rightPoints": [
+          "Congela una sonrisa espontánea al instante",
+          "Comparte y preserva recuerdos familiares"
+        ]
+      },
+      "narration": {
+        "text": "La tecnología cambió por completo, pero el propósito sigue siendo el mismo: detener el tiempo para no olvidar.",
+        "wordTimestamps": [
+          {
+            "word": "La",
+            "startSec": 0.22,
+            "endSec": 0.371
+          },
+          {
+            "word": "tecnología",
+            "startSec": 0.371,
+            "endSec": 1.129
+          },
+          {
+            "word": "cambió",
+            "startSec": 1.129,
+            "endSec": 1.583
+          },
+          {
+            "word": "por",
+            "startSec": 1.583,
+            "endSec": 1.81
+          },
+          {
+            "word": "completo,",
+            "startSec": 1.81,
+            "endSec": 2.537
+          },
+          {
+            "word": "pero",
+            "startSec": 2.537,
+            "endSec": 2.84
+          },
+          {
+            "word": "el",
+            "startSec": 2.84,
+            "endSec": 2.992
+          },
+          {
+            "word": "propósito",
+            "startSec": 2.992,
+            "endSec": 3.673
+          },
+          {
+            "word": "sigue",
+            "startSec": 3.673,
+            "endSec": 4.052
+          },
+          {
+            "word": "siendo",
+            "startSec": 4.052,
+            "endSec": 4.506
+          },
+          {
+            "word": "el",
+            "startSec": 4.506,
+            "endSec": 4.658
+          },
+          {
+            "word": "mismo:",
+            "startSec": 4.658,
+            "endSec": 5.157
+          },
+          {
+            "word": "detener",
+            "startSec": 5.157,
+            "endSec": 5.687
+          },
+          {
+            "word": "el",
+            "startSec": 5.687,
+            "endSec": 5.839
+          },
+          {
+            "word": "tiempo",
+            "startSec": 5.839,
+            "endSec": 6.293
+          },
+          {
+            "word": "para",
+            "startSec": 6.293,
+            "endSec": 6.596
+          },
+          {
+            "word": "no",
+            "startSec": 6.596,
+            "endSec": 6.748
+          },
+          {
+            "word": "olvidar.",
+            "startSec": 6.748,
+            "endSec": 7.52
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 7.67,
+      "durationFrames": 230,
+      "visualDescription": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "badge": "FOTOAPRENDIZAJE",
+      "headline": "Conoce la historia que inspira tu ojo",
+      "subheadline": "Sigue a @fotoaprendizaje para 3 clases nuevas cada semana.",
+      "highlightWords": [
+        "Conoce",
+        "la",
+        "historia"
+      ],
+      "cta": {
+        "buttonText": "Sigue a @fotoaprendizaje",
+        "summaryPoints": [
+          "1826 · Niépce",
+          "1839 · Daguerrotipo",
+          "1888 · Rollo portátil"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Cada vez que presionas el obturador continúas dos siglos de historia. Sigue a FotoAprendizaje para más cultura fotográfica.",
+        "wordTimestamps": [
+          {
+            "word": "Cada",
+            "startSec": 0.22,
+            "endSec": 0.477
+          },
+          {
+            "word": "vez",
+            "startSec": 0.477,
+            "endSec": 0.671
+          },
+          {
+            "word": "que",
+            "startSec": 0.671,
+            "endSec": 0.864
+          },
+          {
+            "word": "presionas",
+            "startSec": 0.864,
+            "endSec": 1.443
+          },
+          {
+            "word": "el",
+            "startSec": 1.443,
+            "endSec": 1.572
+          },
+          {
+            "word": "obturador",
+            "startSec": 1.572,
+            "endSec": 2.151
+          },
+          {
+            "word": "continúas",
+            "startSec": 2.151,
+            "endSec": 2.73
+          },
+          {
+            "word": "dos",
+            "startSec": 2.73,
+            "endSec": 2.923
+          },
+          {
+            "word": "siglos",
+            "startSec": 2.923,
+            "endSec": 3.309
+          },
+          {
+            "word": "de",
+            "startSec": 3.309,
+            "endSec": 3.438
+          },
+          {
+            "word": "historia.",
+            "startSec": 3.438,
+            "endSec": 4.159
+          },
+          {
+            "word": "Sigue",
+            "startSec": 4.159,
+            "endSec": 4.481
+          },
+          {
+            "word": "a",
+            "startSec": 4.481,
+            "endSec": 4.61
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 4.61,
+            "endSec": 5.575
+          },
+          {
+            "word": "para",
+            "startSec": 5.575,
+            "endSec": 5.832
+          },
+          {
+            "word": "más",
+            "startSec": 5.832,
+            "endSec": 6.026
+          },
+          {
+            "word": "cultura",
+            "startSec": 6.026,
+            "endSec": 6.476
+          },
+          {
+            "word": "fotográfica.",
+            "startSec": 6.476,
+            "endSec": 7.39
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    }
+  ]
+}

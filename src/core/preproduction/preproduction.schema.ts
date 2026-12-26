@@ -86,6 +86,33 @@ export const colorSwatchSchema = z.object({
   temperature: colorTemperatureSchema.default('warm'),
 });
 
+export const cameraChoreographySchema = z.enum([
+  'travelling-right',
+  'travelling-left',
+  'dolly-follow',
+  'rack-focus-glide',
+  'handheld-intimate',
+  'orbital-crane',
+]);
+
+export const secondaryBeatSchema = z.object({
+  platePath: z.string().min(1),
+  splitRatio: z.number().min(0.3).max(0.75).default(0.5),
+  cutStyle: z.enum(['hard-cut', 'soft-dissolve', 'rack-focus', 'whip-pan']).default('rack-focus'),
+  cameraChoreography: cameraChoreographySchema.default('dolly-follow'),
+  focusX: z.number().min(0).max(1).default(0.5),
+  focusY: z.number().min(0).max(1).default(0.42),
+  baseScale: z.number().min(1).max(1.45).default(1.06),
+  actionNote: z.string().default(''),
+});
+
+export const cinemaMotionSchema = z.object({
+  cameraChoreography: cameraChoreographySchema.default('travelling-right'),
+  organicHandheld: z.boolean().default(true),
+  depthPullFocus: z.boolean().default(true),
+  foregroundOpacity: z.number().min(0).max(1).default(0.72),
+});
+
 export const shotDirectionSpecSchema = z.object({
   sceneId: z.string().min(1),
   order: z.number().int().min(1),
@@ -108,6 +135,8 @@ export const shotDirectionSpecSchema = z.object({
   directorNotes: z.string().default(''),
   referencePlatePath: z.string().optional(),
   layeredPlate: layeredPlateSchema.optional(),
+  cinemaMotion: cinemaMotionSchema.optional(),
+  secondaryBeat: secondaryBeatSchema.optional(),
   /** Reserved bottom padding (px) for scene content above DynamicCaptions. */
   captionSafeBottomPx: z.number().int().min(180).max(520).default(340),
   approvalStatus: approvalStatusSchema.default('draft'),

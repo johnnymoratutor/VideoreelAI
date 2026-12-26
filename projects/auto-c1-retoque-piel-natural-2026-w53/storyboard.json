@@ -1,0 +1,916 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-auto-c1-retoque-piel-natural-2026-w53",
+    "slug": "auto-c1-retoque-piel-natural-2026-w53",
+    "title": "Retoque natural de piel y color en Photoshop sin perder textura real",
+    "topic": "Retoque natural de piel y color en Photoshop sin perder textura real",
+    "objective": "Educar en Retoque fotográfico y hacer crecer @fotoaprendizaje",
+    "audience": "Fotógrafos principiantes, emprendedores y apasionados de la fotografía",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "modern-motion",
+    "narrativeTone": "educativo",
+    "language": "es",
+    "targetDurationSec": 38,
+    "totalDurationSec": 49.37,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T19:42:27.496Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · GANCHO] El error número uno al retocar retratos es abusar del suavizado y borrar la textura real de la piel. Así lo hacen los retocadores profesionales.\n[Escena 2 · CLAVE] Cuando corriges rojeces y sombras por separado de los poros, el rostro luce descansado, luminoso y cien por ciento humano.\n[Escena 3 · PASO A PASO] Primero limpia imperfecciones temporales con el pincel corrector. Segundo empareja tonos sin tocar la textura. Tercero equilibra el balance de color con sutileza.\n[Escena 4 · COMPARATIVA] Un buen retoque no se nota: hace que la persona se vea en su mejor día, sin perder su esencia.\n[Escena 5 · CIERRE] Guarda este flujo para tu próxima edición en Photoshop y sigue a FotoAprendizaje para más clases de retoque.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Motion graphics educativo profesional FotoAprendizaje · Categoría C: Retoque fotográfico",
+    "lighting": "Estudio editorial moderno con acentos cálidos dorados y cian",
+    "colorMood": "Contraste editorial nítido, tipografía cinética y diagramas animados",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern photography education motion graphics, 9:16 vertical,",
+    "promptSuffix": "clean vector diagrams, crisp typography, FotoAprendizaje palette",
+    "negativePrompt": "static slideshow, blurry text, watermark"
+  },
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "appearancePrompt": "Friendly photography instructor with camera strap and warm editorial look",
+      "svgTraits": {
+        "skinTone": "#E8BC96",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1D4ED8",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-retouch-layers",
+        "name": "Diagrama retouch-layers",
+        "kind": "vector",
+        "description": "Recurso vectorial educativo para Retoque natural de piel y color en Photoshop sin perder textura real",
+        "preset": "retouch-layers"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-editorial-studio",
+        "name": "Fondo Motion Studio",
+        "style": "studio-grid",
+        "description": "Fondo animado con paralaje y geometría limpia"
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-steps-card",
+        "name": "Tarjetas paso a paso",
+        "type": "card",
+        "description": "Secuencia animada de 3 pasos prácticos"
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "imported",
+    "narrationFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-c1-retoque-piel-natural-2026-w53/audio/narration-voiceover.wav",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/automation/audio/educational-bg-music.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.24,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -13,
+    "duckingDb": -14,
+    "speakingRateWpm": 155,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 11.3,
+      "durationFrames": 339,
+      "visualDescription": "Gancho de 3 segundos con tipografía cinética y gráfico retouch-layers.",
+      "badge": "C · RETOQUE FOTOGRÁFICO",
+      "headline": "¡Deja de dejar la piel como plástico!",
+      "subheadline": "El secreto del retoque editorial que conserva cada poro.",
+      "highlightWords": [
+        "¡Deja",
+        "de",
+        "dejar"
+      ],
+      "narration": {
+        "text": "El error número uno al retocar retratos es abusar del suavizado y borrar la textura real de la piel. Así lo hacen los retocadores profesionales.",
+        "wordTimestamps": [
+          {
+            "word": "El",
+            "startSec": 0.22,
+            "endSec": 0.392
+          },
+          {
+            "word": "error",
+            "startSec": 0.392,
+            "endSec": 0.823
+          },
+          {
+            "word": "número",
+            "startSec": 0.823,
+            "endSec": 1.34
+          },
+          {
+            "word": "uno",
+            "startSec": 1.34,
+            "endSec": 1.598
+          },
+          {
+            "word": "al",
+            "startSec": 1.598,
+            "endSec": 1.77
+          },
+          {
+            "word": "retocar",
+            "startSec": 1.77,
+            "endSec": 2.373
+          },
+          {
+            "word": "retratos",
+            "startSec": 2.373,
+            "endSec": 3.062
+          },
+          {
+            "word": "es",
+            "startSec": 3.062,
+            "endSec": 3.234
+          },
+          {
+            "word": "abusar",
+            "startSec": 3.234,
+            "endSec": 3.751
+          },
+          {
+            "word": "del",
+            "startSec": 3.751,
+            "endSec": 4.009
+          },
+          {
+            "word": "suavizado",
+            "startSec": 4.009,
+            "endSec": 4.785
+          },
+          {
+            "word": "y",
+            "startSec": 4.785,
+            "endSec": 4.957
+          },
+          {
+            "word": "borrar",
+            "startSec": 4.957,
+            "endSec": 5.474
+          },
+          {
+            "word": "la",
+            "startSec": 5.474,
+            "endSec": 5.646
+          },
+          {
+            "word": "textura",
+            "startSec": 5.646,
+            "endSec": 6.249
+          },
+          {
+            "word": "real",
+            "startSec": 6.249,
+            "endSec": 6.593
+          },
+          {
+            "word": "de",
+            "startSec": 6.593,
+            "endSec": 6.765
+          },
+          {
+            "word": "la",
+            "startSec": 6.765,
+            "endSec": 6.938
+          },
+          {
+            "word": "piel.",
+            "startSec": 6.938,
+            "endSec": 7.558
+          },
+          {
+            "word": "Así",
+            "startSec": 7.558,
+            "endSec": 7.816
+          },
+          {
+            "word": "lo",
+            "startSec": 7.816,
+            "endSec": 7.988
+          },
+          {
+            "word": "hacen",
+            "startSec": 7.988,
+            "endSec": 8.419
+          },
+          {
+            "word": "los",
+            "startSec": 8.419,
+            "endSec": 8.677
+          },
+          {
+            "word": "retocadores",
+            "startSec": 8.677,
+            "endSec": 9.625
+          },
+          {
+            "word": "profesionales.",
+            "startSec": 9.625,
+            "endSec": 11.02
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook",
+          "kind": "svg-illustration",
+          "label": "retouch-layers",
+          "preset": "retouch-layers",
+          "animationIn": "popScale",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 9.74,
+      "durationFrames": 292,
+      "visualDescription": "Explicación clara con mentor animado y dato verificado: La separación de frecuencias divide una imagen en capa de baja frecuencia (color y tono) y alta frecuencia (textura y poros)..",
+      "badge": "CONCEPTO CLAVE",
+      "headline": "Separar color de textura lo cambia todo",
+      "subheadline": "La separación de frecuencias divide una imagen en capa de baja frecuencia (color y tono) y alta frecuencia (textura y poros).",
+      "highlightWords": [
+        "Separar",
+        "color",
+        "de"
+      ],
+      "narration": {
+        "text": "Cuando corriges rojeces y sombras por separado de los poros, el rostro luce descansado, luminoso y cien por ciento humano.",
+        "wordTimestamps": [
+          {
+            "word": "Cuando",
+            "startSec": 0.22,
+            "endSec": 0.731
+          },
+          {
+            "word": "corriges",
+            "startSec": 0.731,
+            "endSec": 1.413
+          },
+          {
+            "word": "rojeces",
+            "startSec": 1.413,
+            "endSec": 2.01
+          },
+          {
+            "word": "y",
+            "startSec": 2.01,
+            "endSec": 2.181
+          },
+          {
+            "word": "sombras",
+            "startSec": 2.181,
+            "endSec": 2.777
+          },
+          {
+            "word": "por",
+            "startSec": 2.777,
+            "endSec": 3.033
+          },
+          {
+            "word": "separado",
+            "startSec": 3.033,
+            "endSec": 3.715
+          },
+          {
+            "word": "de",
+            "startSec": 3.715,
+            "endSec": 3.885
+          },
+          {
+            "word": "los",
+            "startSec": 3.885,
+            "endSec": 4.141
+          },
+          {
+            "word": "poros,",
+            "startSec": 4.141,
+            "endSec": 4.704
+          },
+          {
+            "word": "el",
+            "startSec": 4.704,
+            "endSec": 4.874
+          },
+          {
+            "word": "rostro",
+            "startSec": 4.874,
+            "endSec": 5.386
+          },
+          {
+            "word": "luce",
+            "startSec": 5.386,
+            "endSec": 5.726
+          },
+          {
+            "word": "descansado,",
+            "startSec": 5.726,
+            "endSec": 6.715
+          },
+          {
+            "word": "luminoso",
+            "startSec": 6.715,
+            "endSec": 7.397
+          },
+          {
+            "word": "y",
+            "startSec": 7.397,
+            "endSec": 7.568
+          },
+          {
+            "word": "cien",
+            "startSec": 7.568,
+            "endSec": 7.909
+          },
+          {
+            "word": "por",
+            "startSec": 7.909,
+            "endSec": 8.164
+          },
+          {
+            "word": "ciento",
+            "startSec": 8.164,
+            "endSec": 8.676
+          },
+          {
+            "word": "humano.",
+            "startSec": 8.676,
+            "endSec": 9.46
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp",
+          "kind": "svg-illustration",
+          "label": "retouch-layers",
+          "preset": "retouch-layers",
+          "animationIn": "fadeUp",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 13.15,
+      "durationFrames": 395,
+      "visualDescription": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "badge": "PASO A PASO",
+      "headline": "Flujo limpio en 3 pasos",
+      "subheadline": "Aplícalo hoy mismo en tu próxima sesión.",
+      "highlightWords": [
+        "Flujo",
+        "limpio",
+        "en"
+      ],
+      "bullets": [
+        {
+          "title": "1. Limpieza puntual",
+          "detail": "Elimina granitos o cabellos sueltos en una capa vacía no destructiva.",
+          "icon": "wand"
+        },
+        {
+          "title": "2. Tono sin borrar poros",
+          "detail": "Usa Dodge & Burn suave o baja frecuencia solo para emparejar manchas.",
+          "icon": "layers"
+        },
+        {
+          "title": "3. Color y contraste real",
+          "detail": "Ajusta curvas y matiz de piel a opacidad moderada (40%–60%).",
+          "icon": "palette"
+        }
+      ],
+      "narration": {
+        "text": "Primero limpia imperfecciones temporales con el pincel corrector. Segundo empareja tonos sin tocar la textura. Tercero equilibra el balance de color con sutileza.",
+        "wordTimestamps": [
+          {
+            "word": "Primero",
+            "startSec": 0.22,
+            "endSec": 0.824
+          },
+          {
+            "word": "limpia",
+            "startSec": 0.824,
+            "endSec": 1.342
+          },
+          {
+            "word": "imperfecciones",
+            "startSec": 1.342,
+            "endSec": 2.55
+          },
+          {
+            "word": "temporales",
+            "startSec": 2.55,
+            "endSec": 3.413
+          },
+          {
+            "word": "con",
+            "startSec": 3.413,
+            "endSec": 3.672
+          },
+          {
+            "word": "el",
+            "startSec": 3.672,
+            "endSec": 3.844
+          },
+          {
+            "word": "pincel",
+            "startSec": 3.844,
+            "endSec": 4.362
+          },
+          {
+            "word": "corrector.",
+            "startSec": 4.362,
+            "endSec": 5.415
+          },
+          {
+            "word": "Segundo",
+            "startSec": 5.415,
+            "endSec": 6.019
+          },
+          {
+            "word": "empareja",
+            "startSec": 6.019,
+            "endSec": 6.709
+          },
+          {
+            "word": "tonos",
+            "startSec": 6.709,
+            "endSec": 7.14
+          },
+          {
+            "word": "sin",
+            "startSec": 7.14,
+            "endSec": 7.399
+          },
+          {
+            "word": "tocar",
+            "startSec": 7.399,
+            "endSec": 7.831
+          },
+          {
+            "word": "la",
+            "startSec": 7.831,
+            "endSec": 8.003
+          },
+          {
+            "word": "textura.",
+            "startSec": 8.003,
+            "endSec": 8.883
+          },
+          {
+            "word": "Tercero",
+            "startSec": 8.883,
+            "endSec": 9.487
+          },
+          {
+            "word": "equilibra",
+            "startSec": 9.487,
+            "endSec": 10.264
+          },
+          {
+            "word": "el",
+            "startSec": 10.264,
+            "endSec": 10.437
+          },
+          {
+            "word": "balance",
+            "startSec": 10.437,
+            "endSec": 11.041
+          },
+          {
+            "word": "de",
+            "startSec": 11.041,
+            "endSec": 11.213
+          },
+          {
+            "word": "color",
+            "startSec": 11.213,
+            "endSec": 11.645
+          },
+          {
+            "word": "con",
+            "startSec": 11.645,
+            "endSec": 11.904
+          },
+          {
+            "word": "sutileza.",
+            "startSec": 11.904,
+            "endSec": 12.87
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 8.44,
+      "durationFrames": 253,
+      "visualDescription": "Comparativa visual clara entre error común y técnica profesional.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "Filtro borroso vs. Retoque Editorial",
+      "subheadline": "La diferencia técnica se nota desde el primer disparo.",
+      "highlightWords": [
+        "Filtro",
+        "borroso",
+        "vs."
+      ],
+      "comparison": {
+        "leftLabel": "Sobre-editado",
+        "leftTitle": "Piel de porcelana artificial",
+        "leftPoints": [
+          "Desaparecen poros y líneas naturales",
+          "Aspecto plano al imprimir en papel"
+        ],
+        "rightLabel": "Nivel editorial",
+        "rightTitle": "Textura Real Conservada",
+        "rightPoints": [
+          "Tono uniforme con volumen y luz natural",
+          "Resultados impecables en pantalla e impresión"
+        ]
+      },
+      "narration": {
+        "text": "Un buen retoque no se nota: hace que la persona se vea en su mejor día, sin perder su esencia.",
+        "wordTimestamps": [
+          {
+            "word": "Un",
+            "startSec": 0.22,
+            "endSec": 0.423
+          },
+          {
+            "word": "buen",
+            "startSec": 0.423,
+            "endSec": 0.828
+          },
+          {
+            "word": "retoque",
+            "startSec": 0.828,
+            "endSec": 1.537
+          },
+          {
+            "word": "no",
+            "startSec": 1.537,
+            "endSec": 1.739
+          },
+          {
+            "word": "se",
+            "startSec": 1.739,
+            "endSec": 1.942
+          },
+          {
+            "word": "nota:",
+            "startSec": 1.942,
+            "endSec": 2.509
+          },
+          {
+            "word": "hace",
+            "startSec": 2.509,
+            "endSec": 2.914
+          },
+          {
+            "word": "que",
+            "startSec": 2.914,
+            "endSec": 3.218
+          },
+          {
+            "word": "la",
+            "startSec": 3.218,
+            "endSec": 3.42
+          },
+          {
+            "word": "persona",
+            "startSec": 3.42,
+            "endSec": 4.129
+          },
+          {
+            "word": "se",
+            "startSec": 4.129,
+            "endSec": 4.332
+          },
+          {
+            "word": "vea",
+            "startSec": 4.332,
+            "endSec": 4.636
+          },
+          {
+            "word": "en",
+            "startSec": 4.636,
+            "endSec": 4.838
+          },
+          {
+            "word": "su",
+            "startSec": 4.838,
+            "endSec": 5.041
+          },
+          {
+            "word": "mejor",
+            "startSec": 5.041,
+            "endSec": 5.547
+          },
+          {
+            "word": "día,",
+            "startSec": 5.547,
+            "endSec": 6.013
+          },
+          {
+            "word": "sin",
+            "startSec": 6.013,
+            "endSec": 6.317
+          },
+          {
+            "word": "perder",
+            "startSec": 6.317,
+            "endSec": 6.924
+          },
+          {
+            "word": "su",
+            "startSec": 6.924,
+            "endSec": 7.127
+          },
+          {
+            "word": "esencia.",
+            "startSec": 7.127,
+            "endSec": 8.16
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 8.33,
+      "durationFrames": 250,
+      "visualDescription": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "badge": "FOTOAPRENDIZAJE",
+      "headline": "Domina el retoque con criterio profesional",
+      "subheadline": "Sigue a @fotoaprendizaje para 3 clases nuevas cada semana.",
+      "highlightWords": [
+        "Domina",
+        "el",
+        "retoque"
+      ],
+      "cta": {
+        "buttonText": "Sigue a @fotoaprendizaje",
+        "summaryPoints": [
+          "1. Limpieza puntual",
+          "2. Tono sin borrar poros",
+          "3. Color y contraste real"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Guarda este flujo para tu próxima edición en Photoshop y sigue a FotoAprendizaje para más clases de retoque.",
+        "wordTimestamps": [
+          {
+            "word": "Guarda",
+            "startSec": 0.22,
+            "endSec": 0.713
+          },
+          {
+            "word": "este",
+            "startSec": 0.713,
+            "endSec": 1.042
+          },
+          {
+            "word": "flujo",
+            "startSec": 1.042,
+            "endSec": 1.454
+          },
+          {
+            "word": "para",
+            "startSec": 1.454,
+            "endSec": 1.783
+          },
+          {
+            "word": "tu",
+            "startSec": 1.783,
+            "endSec": 1.947
+          },
+          {
+            "word": "próxima",
+            "startSec": 1.947,
+            "endSec": 2.523
+          },
+          {
+            "word": "edición",
+            "startSec": 2.523,
+            "endSec": 3.099
+          },
+          {
+            "word": "en",
+            "startSec": 3.099,
+            "endSec": 3.263
+          },
+          {
+            "word": "Photoshop",
+            "startSec": 3.263,
+            "endSec": 4.003
+          },
+          {
+            "word": "y",
+            "startSec": 4.003,
+            "endSec": 4.168
+          },
+          {
+            "word": "sigue",
+            "startSec": 4.168,
+            "endSec": 4.579
+          },
+          {
+            "word": "a",
+            "startSec": 4.579,
+            "endSec": 4.744
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 4.744,
+            "endSec": 5.977
+          },
+          {
+            "word": "para",
+            "startSec": 5.977,
+            "endSec": 6.306
+          },
+          {
+            "word": "más",
+            "startSec": 6.306,
+            "endSec": 6.553
+          },
+          {
+            "word": "clases",
+            "startSec": 6.553,
+            "endSec": 7.047
+          },
+          {
+            "word": "de",
+            "startSec": 7.047,
+            "endSec": 7.211
+          },
+          {
+            "word": "retoque.",
+            "startSec": 7.211,
+            "endSec": 8.05
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    }
+  ]
+}

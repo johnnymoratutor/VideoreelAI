@@ -13,12 +13,21 @@ import {
   AnimaticReel,
   type AnimaticReelProps,
 } from './compositions/AnimaticReel';
+import {
+  Cinematic3DReel,
+  type Cinematic3DReelProps,
+} from './compositions/Cinematic3DReel';
+import { HybridPixarReel } from './compositions/HybridPixarReel';
 import { DEFAULT_STORYBOARD_SPEC } from './compositions/default-storyboard';
+import { DEFAULT_3D_PROTOTYPE_SPEC } from './compositions/default-3d-prototype';
+import { DEFAULT_HYBRID_PIXAR_SPEC } from './compositions/default-hybrid-pixar';
 import { brandConfig } from './theme/brand';
 
 export const DEMO_COMPOSITION_ID = 'FotoAprendizajeDemo';
 export const STORYBOARD_COMPOSITION_ID = 'StoryboardReel';
 export const ANIMATIC_COMPOSITION_ID = 'AnimaticReel';
+export const CINEMATIC_3D_COMPOSITION_ID = 'Cinematic3DReel';
+export const HYBRID_PIXAR_COMPOSITION_ID = 'HybridPixarReel';
 export const ANIMATIC_FPS = 15;
 export const ANIMATIC_WIDTH = 540;
 export const ANIMATIC_HEIGHT = 960;
@@ -95,9 +104,20 @@ export const RemotionRoot: React.FC = () => {
         height={ANIMATIC_HEIGHT}
         defaultProps={stage3AnimaticProps}
         calculateMetadata={({ props }) => {
+          const fpsScale = ANIMATIC_FPS / Math.max(1, props.spec.meta.fps);
           const computed = resolveStoryboardTimeline({
             ...props.spec,
             meta: { ...props.spec.meta, fps: ANIMATIC_FPS },
+            scenes: props.spec.scenes.map((sc) => ({
+              ...sc,
+              transitionOut: {
+                ...sc.transitionOut,
+                durationFrames: Math.max(
+                  sc.transitionOut.type === 'none' ? 0 : 4,
+                  Math.round(sc.transitionOut.durationFrames * fpsScale),
+                ),
+              },
+            })),
           });
           return {
             durationInFrames: computed.totalDurationFrames,
@@ -106,6 +126,57 @@ export const RemotionRoot: React.FC = () => {
             height: ANIMATIC_HEIGHT,
           };
         }}
+      />
+      {/* Stage 5 Cinematic 3D stylized production composition (1080x1920 @ 30fps) */}
+      <Composition
+        id={CINEMATIC_3D_COMPOSITION_ID}
+        component={Cinematic3DReel}
+        durationInFrames={Math.max(
+          30,
+          Math.round(
+            DEFAULT_3D_PROTOTYPE_SPEC.meta.totalDurationSec *
+              DEFAULT_3D_PROTOTYPE_SPEC.meta.fps,
+          ),
+        )}
+        fps={DEFAULT_3D_PROTOTYPE_SPEC.meta.fps}
+        width={DEFAULT_3D_PROTOTYPE_SPEC.meta.width}
+        height={DEFAULT_3D_PROTOTYPE_SPEC.meta.height}
+        defaultProps={{ spec: DEFAULT_3D_PROTOTYPE_SPEC }}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(
+            30,
+            Math.round(props.spec.meta.totalDurationSec * props.spec.meta.fps),
+          ),
+          fps: props.spec.meta.fps,
+          width: props.spec.meta.width,
+          height: props.spec.meta.height,
+        })}
+      />
+
+      {/* Stage 5B Hybrid Pixar-Veo + FotoAprendizaje Motion AI composition (1080x1920 @ 30fps) */}
+      <Composition
+        id={HYBRID_PIXAR_COMPOSITION_ID}
+        component={HybridPixarReel}
+        durationInFrames={Math.max(
+          30,
+          Math.round(
+            DEFAULT_HYBRID_PIXAR_SPEC.meta.totalDurationSec *
+              DEFAULT_HYBRID_PIXAR_SPEC.meta.fps,
+          ),
+        )}
+        fps={DEFAULT_HYBRID_PIXAR_SPEC.meta.fps}
+        width={DEFAULT_HYBRID_PIXAR_SPEC.meta.width}
+        height={DEFAULT_HYBRID_PIXAR_SPEC.meta.height}
+        defaultProps={{ spec: DEFAULT_HYBRID_PIXAR_SPEC }}
+        calculateMetadata={({ props }) => ({
+          durationInFrames: Math.max(
+            30,
+            Math.round(props.spec.meta.totalDurationSec * props.spec.meta.fps),
+          ),
+          fps: props.spec.meta.fps,
+          width: props.spec.meta.width,
+          height: props.spec.meta.height,
+        })}
       />
     </>
   );

@@ -1,0 +1,891 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-auto-a1-triangulo-exposicion-2026-w52",
+    "slug": "auto-a1-triangulo-exposicion-2026-w52",
+    "title": "Triángulo de exposición sin enredos: apertura, velocidad e ISO",
+    "topic": "Triángulo de exposición sin enredos: apertura, velocidad e ISO",
+    "objective": "Educar en Manejo de cámaras y hacer crecer @fotoaprendizaje",
+    "audience": "Fotógrafos principiantes, emprendedores y apasionados de la fotografía",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "modern-motion",
+    "narrativeTone": "educativo",
+    "language": "es",
+    "targetDurationSec": 36,
+    "totalDurationSec": 49.23,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T19:42:02.742Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · GANCHO] ¿Tus fotos en modo manual salen oscuras o movidas? En treinta segundos vas a entender el triángulo de exposición para siempre.\n[Escena 2 · CLAVE] Cada foto depende del equilibrio entre apertura, velocidad de obturación e ISO. Cuando mueves uno, compensas con otro.\n[Escena 3 · PASO A PASO] Primero elige tu apertura según el desenfoque que buscas. Luego ajusta la velocidad para evitar trepidación. Por último, sube el ISO solo lo necesario.\n[Escena 4 · COMPARATIVA] En automático la cámara adivina tu intención; con el triángulo dominado tú decides el enfoque, la luz y la nitidez.\n[Escena 5 · CIERRE] Guarda esta guía para tu próxima sesión y sigue a FotoAprendizaje para dominar tu cámara paso a paso.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Motion graphics educativo profesional FotoAprendizaje · Categoría A: Manejo de cámaras",
+    "lighting": "Estudio editorial moderno con acentos cálidos dorados y cian",
+    "colorMood": "Contraste editorial nítido, tipografía cinética y diagramas animados",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern photography education motion graphics, 9:16 vertical,",
+    "promptSuffix": "clean vector diagrams, crisp typography, FotoAprendizaje palette",
+    "negativePrompt": "static slideshow, blurry text, watermark"
+  },
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "appearancePrompt": "Friendly photography instructor with camera strap and warm editorial look",
+      "svgTraits": {
+        "skinTone": "#E8BC96",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1D4ED8",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-exposure-triangle",
+        "name": "Diagrama exposure-triangle",
+        "kind": "vector",
+        "description": "Recurso vectorial educativo para Triángulo de exposición sin enredos: apertura, velocidad e ISO",
+        "preset": "exposure-triangle"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-editorial-studio",
+        "name": "Fondo Motion Studio",
+        "style": "studio-grid",
+        "description": "Fondo animado con paralaje y geometría limpia"
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-steps-card",
+        "name": "Tarjetas paso a paso",
+        "type": "card",
+        "description": "Secuencia animada de 3 pasos prácticos"
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "imported",
+    "narrationFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-a1-triangulo-exposicion-2026-w52/audio/narration-voiceover.wav",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/automation/audio/educational-bg-music.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.24,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -13,
+    "duckingDb": -14,
+    "speakingRateWpm": 155,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 10.22,
+      "durationFrames": 307,
+      "visualDescription": "Gancho de 3 segundos con tipografía cinética y gráfico exposure-triangle.",
+      "badge": "A · MANEJO DE CÁMARAS",
+      "headline": "¿Tus fotos salen oscuras o borrosas?",
+      "subheadline": "Domina los 3 ajustes que controlan toda fotografía.",
+      "highlightWords": [
+        "¿Tus",
+        "fotos",
+        "salen"
+      ],
+      "narration": {
+        "text": "¿Tus fotos en modo manual salen oscuras o movidas? En treinta segundos vas a entender el triángulo de exposición para siempre.",
+        "wordTimestamps": [
+          {
+            "word": "¿Tus",
+            "startSec": 0.22,
+            "endSec": 0.482
+          },
+          {
+            "word": "fotos",
+            "startSec": 0.482,
+            "endSec": 0.918
+          },
+          {
+            "word": "en",
+            "startSec": 0.918,
+            "endSec": 1.093
+          },
+          {
+            "word": "modo",
+            "startSec": 1.093,
+            "endSec": 1.442
+          },
+          {
+            "word": "manual",
+            "startSec": 1.442,
+            "endSec": 1.965
+          },
+          {
+            "word": "salen",
+            "startSec": 1.965,
+            "endSec": 2.401
+          },
+          {
+            "word": "oscuras",
+            "startSec": 2.401,
+            "endSec": 3.012
+          },
+          {
+            "word": "o",
+            "startSec": 3.012,
+            "endSec": 3.187
+          },
+          {
+            "word": "movidas?",
+            "startSec": 3.187,
+            "endSec": 4.077
+          },
+          {
+            "word": "En",
+            "startSec": 4.077,
+            "endSec": 4.251
+          },
+          {
+            "word": "treinta",
+            "startSec": 4.251,
+            "endSec": 4.862
+          },
+          {
+            "word": "segundos",
+            "startSec": 4.862,
+            "endSec": 5.56
+          },
+          {
+            "word": "vas",
+            "startSec": 5.56,
+            "endSec": 5.822
+          },
+          {
+            "word": "a",
+            "startSec": 5.822,
+            "endSec": 5.996
+          },
+          {
+            "word": "entender",
+            "startSec": 5.996,
+            "endSec": 6.694
+          },
+          {
+            "word": "el",
+            "startSec": 6.694,
+            "endSec": 6.869
+          },
+          {
+            "word": "triángulo",
+            "startSec": 6.869,
+            "endSec": 7.654
+          },
+          {
+            "word": "de",
+            "startSec": 7.654,
+            "endSec": 7.828
+          },
+          {
+            "word": "exposición",
+            "startSec": 7.828,
+            "endSec": 8.701
+          },
+          {
+            "word": "para",
+            "startSec": 8.701,
+            "endSec": 9.05
+          },
+          {
+            "word": "siempre.",
+            "startSec": 9.05,
+            "endSec": 9.94
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook",
+          "kind": "svg-illustration",
+          "label": "exposure-triangle",
+          "preset": "exposure-triangle",
+          "animationIn": "popScale",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 10.2,
+      "durationFrames": 306,
+      "visualDescription": "Explicación clara con mentor animado y dato verificado: Un paso (1 EV) duplica o reduce a la mitad la cantidad de luz que llega al sensor..",
+      "badge": "CONCEPTO CLAVE",
+      "headline": "Tres variables que trabajan en equipo",
+      "subheadline": "Un paso (1 EV) duplica o reduce a la mitad la cantidad de luz que llega al sensor.",
+      "highlightWords": [
+        "Tres",
+        "variables",
+        "que"
+      ],
+      "narration": {
+        "text": "Cada foto depende del equilibrio entre apertura, velocidad de obturación e ISO. Cuando mueves uno, compensas con otro.",
+        "wordTimestamps": [
+          {
+            "word": "Cada",
+            "startSec": 0.22,
+            "endSec": 0.581
+          },
+          {
+            "word": "foto",
+            "startSec": 0.581,
+            "endSec": 0.941
+          },
+          {
+            "word": "depende",
+            "startSec": 0.941,
+            "endSec": 1.572
+          },
+          {
+            "word": "del",
+            "startSec": 1.572,
+            "endSec": 1.843
+          },
+          {
+            "word": "equilibrio",
+            "startSec": 1.843,
+            "endSec": 2.744
+          },
+          {
+            "word": "entre",
+            "startSec": 2.744,
+            "endSec": 3.195
+          },
+          {
+            "word": "apertura,",
+            "startSec": 3.195,
+            "endSec": 4.06
+          },
+          {
+            "word": "velocidad",
+            "startSec": 4.06,
+            "endSec": 4.872
+          },
+          {
+            "word": "de",
+            "startSec": 4.872,
+            "endSec": 5.052
+          },
+          {
+            "word": "obturación",
+            "startSec": 5.052,
+            "endSec": 5.953
+          },
+          {
+            "word": "e",
+            "startSec": 5.953,
+            "endSec": 6.134
+          },
+          {
+            "word": "ISO.",
+            "startSec": 6.134,
+            "endSec": 6.693
+          },
+          {
+            "word": "Cuando",
+            "startSec": 6.693,
+            "endSec": 7.234
+          },
+          {
+            "word": "mueves",
+            "startSec": 7.234,
+            "endSec": 7.774
+          },
+          {
+            "word": "uno,",
+            "startSec": 7.774,
+            "endSec": 8.189
+          },
+          {
+            "word": "compensas",
+            "startSec": 8.189,
+            "endSec": 9
+          },
+          {
+            "word": "con",
+            "startSec": 9,
+            "endSec": 9.271
+          },
+          {
+            "word": "otro.",
+            "startSec": 9.271,
+            "endSec": 9.92
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp",
+          "kind": "svg-illustration",
+          "label": "exposure-triangle",
+          "preset": "exposure-triangle",
+          "animationIn": "fadeUp",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 13.05,
+      "durationFrames": 392,
+      "visualDescription": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "badge": "PASO A PASO",
+      "headline": "Cómo ajustarlo en 3 pasos",
+      "subheadline": "Aplícalo hoy mismo en tu próxima sesión.",
+      "highlightWords": [
+        "Cómo",
+        "ajustarlo",
+        "en"
+      ],
+      "bullets": [
+        {
+          "title": "1. Apertura (f/)",
+          "detail": "f/1.8–f/2.8 para retratos con bokeh; f/8 para paisajes nítidos.",
+          "icon": "aperture"
+        },
+        {
+          "title": "2. Velocidad (1/s)",
+          "detail": "Usa 1/250 s o más para personas en movimiento y niños.",
+          "icon": "timer"
+        },
+        {
+          "title": "3. ISO inteligente",
+          "detail": "Empieza en ISO 100–400 y súbelo solo si falta luz real.",
+          "icon": "sun"
+        }
+      ],
+      "narration": {
+        "text": "Primero elige tu apertura según el desenfoque que buscas. Luego ajusta la velocidad para evitar trepidación. Por último, sube el ISO solo lo necesario.",
+        "wordTimestamps": [
+          {
+            "word": "Primero",
+            "startSec": 0.22,
+            "endSec": 0.87
+          },
+          {
+            "word": "elige",
+            "startSec": 0.87,
+            "endSec": 1.334
+          },
+          {
+            "word": "tu",
+            "startSec": 1.334,
+            "endSec": 1.52
+          },
+          {
+            "word": "apertura",
+            "startSec": 1.52,
+            "endSec": 2.262
+          },
+          {
+            "word": "según",
+            "startSec": 2.262,
+            "endSec": 2.726
+          },
+          {
+            "word": "el",
+            "startSec": 2.726,
+            "endSec": 2.912
+          },
+          {
+            "word": "desenfoque",
+            "startSec": 2.912,
+            "endSec": 3.84
+          },
+          {
+            "word": "que",
+            "startSec": 3.84,
+            "endSec": 4.119
+          },
+          {
+            "word": "buscas.",
+            "startSec": 4.119,
+            "endSec": 4.973
+          },
+          {
+            "word": "Luego",
+            "startSec": 4.973,
+            "endSec": 5.437
+          },
+          {
+            "word": "ajusta",
+            "startSec": 5.437,
+            "endSec": 5.994
+          },
+          {
+            "word": "la",
+            "startSec": 5.994,
+            "endSec": 6.179
+          },
+          {
+            "word": "velocidad",
+            "startSec": 6.179,
+            "endSec": 7.015
+          },
+          {
+            "word": "para",
+            "startSec": 7.015,
+            "endSec": 7.386
+          },
+          {
+            "word": "evitar",
+            "startSec": 7.386,
+            "endSec": 7.943
+          },
+          {
+            "word": "trepidación.",
+            "startSec": 7.943,
+            "endSec": 9.261
+          },
+          {
+            "word": "Por",
+            "startSec": 9.261,
+            "endSec": 9.54
+          },
+          {
+            "word": "último,",
+            "startSec": 9.54,
+            "endSec": 10.245
+          },
+          {
+            "word": "sube",
+            "startSec": 10.245,
+            "endSec": 10.616
+          },
+          {
+            "word": "el",
+            "startSec": 10.616,
+            "endSec": 10.802
+          },
+          {
+            "word": "ISO",
+            "startSec": 10.802,
+            "endSec": 11.081
+          },
+          {
+            "word": "solo",
+            "startSec": 11.081,
+            "endSec": 11.452
+          },
+          {
+            "word": "lo",
+            "startSec": 11.452,
+            "endSec": 11.638
+          },
+          {
+            "word": "necesario.",
+            "startSec": 11.638,
+            "endSec": 12.77
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 9.31,
+      "durationFrames": 279,
+      "visualDescription": "Comparativa visual clara entre error común y técnica profesional.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "Modo Automático vs. Control Consciente",
+      "subheadline": "La diferencia técnica se nota desde el primer disparo.",
+      "highlightWords": [
+        "Modo",
+        "Automático",
+        "vs."
+      ],
+      "comparison": {
+        "leftLabel": "Sin control",
+        "leftTitle": "Modo Automático",
+        "leftPoints": [
+          "Sube el ISO sin necesidad y genera ruido",
+          "Baja velocidad y deja rostros movidos"
+        ],
+        "rightLabel": "Con criterio",
+        "rightTitle": "Triángulo Equilibrado",
+        "rightPoints": [
+          "Fondo cremoso con nitidez exacta en los ojos",
+          "Exposición limpia incluso en luz difícil"
+        ]
+      },
+      "narration": {
+        "text": "En automático la cámara adivina tu intención; con el triángulo dominado tú decides el enfoque, la luz y la nitidez.",
+        "wordTimestamps": [
+          {
+            "word": "En",
+            "startSec": 0.22,
+            "endSec": 0.395
+          },
+          {
+            "word": "automático",
+            "startSec": 0.395,
+            "endSec": 1.273
+          },
+          {
+            "word": "la",
+            "startSec": 1.273,
+            "endSec": 1.448
+          },
+          {
+            "word": "cámara",
+            "startSec": 1.448,
+            "endSec": 1.975
+          },
+          {
+            "word": "adivina",
+            "startSec": 1.975,
+            "endSec": 2.589
+          },
+          {
+            "word": "tu",
+            "startSec": 2.589,
+            "endSec": 2.765
+          },
+          {
+            "word": "intención;",
+            "startSec": 2.765,
+            "endSec": 3.695
+          },
+          {
+            "word": "con",
+            "startSec": 3.695,
+            "endSec": 3.958
+          },
+          {
+            "word": "el",
+            "startSec": 3.958,
+            "endSec": 4.134
+          },
+          {
+            "word": "triángulo",
+            "startSec": 4.134,
+            "endSec": 4.923
+          },
+          {
+            "word": "dominado",
+            "startSec": 4.923,
+            "endSec": 5.625
+          },
+          {
+            "word": "tú",
+            "startSec": 5.625,
+            "endSec": 5.801
+          },
+          {
+            "word": "decides",
+            "startSec": 5.801,
+            "endSec": 6.415
+          },
+          {
+            "word": "el",
+            "startSec": 6.415,
+            "endSec": 6.591
+          },
+          {
+            "word": "enfoque,",
+            "startSec": 6.591,
+            "endSec": 7.345
+          },
+          {
+            "word": "la",
+            "startSec": 7.345,
+            "endSec": 7.521
+          },
+          {
+            "word": "luz",
+            "startSec": 7.521,
+            "endSec": 7.784
+          },
+          {
+            "word": "y",
+            "startSec": 7.784,
+            "endSec": 7.959
+          },
+          {
+            "word": "la",
+            "startSec": 7.959,
+            "endSec": 8.135
+          },
+          {
+            "word": "nitidez.",
+            "startSec": 8.135,
+            "endSec": 9.03
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 8.04,
+      "durationFrames": 241,
+      "visualDescription": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "badge": "FOTOAPRENDIZAJE",
+      "headline": "Aprende fotografía con método real",
+      "subheadline": "Sigue a @fotoaprendizaje para 3 clases nuevas cada semana.",
+      "highlightWords": [
+        "Aprende",
+        "fotografía",
+        "con"
+      ],
+      "cta": {
+        "buttonText": "Sigue a @fotoaprendizaje",
+        "summaryPoints": [
+          "1. Apertura (f/)",
+          "2. Velocidad (1/s)",
+          "3. ISO inteligente"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Guarda esta guía para tu próxima sesión y sigue a FotoAprendizaje para dominar tu cámara paso a paso.",
+        "wordTimestamps": [
+          {
+            "word": "Guarda",
+            "startSec": 0.22,
+            "endSec": 0.727
+          },
+          {
+            "word": "esta",
+            "startSec": 0.727,
+            "endSec": 1.065
+          },
+          {
+            "word": "guía",
+            "startSec": 1.065,
+            "endSec": 1.403
+          },
+          {
+            "word": "para",
+            "startSec": 1.403,
+            "endSec": 1.742
+          },
+          {
+            "word": "tu",
+            "startSec": 1.742,
+            "endSec": 1.911
+          },
+          {
+            "word": "próxima",
+            "startSec": 1.911,
+            "endSec": 2.502
+          },
+          {
+            "word": "sesión",
+            "startSec": 2.502,
+            "endSec": 3.009
+          },
+          {
+            "word": "y",
+            "startSec": 3.009,
+            "endSec": 3.179
+          },
+          {
+            "word": "sigue",
+            "startSec": 3.179,
+            "endSec": 3.601
+          },
+          {
+            "word": "a",
+            "startSec": 3.601,
+            "endSec": 3.77
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 3.77,
+            "endSec": 5.038
+          },
+          {
+            "word": "para",
+            "startSec": 5.038,
+            "endSec": 5.376
+          },
+          {
+            "word": "dominar",
+            "startSec": 5.376,
+            "endSec": 5.968
+          },
+          {
+            "word": "tu",
+            "startSec": 5.968,
+            "endSec": 6.137
+          },
+          {
+            "word": "cámara",
+            "startSec": 6.137,
+            "endSec": 6.644
+          },
+          {
+            "word": "paso",
+            "startSec": 6.644,
+            "endSec": 6.982
+          },
+          {
+            "word": "a",
+            "startSec": 6.982,
+            "endSec": 7.151
+          },
+          {
+            "word": "paso.",
+            "startSec": 7.151,
+            "endSec": 7.76
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    }
+  ]
+}

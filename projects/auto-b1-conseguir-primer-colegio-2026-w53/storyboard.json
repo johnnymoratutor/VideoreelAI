@@ -1,0 +1,916 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-auto-b1-conseguir-primer-colegio-2026-w53",
+    "slug": "auto-b1-conseguir-primer-colegio-2026-w53",
+    "title": "Cómo conseguir tu primer colegio y organizar una sesión escolar rentable",
+    "topic": "Cómo conseguir tu primer colegio y organizar una sesión escolar rentable",
+    "objective": "Educar en Fotografía escolar y hacer crecer @fotoaprendizaje",
+    "audience": "Fotógrafos principiantes, emprendedores y apasionados de la fotografía",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "commercial-ad",
+    "narrativeTone": "inspirador",
+    "language": "es",
+    "targetDurationSec": 38,
+    "totalDurationSec": 50.97,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T19:42:15.138Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · GANCHO] La fotografía escolar es uno de los nichos más estables del año, pero los colegios no contratan al más barato: contratan al mejor organizado.\n[Escena 2 · CLAVE] La dirección quiere cero caos en el horario de clases, trato respetuoso con los niños y entregas impecables para las familias.\n[Escena 3 · PASO A PASO] Primero arma un portafolio físico con tres muestras reales. Segundo presenta una propuesta con horarios por curso. Tercero ofrece paquetes claros para los padres.\n[Escena 4 · COMPARATIVA] Cuando presentas orden y calidad tangible, dejas de competir por precio y te conviertes en el fotógrafo oficial año tras año.\n[Escena 5 · CIERRE] Guarda esta estrategia y sigue a FotoAprendizaje para aprender logística, iluminación y ventas en fotografía escolar.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Motion graphics educativo profesional FotoAprendizaje · Categoría B: Fotografía escolar",
+    "lighting": "Estudio editorial moderno con acentos cálidos dorados y cian",
+    "colorMood": "Contraste editorial nítido, tipografía cinética y diagramas animados",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern photography education motion graphics, 9:16 vertical,",
+    "promptSuffix": "clean vector diagrams, crisp typography, FotoAprendizaje palette",
+    "negativePrompt": "static slideshow, blurry text, watermark"
+  },
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "appearancePrompt": "Friendly photography instructor with camera strap and warm editorial look",
+      "svgTraits": {
+        "skinTone": "#E8BC96",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1D4ED8",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-school-session",
+        "name": "Diagrama school-session",
+        "kind": "vector",
+        "description": "Recurso vectorial educativo para Cómo conseguir tu primer colegio y organizar una sesión escolar rentable",
+        "preset": "school-session"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-editorial-studio",
+        "name": "Fondo Motion Studio",
+        "style": "studio-grid",
+        "description": "Fondo animado con paralaje y geometría limpia"
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-steps-card",
+        "name": "Tarjetas paso a paso",
+        "type": "card",
+        "description": "Secuencia animada de 3 pasos prácticos"
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "imported",
+    "narrationFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/auto-b1-conseguir-primer-colegio-2026-w53/audio/narration-voiceover.wav",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/automation/audio/educational-bg-music.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.24,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -13,
+    "duckingDb": -14,
+    "speakingRateWpm": 155,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 10.75,
+      "durationFrames": 323,
+      "visualDescription": "Gancho de 3 segundos con tipografía cinética y gráfico school-session.",
+      "badge": "B · FOTOGRAFÍA ESCOLAR",
+      "headline": "¿Quieres vivir de la fotografía escolar?",
+      "subheadline": "3 pasos probados para cerrar tu primer colegio sin improvisar.",
+      "highlightWords": [
+        "¿Quieres",
+        "vivir",
+        "de"
+      ],
+      "narration": {
+        "text": "La fotografía escolar es uno de los nichos más estables del año, pero los colegios no contratan al más barato: contratan al mejor organizado.",
+        "wordTimestamps": [
+          {
+            "word": "La",
+            "startSec": 0.22,
+            "endSec": 0.389
+          },
+          {
+            "word": "fotografía",
+            "startSec": 0.389,
+            "endSec": 1.233
+          },
+          {
+            "word": "escolar",
+            "startSec": 1.233,
+            "endSec": 1.824
+          },
+          {
+            "word": "es",
+            "startSec": 1.824,
+            "endSec": 1.993
+          },
+          {
+            "word": "uno",
+            "startSec": 1.993,
+            "endSec": 2.246
+          },
+          {
+            "word": "de",
+            "startSec": 2.246,
+            "endSec": 2.415
+          },
+          {
+            "word": "los",
+            "startSec": 2.415,
+            "endSec": 2.669
+          },
+          {
+            "word": "nichos",
+            "startSec": 2.669,
+            "endSec": 3.175
+          },
+          {
+            "word": "más",
+            "startSec": 3.175,
+            "endSec": 3.428
+          },
+          {
+            "word": "estables",
+            "startSec": 3.428,
+            "endSec": 4.104
+          },
+          {
+            "word": "del",
+            "startSec": 4.104,
+            "endSec": 4.357
+          },
+          {
+            "word": "año,",
+            "startSec": 4.357,
+            "endSec": 4.746
+          },
+          {
+            "word": "pero",
+            "startSec": 4.746,
+            "endSec": 5.083
+          },
+          {
+            "word": "los",
+            "startSec": 5.083,
+            "endSec": 5.337
+          },
+          {
+            "word": "colegios",
+            "startSec": 5.337,
+            "endSec": 6.012
+          },
+          {
+            "word": "no",
+            "startSec": 6.012,
+            "endSec": 6.181
+          },
+          {
+            "word": "contratan",
+            "startSec": 6.181,
+            "endSec": 6.941
+          },
+          {
+            "word": "al",
+            "startSec": 6.941,
+            "endSec": 7.11
+          },
+          {
+            "word": "más",
+            "startSec": 7.11,
+            "endSec": 7.363
+          },
+          {
+            "word": "barato:",
+            "startSec": 7.363,
+            "endSec": 8.005
+          },
+          {
+            "word": "contratan",
+            "startSec": 8.005,
+            "endSec": 8.764
+          },
+          {
+            "word": "al",
+            "startSec": 8.764,
+            "endSec": 8.933
+          },
+          {
+            "word": "mejor",
+            "startSec": 8.933,
+            "endSec": 9.356
+          },
+          {
+            "word": "organizado.",
+            "startSec": 9.356,
+            "endSec": 10.47
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook",
+          "kind": "svg-illustration",
+          "label": "school-session",
+          "preset": "school-session",
+          "animationIn": "popScale",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 9.62,
+      "durationFrames": 289,
+      "visualDescription": "Explicación clara con mentor animado y dato verificado: Los colegios deciden proveedores fotográficos al inicio de cada periodo escolar o 2–3 meses antes de graduaciones..",
+      "badge": "CONCEPTO CLAVE",
+      "headline": "Qué busca realmente un director de colegio",
+      "subheadline": "Los colegios deciden proveedores fotográficos al inicio de cada periodo escolar o 2–3 meses antes de graduaciones.",
+      "highlightWords": [
+        "Qué",
+        "busca",
+        "realmente"
+      ],
+      "narration": {
+        "text": "La dirección quiere cero caos en el horario de clases, trato respetuoso con los niños y entregas impecables para las familias.",
+        "wordTimestamps": [
+          {
+            "word": "La",
+            "startSec": 0.22,
+            "endSec": 0.386
+          },
+          {
+            "word": "dirección",
+            "startSec": 0.386,
+            "endSec": 1.134
+          },
+          {
+            "word": "quiere",
+            "startSec": 1.134,
+            "endSec": 1.632
+          },
+          {
+            "word": "cero",
+            "startSec": 1.632,
+            "endSec": 1.964
+          },
+          {
+            "word": "caos",
+            "startSec": 1.964,
+            "endSec": 2.297
+          },
+          {
+            "word": "en",
+            "startSec": 2.297,
+            "endSec": 2.463
+          },
+          {
+            "word": "el",
+            "startSec": 2.463,
+            "endSec": 2.629
+          },
+          {
+            "word": "horario",
+            "startSec": 2.629,
+            "endSec": 3.21
+          },
+          {
+            "word": "de",
+            "startSec": 3.21,
+            "endSec": 3.376
+          },
+          {
+            "word": "clases,",
+            "startSec": 3.376,
+            "endSec": 4.008
+          },
+          {
+            "word": "trato",
+            "startSec": 4.008,
+            "endSec": 4.423
+          },
+          {
+            "word": "respetuoso",
+            "startSec": 4.423,
+            "endSec": 5.253
+          },
+          {
+            "word": "con",
+            "startSec": 5.253,
+            "endSec": 5.503
+          },
+          {
+            "word": "los",
+            "startSec": 5.503,
+            "endSec": 5.752
+          },
+          {
+            "word": "niños",
+            "startSec": 5.752,
+            "endSec": 6.167
+          },
+          {
+            "word": "y",
+            "startSec": 6.167,
+            "endSec": 6.333
+          },
+          {
+            "word": "entregas",
+            "startSec": 6.333,
+            "endSec": 6.998
+          },
+          {
+            "word": "impecables",
+            "startSec": 6.998,
+            "endSec": 7.828
+          },
+          {
+            "word": "para",
+            "startSec": 7.828,
+            "endSec": 8.161
+          },
+          {
+            "word": "las",
+            "startSec": 8.161,
+            "endSec": 8.41
+          },
+          {
+            "word": "familias.",
+            "startSec": 8.41,
+            "endSec": 9.34
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp",
+          "kind": "svg-illustration",
+          "label": "school-session",
+          "preset": "school-session",
+          "animationIn": "fadeUp",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 13.44,
+      "durationFrames": 403,
+      "visualDescription": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "badge": "PASO A PASO",
+      "headline": "Tu plan en 3 pasos claros",
+      "subheadline": "Aplícalo hoy mismo en tu próxima sesión.",
+      "highlightWords": [
+        "Tu",
+        "plan",
+        "en"
+      ],
+      "bullets": [
+        {
+          "title": "1. Muestra física",
+          "detail": "Lleva retratos impresos y una carpeta real, nunca solo el celular.",
+          "icon": "image"
+        },
+        {
+          "title": "2. Logística por curso",
+          "detail": "Propón turnos de 20 minutos por salón sin alterar la jornada.",
+          "icon": "calendar"
+        },
+        {
+          "title": "3. Paquetes escalonados",
+          "detail": "Incluye foto impresa, copia digital y opción familiar de recuerdo.",
+          "icon": "layers"
+        }
+      ],
+      "narration": {
+        "text": "Primero arma un portafolio físico con tres muestras reales. Segundo presenta una propuesta con horarios por curso. Tercero ofrece paquetes claros para los padres.",
+        "wordTimestamps": [
+          {
+            "word": "Primero",
+            "startSec": 0.22,
+            "endSec": 0.842
+          },
+          {
+            "word": "arma",
+            "startSec": 0.842,
+            "endSec": 1.198
+          },
+          {
+            "word": "un",
+            "startSec": 1.198,
+            "endSec": 1.375
+          },
+          {
+            "word": "portafolio",
+            "startSec": 1.375,
+            "endSec": 2.264
+          },
+          {
+            "word": "físico",
+            "startSec": 2.264,
+            "endSec": 2.797
+          },
+          {
+            "word": "con",
+            "startSec": 2.797,
+            "endSec": 3.064
+          },
+          {
+            "word": "tres",
+            "startSec": 3.064,
+            "endSec": 3.419
+          },
+          {
+            "word": "muestras",
+            "startSec": 3.419,
+            "endSec": 4.13
+          },
+          {
+            "word": "reales.",
+            "startSec": 4.13,
+            "endSec": 4.948
+          },
+          {
+            "word": "Segundo",
+            "startSec": 4.948,
+            "endSec": 5.57
+          },
+          {
+            "word": "presenta",
+            "startSec": 5.57,
+            "endSec": 6.281
+          },
+          {
+            "word": "una",
+            "startSec": 6.281,
+            "endSec": 6.548
+          },
+          {
+            "word": "propuesta",
+            "startSec": 6.548,
+            "endSec": 7.348
+          },
+          {
+            "word": "con",
+            "startSec": 7.348,
+            "endSec": 7.614
+          },
+          {
+            "word": "horarios",
+            "startSec": 7.614,
+            "endSec": 8.325
+          },
+          {
+            "word": "por",
+            "startSec": 8.325,
+            "endSec": 8.592
+          },
+          {
+            "word": "curso.",
+            "startSec": 8.592,
+            "endSec": 9.321
+          },
+          {
+            "word": "Tercero",
+            "startSec": 9.321,
+            "endSec": 9.943
+          },
+          {
+            "word": "ofrece",
+            "startSec": 9.943,
+            "endSec": 10.476
+          },
+          {
+            "word": "paquetes",
+            "startSec": 10.476,
+            "endSec": 11.187
+          },
+          {
+            "word": "claros",
+            "startSec": 11.187,
+            "endSec": 11.72
+          },
+          {
+            "word": "para",
+            "startSec": 11.72,
+            "endSec": 12.076
+          },
+          {
+            "word": "los",
+            "startSec": 12.076,
+            "endSec": 12.342
+          },
+          {
+            "word": "padres.",
+            "startSec": 12.342,
+            "endSec": 13.16
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 9.43,
+      "durationFrames": 283,
+      "visualDescription": "Comparativa visual clara entre error común y técnica profesional.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "Improvisar vs. Sistema Escolar Profesional",
+      "subheadline": "La diferencia técnica se nota desde el primer disparo.",
+      "highlightWords": [
+        "Improvisar",
+        "vs.",
+        "Sistema"
+      ],
+      "comparison": {
+        "leftLabel": "Enfoque débil",
+        "leftTitle": "Vender fotos sueltas",
+        "leftPoints": [
+          "Demoras y desorden en los salones",
+          "Ticket bajo y padres indecisos"
+        ],
+        "rightLabel": "Método rentable",
+        "rightTitle": "Propuesta Integral",
+        "rightPoints": [
+          "Jornada fluida que enamora a la dirección",
+          "Contratos recurrentes cada año escolar"
+        ]
+      },
+      "narration": {
+        "text": "Cuando presentas orden y calidad tangible, dejas de competir por precio y te conviertes en el fotógrafo oficial año tras año.",
+        "wordTimestamps": [
+          {
+            "word": "Cuando",
+            "startSec": 0.22,
+            "endSec": 0.708
+          },
+          {
+            "word": "presentas",
+            "startSec": 0.708,
+            "endSec": 1.44
+          },
+          {
+            "word": "orden",
+            "startSec": 1.44,
+            "endSec": 1.847
+          },
+          {
+            "word": "y",
+            "startSec": 1.847,
+            "endSec": 2.009
+          },
+          {
+            "word": "calidad",
+            "startSec": 2.009,
+            "endSec": 2.579
+          },
+          {
+            "word": "tangible,",
+            "startSec": 2.579,
+            "endSec": 3.359
+          },
+          {
+            "word": "dejas",
+            "startSec": 3.359,
+            "endSec": 3.766
+          },
+          {
+            "word": "de",
+            "startSec": 3.766,
+            "endSec": 3.929
+          },
+          {
+            "word": "competir",
+            "startSec": 3.929,
+            "endSec": 4.579
+          },
+          {
+            "word": "por",
+            "startSec": 4.579,
+            "endSec": 4.823
+          },
+          {
+            "word": "precio",
+            "startSec": 4.823,
+            "endSec": 5.311
+          },
+          {
+            "word": "y",
+            "startSec": 5.311,
+            "endSec": 5.474
+          },
+          {
+            "word": "te",
+            "startSec": 5.474,
+            "endSec": 5.637
+          },
+          {
+            "word": "conviertes",
+            "startSec": 5.637,
+            "endSec": 6.45
+          },
+          {
+            "word": "en",
+            "startSec": 6.45,
+            "endSec": 6.613
+          },
+          {
+            "word": "el",
+            "startSec": 6.613,
+            "endSec": 6.775
+          },
+          {
+            "word": "fotógrafo",
+            "startSec": 6.775,
+            "endSec": 7.507
+          },
+          {
+            "word": "oficial",
+            "startSec": 7.507,
+            "endSec": 8.076
+          },
+          {
+            "word": "año",
+            "startSec": 8.076,
+            "endSec": 8.32
+          },
+          {
+            "word": "tras",
+            "startSec": 8.32,
+            "endSec": 8.646
+          },
+          {
+            "word": "año.",
+            "startSec": 8.646,
+            "endSec": 9.15
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 9.29,
+      "durationFrames": 279,
+      "visualDescription": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "badge": "FOTOAPRENDIZAJE",
+      "headline": "Convierte la fotografía escolar en tu negocio",
+      "subheadline": "Sigue a @fotoaprendizaje para 3 clases nuevas cada semana.",
+      "highlightWords": [
+        "Convierte",
+        "la",
+        "fotografía"
+      ],
+      "cta": {
+        "buttonText": "Sigue a @fotoaprendizaje",
+        "summaryPoints": [
+          "1. Muestra física",
+          "2. Logística por curso",
+          "3. Paquetes escalonados"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Guarda esta estrategia y sigue a FotoAprendizaje para aprender logística, iluminación y ventas en fotografía escolar.",
+        "wordTimestamps": [
+          {
+            "word": "Guarda",
+            "startSec": 0.22,
+            "endSec": 0.709
+          },
+          {
+            "word": "esta",
+            "startSec": 0.709,
+            "endSec": 1.035
+          },
+          {
+            "word": "estrategia",
+            "startSec": 1.035,
+            "endSec": 1.851
+          },
+          {
+            "word": "y",
+            "startSec": 1.851,
+            "endSec": 2.014
+          },
+          {
+            "word": "sigue",
+            "startSec": 2.014,
+            "endSec": 2.422
+          },
+          {
+            "word": "a",
+            "startSec": 2.422,
+            "endSec": 2.585
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 2.585,
+            "endSec": 3.808
+          },
+          {
+            "word": "para",
+            "startSec": 3.808,
+            "endSec": 4.134
+          },
+          {
+            "word": "aprender",
+            "startSec": 4.134,
+            "endSec": 4.786
+          },
+          {
+            "word": "logística,",
+            "startSec": 4.786,
+            "endSec": 5.651
+          },
+          {
+            "word": "iluminación",
+            "startSec": 5.651,
+            "endSec": 6.547
+          },
+          {
+            "word": "y",
+            "startSec": 6.547,
+            "endSec": 6.711
+          },
+          {
+            "word": "ventas",
+            "startSec": 6.711,
+            "endSec": 7.2
+          },
+          {
+            "word": "en",
+            "startSec": 7.2,
+            "endSec": 7.363
+          },
+          {
+            "word": "fotografía",
+            "startSec": 7.363,
+            "endSec": 8.178
+          },
+          {
+            "word": "escolar.",
+            "startSec": 8.178,
+            "endSec": 9.01
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    }
+  ]
+}

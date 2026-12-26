@@ -1,0 +1,942 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-campana-escolar-2026",
+    "slug": "fotoaprendizaje-campana-escolar-2026",
+    "title": "FotoAprendizaje · Crecen en un parpadeo — Campaña Fotografía Escolar",
+    "topic": "Campaña publicitaria emotiva de fotografía escolar para padres y colegios",
+    "objective": "Conectar emocionalmente con los padres sobre lo rápido que pasa la infancia escolar y posicionar a FotoAprendizaje como el referente profesional de retratos escolares auténticos",
+    "audience": "Padres, madres, familias y directores de colegios",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "cinematic-documentary",
+    "narrativeTone": "inspirador",
+    "language": "es",
+    "targetDurationSec": 35,
+    "totalDurationSec": 49.1,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T16:00:00.000Z",
+    "generator": "local"
+  },
+  "fullScript": "[SH-01 · EL TIEMPO] Un día les queda grande el uniforme… y al siguiente ya están cambiando de etapa.\n[SH-02 · LA INFANCIA] Entre risas en el patio y amistades verdaderas viven los años que recordarán para siempre.\n[SH-03 · EL OFICIO] En FotoAprendizaje cuidamos la luz, la paciencia y cada gesto natural, sin poses forzadas.\n[SH-04 · EL RETRATO] Transformamos un segundo fugaz en un retrato impreso con calidad de archivo para toda la vida.\n[SH-05 · EL TESORO] Porque con el paso de los años, una fotografía se vuelve el abrazo más valioso de tu hogar.\n[SH-06 · FOTOAPRENDIZAJE] FotoAprendizaje. Fotografía escolar que guarda su historia. Reserva la sesión de tu colegio.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Warm commercial live-action cinema with authentic Latin American school atmosphere, natural film grain, shallow 50mm f/1.4 depth of field, and zero stiff studio poses",
+    "lighting": "Golden-hour sunlit windows, warm backlight through courtyard trees, and intimate amber living-room light",
+    "colorMood": "Kodak Portra 400 warm amber gold, classic navy uniform blue, soft parchment cream, and rich walnut shadows",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#D97706",
+    "promptPrefix": "Photorealistic commercial film frame, 9:16 vertical, 50mm f/1.4 cinema lens,",
+    "promptSuffix": "golden hour natural sunlight, Kodak Portra 400 film grading, authentic expressions",
+    "negativePrompt": "stiff stock poses, flat artificial flash, clip art, watermark, distorted text"
+  },
+  "characters": [
+    {
+      "id": "mateo-alumno",
+      "name": "Mateo",
+      "role": "Estudiante protagonista (7 años, uniforme azul marino y corbata dorada)",
+      "appearancePrompt": "7-year-old Latin American boy with warm olive-tan skin, bright dark brown eyes, gentle dimpled smile, tousled short dark brown hair, navy knitted V-neck vest with gold trim, crisp white shirt, navy-and-gold striped tie",
+      "referenceImagePath": "projects/fotoaprendizaje-campana-escolar-2026/char-mateo-ref.jpg",
+      "svgTraits": {
+        "skinTone": "#E5B48E",
+        "hairColor": "#271B14",
+        "shirtColor": "#1E3A5F",
+        "accentColor": "#F59E0B",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "child",
+        "hairStyle": "short",
+        "outfit": "school-uniform",
+        "tieColor": "#B45309",
+        "cheekBlush": true
+      }
+    },
+    {
+      "id": "camila-mama",
+      "name": "Camila",
+      "role": "Madre de Mateo (34 años, calidez familiar)",
+      "appearancePrompt": "34-year-old Latin American mother with warm loving brown eyes, wavy chestnut shoulder-length hair, cream and camel knitted cardigan sweater",
+      "referenceImagePath": "projects/fotoaprendizaje-campana-escolar-2026/char-camila-ref.jpg",
+      "svgTraits": {
+        "skinTone": "#E4B591",
+        "hairColor": "#4A3122",
+        "shirtColor": "#D6B792",
+        "accentColor": "#F59E0B",
+        "hasGlasses": false,
+        "hasCameraStrap": false,
+        "ageGroup": "adult",
+        "hairStyle": "wavy",
+        "outfit": "casual-warm",
+        "cheekBlush": false
+      }
+    },
+    {
+      "id": "daniel-fotografo",
+      "name": "Daniel",
+      "role": "Fotógrafo escolar de FotoAprendizaje",
+      "appearancePrompt": "Friendly professional school photographer in his 30s wearing a charcoal linen shirt with leather camera strap and mirrorless portrait camera, kneeling at child eye level",
+      "svgTraits": {
+        "skinTone": "#D9A883",
+        "hairColor": "#2B221D",
+        "shirtColor": "#374151",
+        "accentColor": "#F59E0B",
+        "hasGlasses": false,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "plate-sh01",
+        "name": "SH-01 Aula soleada Mateo",
+        "kind": "local-image",
+        "description": "Mateo en uniforme con mochila en el aula bañada por luz dorada.",
+        "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh01-aula-mateo.jpg"
+      },
+      {
+        "id": "plate-sh02",
+        "name": "SH-02 Patio escolar con compañeros",
+        "kind": "local-image",
+        "description": "Mateo riendo con sus dos compañeros bajo los árboles del patio.",
+        "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg"
+      },
+      {
+        "id": "plate-sh03",
+        "name": "SH-03 Sesión con fotógrafo escolar",
+        "kind": "local-image",
+        "description": "Daniel arrodillado a la altura de Mateo capturando su sonrisa espontánea.",
+        "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh03-fotografo-sesion.jpg"
+      },
+      {
+        "id": "plate-sh04",
+        "name": "SH-04 Retrato impreso en marco de roble",
+        "kind": "local-image",
+        "description": "Retrato fine-art de Mateo enmarcado junto a su álbum escolar de lino.",
+        "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh04-retrato-impreso.jpg"
+      },
+      {
+        "id": "plate-sh05",
+        "name": "SH-05 Camila admirando el retrato",
+        "kind": "local-image",
+        "description": "Camila sosteniendo emocionada la fotografía enmarcada de Mateo junto a la ventana.",
+        "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh05-mama-recuerdo.jpg"
+      },
+      {
+        "id": "plate-sh06",
+        "name": "SH-06 Galería de recuerdos FotoAprendizaje",
+        "kind": "local-image",
+        "description": "Tres fotografías impresas distintas de Mateo junto a caja de recuerdos en lino y cinta dorada.",
+        "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh06-cierre-galeria.jpg"
+      }
+    ],
+    "backgrounds": [],
+    "graphics": []
+  },
+  "audio": {
+    "narrationMode": "imported",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/campana-music-local.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.56,
+    "sfxVolume": 0.55,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -5,
+    "duckingDb": -11,
+    "speakingRateWpm": 148,
+    "loudnessTargetLufs": -14,
+    "narrationFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/narration-organic-master.wav"
+  },
+  "scenes": [
+    {
+      "id": "scene-01-tiempo",
+      "order": 1,
+      "template": "image_spotlight",
+      "durationSec": 7.49,
+      "visualDescription": "Mateo (7 años, uniforme azul marino y corbata dorada) con su mochila puesta gira hacia cámara en el aula soleada y sonríe con naturalidad mientras la cámara realiza un acercamiento lento.",
+      "badge": "EL TIEMPO NO ESPERA",
+      "headline": "Crecen en un parpadeo…",
+      "subheadline": "Cada etapa escolar pasa más rápido de lo que imaginas.",
+      "highlightWords": [
+        "Crecen",
+        "parpadeo"
+      ],
+      "narration": {
+        "text": "Un día les queda grande el uniforme… y al siguiente ya están cambiando de etapa.",
+        "wordTimestamps": [
+          {
+            "word": "Un",
+            "startSec": 0.458,
+            "endSec": 0.646
+          },
+          {
+            "word": "día",
+            "startSec": 0.66,
+            "endSec": 0.891
+          },
+          {
+            "word": "les",
+            "startSec": 0.906,
+            "endSec": 1.123
+          },
+          {
+            "word": "queda",
+            "startSec": 1.137,
+            "endSec": 1.441
+          },
+          {
+            "word": "grande",
+            "startSec": 1.455,
+            "endSec": 1.845
+          },
+          {
+            "word": "el",
+            "startSec": 1.86,
+            "endSec": 1.976
+          },
+          {
+            "word": "uniforme",
+            "startSec": 1.99,
+            "endSec": 2.626
+          },
+          {
+            "word": "y",
+            "startSec": 2.944,
+            "endSec": 3.06
+          },
+          {
+            "word": "al",
+            "startSec": 3.074,
+            "endSec": 3.204
+          },
+          {
+            "word": "siguiente",
+            "startSec": 3.219,
+            "endSec": 3.782
+          },
+          {
+            "word": "ya",
+            "startSec": 3.797,
+            "endSec": 4.028
+          },
+          {
+            "word": "están",
+            "startSec": 4.042,
+            "endSec": 4.404
+          },
+          {
+            "word": "cambiando",
+            "startSec": 4.418,
+            "endSec": 5.025
+          },
+          {
+            "word": "de",
+            "startSec": 5.04,
+            "endSec": 5.155
+          },
+          {
+            "word": "etapa",
+            "startSec": 5.17,
+            "endSec": 5.705
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/scene-01-tiempo-voz.mp3"
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.42
+      },
+      "entrance": "cinematicFade",
+      "exit": "none",
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 14
+      },
+      "character": {
+        "characterId": "mateo-alumno",
+        "expression": "happy",
+        "position": "center",
+        "lipSync": false
+      },
+      "visuals": [
+        {
+          "id": "vis-sh01",
+          "kind": "local-image",
+          "label": "Aula soleada Mateo",
+          "assetRefId": "plate-sh01",
+          "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh01-aula-mateo.jpg",
+          "animationIn": "fadeUp",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [],
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-infancia",
+      "order": 2,
+      "template": "image_spotlight",
+      "durationSec": 7.99,
+      "visualDescription": "Mateo ríe espontáneamente junto a dos compañeros en el patio arbolado de ladrillo iluminado por el sol dorado de la tarde.",
+      "badge": "LA INFANCIA",
+      "headline": "Risas que merecen quedarse",
+      "subheadline": "Amistades genuinas y jornadas escolares llenas de vida.",
+      "highlightWords": [
+        "Risas",
+        "quedarse"
+      ],
+      "narration": {
+        "text": "Entre risas en el patio y amistades verdaderas viven los años que recordarán para siempre.",
+        "wordTimestamps": [
+          {
+            "word": "Entre",
+            "startSec": 0.458,
+            "endSec": 0.877
+          },
+          {
+            "word": "risas",
+            "startSec": 0.891,
+            "endSec": 1.354
+          },
+          {
+            "word": "en",
+            "startSec": 1.368,
+            "endSec": 1.47
+          },
+          {
+            "word": "el",
+            "startSec": 1.484,
+            "endSec": 1.629
+          },
+          {
+            "word": "patio",
+            "startSec": 1.643,
+            "endSec": 2.048
+          },
+          {
+            "word": "y",
+            "startSec": 2.062,
+            "endSec": 2.163
+          },
+          {
+            "word": "amistades",
+            "startSec": 2.178,
+            "endSec": 2.828
+          },
+          {
+            "word": "verdaderas",
+            "startSec": 2.843,
+            "endSec": 3.537
+          },
+          {
+            "word": "viven",
+            "startSec": 3.551,
+            "endSec": 3.855
+          },
+          {
+            "word": "los",
+            "startSec": 3.869,
+            "endSec": 4.086
+          },
+          {
+            "word": "años",
+            "startSec": 4.1,
+            "endSec": 4.476
+          },
+          {
+            "word": "que",
+            "startSec": 4.491,
+            "endSec": 4.635
+          },
+          {
+            "word": "recordarán",
+            "startSec": 4.65,
+            "endSec": 5.358
+          },
+          {
+            "word": "para",
+            "startSec": 5.372,
+            "endSec": 5.618
+          },
+          {
+            "word": "siempre",
+            "startSec": 5.632,
+            "endSec": 6.196
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/scene-02-infancia-voz.mp3"
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.48
+      },
+      "entrance": "cinematicFade",
+      "exit": "none",
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 14
+      },
+      "character": {
+        "characterId": "mateo-alumno",
+        "expression": "excited",
+        "position": "center",
+        "lipSync": false
+      },
+      "visuals": [
+        {
+          "id": "vis-sh02",
+          "kind": "local-image",
+          "label": "Patio escolar con amigos",
+          "assetRefId": "plate-sh02",
+          "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh02-patio-amigos.jpg",
+          "animationIn": "fadeUp",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [],
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-oficio",
+      "order": 3,
+      "template": "image_spotlight",
+      "durationSec": 8.88,
+      "visualDescription": "Plano sobre el hombro de Daniel, fotógrafo escolar de FotoAprendizaje arrodillado a la altura de Mateo capturando su sonrisa real con luz cálida.",
+      "badge": "EL OFICIO",
+      "headline": "Luz, paciencia y sensibilidad",
+      "subheadline": "Retratos auténticos, sin poses rígidas ni prisas.",
+      "highlightWords": [
+        "Luz",
+        "paciencia",
+        "sensibilidad"
+      ],
+      "narration": {
+        "text": "En FotoAprendizaje cuidamos la luz, la paciencia y cada gesto natural, sin poses forzadas.",
+        "wordTimestamps": [
+          {
+            "word": "En",
+            "startSec": 0.458,
+            "endSec": 0.689
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 0.704,
+            "endSec": 1.744
+          },
+          {
+            "word": "cuidamos",
+            "startSec": 1.759,
+            "endSec": 2.308
+          },
+          {
+            "word": "la",
+            "startSec": 2.322,
+            "endSec": 2.409
+          },
+          {
+            "word": "luz",
+            "startSec": 2.424,
+            "endSec": 2.799
+          },
+          {
+            "word": "la",
+            "startSec": 3.103,
+            "endSec": 3.233
+          },
+          {
+            "word": "paciencia",
+            "startSec": 3.247,
+            "endSec": 3.898
+          },
+          {
+            "word": "y",
+            "startSec": 3.912,
+            "endSec": 3.999
+          },
+          {
+            "word": "cada",
+            "startSec": 4.014,
+            "endSec": 4.317
+          },
+          {
+            "word": "gesto",
+            "startSec": 4.332,
+            "endSec": 4.693
+          },
+          {
+            "word": "natural",
+            "startSec": 4.707,
+            "endSec": 5.257
+          },
+          {
+            "word": "sin",
+            "startSec": 5.546,
+            "endSec": 5.82
+          },
+          {
+            "word": "poses",
+            "startSec": 5.835,
+            "endSec": 6.239
+          },
+          {
+            "word": "forzadas",
+            "startSec": 6.254,
+            "endSec": 7.092
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/scene-03-oficio-voz.mp3"
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.5,
+        "focusX": 0.68,
+        "focusY": 0.42
+      },
+      "entrance": "cinematicFade",
+      "exit": "none",
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12
+      },
+      "character": {
+        "characterId": "daniel-fotografo",
+        "expression": "explaining",
+        "position": "left",
+        "lipSync": false
+      },
+      "visuals": [
+        {
+          "id": "vis-sh03",
+          "kind": "local-image",
+          "label": "Fotógrafo escolar en sesión",
+          "assetRefId": "plate-sh03",
+          "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh03-fotografo-sesion.jpg",
+          "animationIn": "fadeUp",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [],
+      "sfxCues": [
+        {
+          "atSec": 3.2,
+          "type": "shutter",
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "scene-04-retrato",
+      "order": 4,
+      "template": "image_spotlight",
+      "durationSec": 8.09,
+      "visualDescription": "Plano detalle del retrato escolar impreso de Mateo en marco de roble natural junto a su álbum en lino bajo luz cálida de ventana.",
+      "badge": "CALIDAD DE ARCHIVO",
+      "headline": "De un segundo a toda la vida",
+      "subheadline": "Impresión fine-art y acabados pensados para perdurar.",
+      "highlightWords": [
+        "segundo",
+        "vida"
+      ],
+      "narration": {
+        "text": "Transformamos un segundo fugaz en un retrato impreso con calidad de archivo para toda la vida.",
+        "wordTimestamps": [
+          {
+            "word": "Transformamos",
+            "startSec": 0.458,
+            "endSec": 1.368
+          },
+          {
+            "word": "un",
+            "startSec": 1.383,
+            "endSec": 1.513
+          },
+          {
+            "word": "segundo",
+            "startSec": 1.527,
+            "endSec": 2.004
+          },
+          {
+            "word": "fugaz",
+            "startSec": 2.019,
+            "endSec": 2.481
+          },
+          {
+            "word": "en",
+            "startSec": 2.496,
+            "endSec": 2.626
+          },
+          {
+            "word": "un",
+            "startSec": 2.64,
+            "endSec": 2.77
+          },
+          {
+            "word": "retrato",
+            "startSec": 2.785,
+            "endSec": 3.247
+          },
+          {
+            "word": "impreso",
+            "startSec": 3.262,
+            "endSec": 3.753
+          },
+          {
+            "word": "con",
+            "startSec": 3.768,
+            "endSec": 3.941
+          },
+          {
+            "word": "calidad",
+            "startSec": 3.956,
+            "endSec": 4.447
+          },
+          {
+            "word": "de",
+            "startSec": 4.462,
+            "endSec": 4.548
+          },
+          {
+            "word": "archivo",
+            "startSec": 4.563,
+            "endSec": 5.098
+          },
+          {
+            "word": "para",
+            "startSec": 5.112,
+            "endSec": 5.387
+          },
+          {
+            "word": "toda",
+            "startSec": 5.401,
+            "endSec": 5.748
+          },
+          {
+            "word": "la",
+            "startSec": 5.762,
+            "endSec": 5.864
+          },
+          {
+            "word": "vida",
+            "startSec": 5.878,
+            "endSec": 6.312
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/scene-04-retrato-voz.mp3"
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.45,
+        "focusX": 0.48,
+        "focusY": 0.46
+      },
+      "entrance": "cinematicFade",
+      "exit": "none",
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 14
+      },
+      "character": {
+        "characterId": "mateo-alumno",
+        "expression": "happy",
+        "position": "center",
+        "lipSync": false
+      },
+      "visuals": [
+        {
+          "id": "vis-sh04",
+          "kind": "local-image",
+          "label": "Retrato impreso en marco de roble",
+          "assetRefId": "plate-sh04",
+          "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh04-retrato-impreso.jpg",
+          "animationIn": "fadeUp",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [],
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-tesoro",
+      "order": 5,
+      "template": "image_spotlight",
+      "durationSec": 8.02,
+      "visualDescription": "Camila en la sala iluminada por el sol de la tarde sostiene y contempla con ternura el retrato enmarcado de Mateo.",
+      "badge": "TESORO FAMILIAR",
+      "headline": "El abrazo que guarda tu hogar",
+      "subheadline": "Recuerdos tangibles que emocionan cada vez que los miras.",
+      "highlightWords": [
+        "abrazo",
+        "hogar"
+      ],
+      "narration": {
+        "text": "Porque con el paso de los años, una fotografía se vuelve el abrazo más valioso de tu hogar.",
+        "wordTimestamps": [
+          {
+            "word": "Porque",
+            "startSec": 0.458,
+            "endSec": 0.79
+          },
+          {
+            "word": "con",
+            "startSec": 0.805,
+            "endSec": 0.978
+          },
+          {
+            "word": "el",
+            "startSec": 0.993,
+            "endSec": 1.137
+          },
+          {
+            "word": "paso",
+            "startSec": 1.152,
+            "endSec": 1.484
+          },
+          {
+            "word": "de",
+            "startSec": 1.499,
+            "endSec": 1.614
+          },
+          {
+            "word": "los",
+            "startSec": 1.629,
+            "endSec": 1.802
+          },
+          {
+            "word": "años",
+            "startSec": 1.816,
+            "endSec": 2.25
+          },
+          {
+            "word": "una",
+            "startSec": 2.626,
+            "endSec": 2.799
+          },
+          {
+            "word": "fotografía",
+            "startSec": 2.814,
+            "endSec": 3.537
+          },
+          {
+            "word": "se",
+            "startSec": 3.551,
+            "endSec": 3.71
+          },
+          {
+            "word": "vuelve",
+            "startSec": 3.724,
+            "endSec": 4.057
+          },
+          {
+            "word": "el",
+            "startSec": 4.071,
+            "endSec": 4.201
+          },
+          {
+            "word": "abrazo",
+            "startSec": 4.216,
+            "endSec": 4.65
+          },
+          {
+            "word": "más",
+            "startSec": 4.664,
+            "endSec": 4.968
+          },
+          {
+            "word": "valioso",
+            "startSec": 4.982,
+            "endSec": 5.473
+          },
+          {
+            "word": "de",
+            "startSec": 5.488,
+            "endSec": 5.618
+          },
+          {
+            "word": "tu",
+            "startSec": 5.632,
+            "endSec": 5.777
+          },
+          {
+            "word": "hogar",
+            "startSec": 5.791,
+            "endSec": 6.239
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/scene-05-tesoro-voz.mp3"
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.44,
+        "focusX": 0.52,
+        "focusY": 0.44
+      },
+      "entrance": "cinematicFade",
+      "exit": "none",
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 14
+      },
+      "character": {
+        "characterId": "camila-mama",
+        "expression": "happy",
+        "position": "center",
+        "lipSync": false
+      },
+      "visuals": [
+        {
+          "id": "vis-sh05",
+          "kind": "local-image",
+          "label": "Camila admirando el retrato",
+          "assetRefId": "plate-sh05",
+          "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh05-mama-recuerdo.jpg",
+          "animationIn": "fadeUp",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [],
+      "sfxCues": []
+    },
+    {
+      "id": "scene-06-cierre",
+      "order": 6,
+      "template": "cta_outro",
+      "durationSec": 10.85,
+      "visualDescription": "Bodegón editorial sobre madera de nogal con tres fotografías impresas distintas de Mateo y su caja de recuerdos en lino con cinta dorada; cierre de marca FotoAprendizaje.",
+      "badge": "FOTOAPRENDIZAJE ESCOLAR",
+      "headline": "Tu historia merece ser fotografiada",
+      "subheadline": "Reserva la jornada fotográfica de tu colegio · fotoaprendizaje.com",
+      "highlightWords": [
+        "historia",
+        "fotografiada"
+      ],
+      "narration": {
+        "text": "FotoAprendizaje. Fotografía escolar que guarda su historia. Reserva la sesión de tu colegio.",
+        "wordTimestamps": [
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 0.458,
+            "endSec": 1.715
+          },
+          {
+            "word": "Fotografía",
+            "startSec": 2.72,
+            "endSec": 3.487
+          },
+          {
+            "word": "escolar",
+            "startSec": 3.501,
+            "endSec": 4.021
+          },
+          {
+            "word": "que",
+            "startSec": 4.036,
+            "endSec": 4.166
+          },
+          {
+            "word": "guarda",
+            "startSec": 4.18,
+            "endSec": 4.571
+          },
+          {
+            "word": "su",
+            "startSec": 4.585,
+            "endSec": 4.715
+          },
+          {
+            "word": "historia",
+            "startSec": 4.73,
+            "endSec": 5.337
+          },
+          {
+            "word": "Reserva",
+            "startSec": 6.334,
+            "endSec": 6.898
+          },
+          {
+            "word": "la",
+            "startSec": 6.912,
+            "endSec": 7.028
+          },
+          {
+            "word": "sesión",
+            "startSec": 7.042,
+            "endSec": 7.505
+          },
+          {
+            "word": "de",
+            "startSec": 7.519,
+            "endSec": 7.635
+          },
+          {
+            "word": "tu",
+            "startSec": 7.649,
+            "endSec": 7.779
+          },
+          {
+            "word": "colegio",
+            "startSec": 7.794,
+            "endSec": 8.401
+          }
+        ],
+        "audioPath": "/home/antigravity/johnnymoratutor/VideoreelAI/projects/fotoaprendizaje-campana-escolar-2026/audio/scene-06-cierre-voz.mp3"
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.36
+      },
+      "entrance": "cinematicFade",
+      "exit": "none",
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0
+      },
+      "visuals": [
+        {
+          "id": "vis-sh06",
+          "kind": "local-image",
+          "label": "Galería de recuerdos FotoAprendizaje",
+          "assetRefId": "plate-sh06",
+          "assetPath": "projects/fotoaprendizaje-campana-escolar-2026/sh06-cierre-galeria.jpg",
+          "animationIn": "fadeUp",
+          "idleMotion": "kenBurns"
+        }
+      ],
+      "layers": [],
+      "sfxCues": [],
+      "cta": {
+        "buttonText": "Reserva tu sesión escolar",
+        "summaryPoints": [
+          "Retratos naturales en el colegio",
+          "Impresión fine-art y cajas de recuerdo",
+          "Atención cercana a familias y centros"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      }
+    }
+  ]
+}

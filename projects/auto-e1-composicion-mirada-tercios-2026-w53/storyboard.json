@@ -1,0 +1,920 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-auto-e1-composicion-mirada-tercios-2026-w53",
+    "slug": "auto-e1-composicion-mirada-tercios-2026-w53",
+    "title": "Composición que atrapa: regla de tercios y aire hacia la mirada",
+    "topic": "Composición que atrapa: regla de tercios y aire hacia la mirada",
+    "objective": "Educar en Consejos y educación fotográfica y hacer crecer @fotoaprendizaje",
+    "audience": "Fotógrafos principiantes, emprendedores y apasionados de la fotografía",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "illustrated-storytelling",
+    "narrativeTone": "educativo",
+    "language": "es",
+    "targetDurationSec": 36,
+    "totalDurationSec": 43.37,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T19:25:57.334Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · GANCHO] Muchas fotos técnicamente nítidas pierden fuerza por un detalle mínimo: dejar al sujeto mirando contra el borde del encuadre.\n[Escena 2 · CLAVE] Cuando ubicas los ojos en el tercio superior y dejas aire hacia donde mira tu sujeto, la fotografía respira y se siente cinematográfica.\n[Escena 3 · PASO A PASO] Primero activa la cuadrícula de tercios en tu cámara o celular. Segundo deja espacio libre hacia la mirada. Tercero da un paso lateral para limpiar el fondo.\n[Escena 4 · COMPARATIVA] No necesitas cambiar de cámara para mejorar tu composición: solo necesitas mover tus pies dos segundos antes de disparar.\n[Escena 5 · CIERRE] Activa hoy la cuadrícula de tercios en tu cámara o teléfono y sigue a FotoAprendizaje para más educación visual.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Motion graphics educativo profesional FotoAprendizaje · Categoría E: Consejos y educación fotográfica",
+    "lighting": "Estudio editorial moderno con acentos cálidos dorados y cian",
+    "colorMood": "Contraste editorial nítido, tipografía cinética y diagramas animados",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern photography education motion graphics, 9:16 vertical,",
+    "promptSuffix": "clean vector diagrams, crisp typography, FotoAprendizaje palette",
+    "negativePrompt": "static slideshow, blurry text, watermark"
+  },
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "appearancePrompt": "Friendly photography instructor with camera strap and warm editorial look",
+      "svgTraits": {
+        "skinTone": "#E8BC96",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1D4ED8",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-rule-of-thirds",
+        "name": "Diagrama rule-of-thirds",
+        "kind": "vector",
+        "description": "Recurso vectorial educativo para Composición que atrapa: regla de tercios y aire hacia la mirada",
+        "preset": "rule-of-thirds"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-editorial-studio",
+        "name": "Fondo Motion Studio",
+        "style": "studio-grid",
+        "description": "Fondo animado con paralaje y geometría limpia"
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-steps-card",
+        "name": "Tarjetas paso a paso",
+        "type": "card",
+        "description": "Secuencia animada de 3 pasos prácticos"
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "silent",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/automation/audio/educational-bg-music.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.55,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -6,
+    "duckingDb": -10,
+    "speakingRateWpm": 155,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 8.05,
+      "durationFrames": 242,
+      "visualDescription": "Gancho de 3 segundos con tipografía cinética y gráfico rule-of-thirds.",
+      "badge": "E · CONSEJOS Y EDUCACIÓN FOTOGRÁFICA",
+      "headline": "¿Por qué tus retratos se ven encerrados?",
+      "subheadline": "Dos reglas simples de composición que elevan cualquier foto.",
+      "highlightWords": [
+        "¿Por",
+        "qué",
+        "tus"
+      ],
+      "narration": {
+        "text": "Muchas fotos técnicamente nítidas pierden fuerza por un detalle mínimo: dejar al sujeto mirando contra el borde del encuadre.",
+        "wordTimestamps": [
+          {
+            "word": "Muchas",
+            "startSec": 0.22,
+            "endSec": 0.633
+          },
+          {
+            "word": "fotos",
+            "startSec": 0.633,
+            "endSec": 0.976
+          },
+          {
+            "word": "técnicamente",
+            "startSec": 0.976,
+            "endSec": 1.802
+          },
+          {
+            "word": "nítidas",
+            "startSec": 1.802,
+            "endSec": 2.283
+          },
+          {
+            "word": "pierden",
+            "startSec": 2.283,
+            "endSec": 2.764
+          },
+          {
+            "word": "fuerza",
+            "startSec": 2.764,
+            "endSec": 3.177
+          },
+          {
+            "word": "por",
+            "startSec": 3.177,
+            "endSec": 3.383
+          },
+          {
+            "word": "un",
+            "startSec": 3.383,
+            "endSec": 3.521
+          },
+          {
+            "word": "detalle",
+            "startSec": 3.521,
+            "endSec": 4.002
+          },
+          {
+            "word": "mínimo:",
+            "startSec": 4.002,
+            "endSec": 4.524
+          },
+          {
+            "word": "dejar",
+            "startSec": 4.524,
+            "endSec": 4.868
+          },
+          {
+            "word": "al",
+            "startSec": 4.868,
+            "endSec": 5.006
+          },
+          {
+            "word": "sujeto",
+            "startSec": 5.006,
+            "endSec": 5.418
+          },
+          {
+            "word": "mirando",
+            "startSec": 5.418,
+            "endSec": 5.9
+          },
+          {
+            "word": "contra",
+            "startSec": 5.9,
+            "endSec": 6.312
+          },
+          {
+            "word": "el",
+            "startSec": 6.312,
+            "endSec": 6.45
+          },
+          {
+            "word": "borde",
+            "startSec": 6.45,
+            "endSec": 6.794
+          },
+          {
+            "word": "del",
+            "startSec": 6.794,
+            "endSec": 7
+          },
+          {
+            "word": "encuadre.",
+            "startSec": 7,
+            "endSec": 7.77
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook",
+          "kind": "svg-illustration",
+          "label": "rule-of-thirds",
+          "preset": "rule-of-thirds",
+          "animationIn": "popScale",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 9.6,
+      "durationFrames": 288,
+      "visualDescription": "Explicación clara con mentor animado y dato verificado: La regla de los tercios divide el encuadre en 9 zonas; situar los ojos cerca de las intersecciones superiores crea equilibrio visual..",
+      "badge": "CONCEPTO CLAVE",
+      "headline": "El espacio vacío también cuenta la historia",
+      "subheadline": "La regla de los tercios divide el encuadre en 9 zonas; situar los ojos cerca de las intersecciones superiores crea equilibrio visual.",
+      "highlightWords": [
+        "El",
+        "espacio",
+        "vacío"
+      ],
+      "narration": {
+        "text": "Cuando ubicas los ojos en el tercio superior y dejas aire hacia donde mira tu sujeto, la fotografía respira y se siente cinematográfica.",
+        "wordTimestamps": [
+          {
+            "word": "Cuando",
+            "startSec": 0.22,
+            "endSec": 0.68
+          },
+          {
+            "word": "ubicas",
+            "startSec": 0.68,
+            "endSec": 1.139
+          },
+          {
+            "word": "los",
+            "startSec": 1.139,
+            "endSec": 1.369
+          },
+          {
+            "word": "ojos",
+            "startSec": 1.369,
+            "endSec": 1.675
+          },
+          {
+            "word": "en",
+            "startSec": 1.675,
+            "endSec": 1.829
+          },
+          {
+            "word": "el",
+            "startSec": 1.829,
+            "endSec": 1.982
+          },
+          {
+            "word": "tercio",
+            "startSec": 1.982,
+            "endSec": 2.441
+          },
+          {
+            "word": "superior",
+            "startSec": 2.441,
+            "endSec": 3.054
+          },
+          {
+            "word": "y",
+            "startSec": 3.054,
+            "endSec": 3.207
+          },
+          {
+            "word": "dejas",
+            "startSec": 3.207,
+            "endSec": 3.59
+          },
+          {
+            "word": "aire",
+            "startSec": 3.59,
+            "endSec": 3.897
+          },
+          {
+            "word": "hacia",
+            "startSec": 3.897,
+            "endSec": 4.28
+          },
+          {
+            "word": "donde",
+            "startSec": 4.28,
+            "endSec": 4.663
+          },
+          {
+            "word": "mira",
+            "startSec": 4.663,
+            "endSec": 4.969
+          },
+          {
+            "word": "tu",
+            "startSec": 4.969,
+            "endSec": 5.122
+          },
+          {
+            "word": "sujeto,",
+            "startSec": 5.122,
+            "endSec": 5.705
+          },
+          {
+            "word": "la",
+            "startSec": 5.705,
+            "endSec": 5.858
+          },
+          {
+            "word": "fotografía",
+            "startSec": 5.858,
+            "endSec": 6.624
+          },
+          {
+            "word": "respira",
+            "startSec": 6.624,
+            "endSec": 7.16
+          },
+          {
+            "word": "y",
+            "startSec": 7.16,
+            "endSec": 7.313
+          },
+          {
+            "word": "se",
+            "startSec": 7.313,
+            "endSec": 7.466
+          },
+          {
+            "word": "siente",
+            "startSec": 7.466,
+            "endSec": 7.926
+          },
+          {
+            "word": "cinematográfica.",
+            "startSec": 7.926,
+            "endSec": 9.32
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp",
+          "kind": "svg-illustration",
+          "label": "rule-of-thirds",
+          "preset": "rule-of-thirds",
+          "animationIn": "fadeUp",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 11.15,
+      "durationFrames": 335,
+      "visualDescription": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "badge": "PASO A PASO",
+      "headline": "Aplica estas 3 claves hoy",
+      "subheadline": "Aplícalo hoy mismo en tu próxima sesión.",
+      "highlightWords": [
+        "Aplica",
+        "estas",
+        "3"
+      ],
+      "bullets": [
+        {
+          "title": "1. Ojos en tercio superior",
+          "detail": "Evita dejar demasiado techo vacío sobre la cabeza.",
+          "icon": "grid"
+        },
+        {
+          "title": "2. Aire hacia la mirada",
+          "detail": "Si mira a la derecha, colócalo en el tercio izquierdo.",
+          "icon": "arrow"
+        },
+        {
+          "title": "3. Revisa las esquinas",
+          "detail": "Un paso a un lado elimina postes y distracciones del fondo.",
+          "icon": "eye"
+        }
+      ],
+      "narration": {
+        "text": "Primero activa la cuadrícula de tercios en tu cámara o celular. Segundo deja espacio libre hacia la mirada. Tercero da un paso lateral para limpiar el fondo.",
+        "wordTimestamps": [
+          {
+            "word": "Primero",
+            "startSec": 0.22,
+            "endSec": 0.758
+          },
+          {
+            "word": "activa",
+            "startSec": 0.758,
+            "endSec": 1.219
+          },
+          {
+            "word": "la",
+            "startSec": 1.219,
+            "endSec": 1.373
+          },
+          {
+            "word": "cuadrícula",
+            "startSec": 1.373,
+            "endSec": 2.141
+          },
+          {
+            "word": "de",
+            "startSec": 2.141,
+            "endSec": 2.295
+          },
+          {
+            "word": "tercios",
+            "startSec": 2.295,
+            "endSec": 2.833
+          },
+          {
+            "word": "en",
+            "startSec": 2.833,
+            "endSec": 2.986
+          },
+          {
+            "word": "tu",
+            "startSec": 2.986,
+            "endSec": 3.14
+          },
+          {
+            "word": "cámara",
+            "startSec": 3.14,
+            "endSec": 3.601
+          },
+          {
+            "word": "o",
+            "startSec": 3.601,
+            "endSec": 3.755
+          },
+          {
+            "word": "celular.",
+            "startSec": 3.755,
+            "endSec": 4.538
+          },
+          {
+            "word": "Segundo",
+            "startSec": 4.538,
+            "endSec": 5.076
+          },
+          {
+            "word": "deja",
+            "startSec": 5.076,
+            "endSec": 5.384
+          },
+          {
+            "word": "espacio",
+            "startSec": 5.384,
+            "endSec": 5.922
+          },
+          {
+            "word": "libre",
+            "startSec": 5.922,
+            "endSec": 6.306
+          },
+          {
+            "word": "hacia",
+            "startSec": 6.306,
+            "endSec": 6.69
+          },
+          {
+            "word": "la",
+            "startSec": 6.69,
+            "endSec": 6.844
+          },
+          {
+            "word": "mirada.",
+            "startSec": 6.844,
+            "endSec": 7.551
+          },
+          {
+            "word": "Tercero",
+            "startSec": 7.551,
+            "endSec": 8.088
+          },
+          {
+            "word": "da",
+            "startSec": 8.088,
+            "endSec": 8.242
+          },
+          {
+            "word": "un",
+            "startSec": 8.242,
+            "endSec": 8.396
+          },
+          {
+            "word": "paso",
+            "startSec": 8.396,
+            "endSec": 8.703
+          },
+          {
+            "word": "lateral",
+            "startSec": 8.703,
+            "endSec": 9.241
+          },
+          {
+            "word": "para",
+            "startSec": 9.241,
+            "endSec": 9.548
+          },
+          {
+            "word": "limpiar",
+            "startSec": 9.548,
+            "endSec": 10.086
+          },
+          {
+            "word": "el",
+            "startSec": 10.086,
+            "endSec": 10.24
+          },
+          {
+            "word": "fondo.",
+            "startSec": 10.24,
+            "endSec": 10.87
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 8.05,
+      "durationFrames": 242,
+      "visualDescription": "Comparativa visual clara entre error común y técnica profesional.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "Encuadre apurado vs. Composición Consciente",
+      "subheadline": "La diferencia técnica se nota desde el primer disparo.",
+      "highlightWords": [
+        "Encuadre",
+        "apurado",
+        "vs."
+      ],
+      "comparison": {
+        "leftLabel": "Sin aire",
+        "leftTitle": "Sujeto contra el borde",
+        "leftPoints": [
+          "Genera tensión visual innecesaria",
+          "Fondo desordenado compite con el rostro"
+        ],
+        "rightLabel": "Equilibrado",
+        "rightTitle": "Tercios + Espacio Negativo",
+        "rightPoints": [
+          "Mirada guiada de forma natural hacia el rostro",
+          "Estética limpia y profesional al instante"
+        ]
+      },
+      "narration": {
+        "text": "No necesitas cambiar de cámara para mejorar tu composición: solo necesitas mover tus pies dos segundos antes de disparar.",
+        "wordTimestamps": [
+          {
+            "word": "No",
+            "startSec": 0.22,
+            "endSec": 0.363
+          },
+          {
+            "word": "necesitas",
+            "startSec": 0.363,
+            "endSec": 1.005
+          },
+          {
+            "word": "cambiar",
+            "startSec": 1.005,
+            "endSec": 1.504
+          },
+          {
+            "word": "de",
+            "startSec": 1.504,
+            "endSec": 1.647
+          },
+          {
+            "word": "cámara",
+            "startSec": 1.647,
+            "endSec": 2.075
+          },
+          {
+            "word": "para",
+            "startSec": 2.075,
+            "endSec": 2.361
+          },
+          {
+            "word": "mejorar",
+            "startSec": 2.361,
+            "endSec": 2.86
+          },
+          {
+            "word": "tu",
+            "startSec": 2.86,
+            "endSec": 3.003
+          },
+          {
+            "word": "composición:",
+            "startSec": 3.003,
+            "endSec": 3.902
+          },
+          {
+            "word": "solo",
+            "startSec": 3.902,
+            "endSec": 4.188
+          },
+          {
+            "word": "necesitas",
+            "startSec": 4.188,
+            "endSec": 4.83
+          },
+          {
+            "word": "mover",
+            "startSec": 4.83,
+            "endSec": 5.187
+          },
+          {
+            "word": "tus",
+            "startSec": 5.187,
+            "endSec": 5.401
+          },
+          {
+            "word": "pies",
+            "startSec": 5.401,
+            "endSec": 5.686
+          },
+          {
+            "word": "dos",
+            "startSec": 5.686,
+            "endSec": 5.9
+          },
+          {
+            "word": "segundos",
+            "startSec": 5.9,
+            "endSec": 6.471
+          },
+          {
+            "word": "antes",
+            "startSec": 6.471,
+            "endSec": 6.828
+          },
+          {
+            "word": "de",
+            "startSec": 6.828,
+            "endSec": 6.971
+          },
+          {
+            "word": "disparar.",
+            "startSec": 6.971,
+            "endSec": 7.77
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 8.05,
+      "durationFrames": 242,
+      "visualDescription": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "badge": "FOTOAPRENDIZAJE",
+      "headline": "Mejora tu ojo en cada disparo",
+      "subheadline": "Sigue a @fotoaprendizaje para 3 clases nuevas cada semana.",
+      "highlightWords": [
+        "Mejora",
+        "tu",
+        "ojo"
+      ],
+      "cta": {
+        "buttonText": "Sigue a @fotoaprendizaje",
+        "summaryPoints": [
+          "1. Ojos en tercio superior",
+          "2. Aire hacia la mirada",
+          "3. Revisa las esquinas"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Activa hoy la cuadrícula de tercios en tu cámara o teléfono y sigue a FotoAprendizaje para más educación visual.",
+        "wordTimestamps": [
+          {
+            "word": "Activa",
+            "startSec": 0.22,
+            "endSec": 0.677
+          },
+          {
+            "word": "hoy",
+            "startSec": 0.677,
+            "endSec": 0.905
+          },
+          {
+            "word": "la",
+            "startSec": 0.905,
+            "endSec": 1.057
+          },
+          {
+            "word": "cuadrícula",
+            "startSec": 1.057,
+            "endSec": 1.818
+          },
+          {
+            "word": "de",
+            "startSec": 1.818,
+            "endSec": 1.971
+          },
+          {
+            "word": "tercios",
+            "startSec": 1.971,
+            "endSec": 2.503
+          },
+          {
+            "word": "en",
+            "startSec": 2.503,
+            "endSec": 2.655
+          },
+          {
+            "word": "tu",
+            "startSec": 2.655,
+            "endSec": 2.808
+          },
+          {
+            "word": "cámara",
+            "startSec": 2.808,
+            "endSec": 3.264
+          },
+          {
+            "word": "o",
+            "startSec": 3.264,
+            "endSec": 3.417
+          },
+          {
+            "word": "teléfono",
+            "startSec": 3.417,
+            "endSec": 4.025
+          },
+          {
+            "word": "y",
+            "startSec": 4.025,
+            "endSec": 4.178
+          },
+          {
+            "word": "sigue",
+            "startSec": 4.178,
+            "endSec": 4.558
+          },
+          {
+            "word": "a",
+            "startSec": 4.558,
+            "endSec": 4.71
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 4.71,
+            "endSec": 5.852
+          },
+          {
+            "word": "para",
+            "startSec": 5.852,
+            "endSec": 6.156
+          },
+          {
+            "word": "más",
+            "startSec": 6.156,
+            "endSec": 6.385
+          },
+          {
+            "word": "educación",
+            "startSec": 6.385,
+            "endSec": 7.07
+          },
+          {
+            "word": "visual.",
+            "startSec": 7.07,
+            "endSec": 7.77
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    }
+  ]
+}

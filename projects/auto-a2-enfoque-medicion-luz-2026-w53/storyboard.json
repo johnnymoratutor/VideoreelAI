@@ -1,0 +1,885 @@
+{
+  "version": "2.0.0",
+  "meta": {
+    "id": "fa-auto-a2-enfoque-medicion-luz-2026-w53",
+    "slug": "auto-a2-enfoque-medicion-luz-2026-w53",
+    "title": "AF-S vs AF-C y medición de luz para retratos siempre nítidos",
+    "topic": "AF-S vs AF-C y medición de luz para retratos siempre nítidos",
+    "objective": "Educar en Manejo de cámaras y hacer crecer @fotoaprendizaje",
+    "audience": "Fotógrafos principiantes, emprendedores y apasionados de la fotografía",
+    "publishFormat": "instagram-reels",
+    "visualStyle": "educational-infographic",
+    "narrativeTone": "educativo",
+    "language": "es",
+    "targetDurationSec": 36,
+    "totalDurationSec": 41.5,
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16",
+    "plannedExportFormats": [
+      "9:16",
+      "16:9",
+      "1:1"
+    ],
+    "createdAt": "2026-12-24T19:25:57.343Z",
+    "generator": "local"
+  },
+  "fullScript": "[Escena 1 · GANCHO] ¿Alguna vez enfocaste perfecto y al abrir la foto los ojos salieron desenfocados? El error suele estar en el modo de enfoque.\n[Escena 2 · CLAVE] Si tu sujeto respira, camina o es un niño riendo, AF-S se queda atrás en décimas de segundo. Ahí entra el enfoque continuo.\n[Escena 3 · PASO A PASO] Activa enfoque continuo con detección de ojos, usa punto único o zona pequeña y mide la exposición sobre la piel iluminada.\n[Escena 4 · COMPARATIVA] Usa AF-S para arquitectura o producto fijo, y cambia a AF-C siempre que fotografíes personas en movimiento.\n[Escena 5 · CIERRE] Configura tu cámara hoy antes de salir a disparar y sigue a FotoAprendizaje para más guías prácticas.",
+  "safeZones": {
+    "top": 180,
+    "bottom": 280,
+    "left": 72,
+    "right": 120,
+    "showGuides": false
+  },
+  "styleBible": {
+    "artDirection": "Motion graphics educativo profesional FotoAprendizaje · Categoría A: Manejo de cámaras",
+    "lighting": "Estudio editorial moderno con acentos cálidos dorados y cian",
+    "colorMood": "Contraste editorial nítido, tipografía cinética y diagramas animados",
+    "accentColor": "#F59E0B",
+    "secondaryColor": "#38BDF8",
+    "promptPrefix": "Modern photography education motion graphics, 9:16 vertical,",
+    "promptSuffix": "clean vector diagrams, crisp typography, FotoAprendizaje palette",
+    "negativePrompt": "static slideshow, blurry text, watermark"
+  },
+  "characters": [
+    {
+      "id": "mentor-fotoaprendizaje",
+      "name": "Profe FotoAprendizaje",
+      "role": "Mentor de fotografía educativa",
+      "appearancePrompt": "Friendly photography instructor with camera strap and warm editorial look",
+      "svgTraits": {
+        "skinTone": "#E8BC96",
+        "hairColor": "#1E293B",
+        "shirtColor": "#1D4ED8",
+        "accentColor": "#F59E0B",
+        "hasGlasses": true,
+        "hasCameraStrap": true,
+        "ageGroup": "adult",
+        "hairStyle": "short",
+        "outfit": "jacket",
+        "cheekBlush": false
+      }
+    }
+  ],
+  "assetRegistry": {
+    "aiImageGenerationActive": false,
+    "characters": [],
+    "objects": [
+      {
+        "id": "obj-aperture",
+        "name": "Diagrama aperture",
+        "kind": "vector",
+        "description": "Recurso vectorial educativo para AF-S vs AF-C y medición de luz para retratos siempre nítidos",
+        "preset": "aperture"
+      }
+    ],
+    "backgrounds": [
+      {
+        "id": "bg-editorial-studio",
+        "name": "Fondo Motion Studio",
+        "style": "studio-grid",
+        "description": "Fondo animado con paralaje y geometría limpia"
+      }
+    ],
+    "graphics": [
+      {
+        "id": "gfx-steps-card",
+        "name": "Tarjetas paso a paso",
+        "type": "card",
+        "description": "Secuencia animada de 3 pasos prácticos"
+      }
+    ]
+  },
+  "audio": {
+    "narrationMode": "silent",
+    "musicFilePath": "/home/antigravity/johnnymoratutor/VideoreelAI/automation/audio/educational-bg-music.wav",
+    "narrationVolume": 1,
+    "musicVolume": 0.55,
+    "sfxVolume": 0.5,
+    "enableProceduralSfx": false,
+    "musicVolumeDb": -6,
+    "duckingDb": -10,
+    "speakingRateWpm": 155,
+    "loudnessTargetLufs": -14
+  },
+  "scenes": [
+    {
+      "id": "scene-01-hook",
+      "order": 1,
+      "template": "hook",
+      "durationSec": 9.22,
+      "durationFrames": 277,
+      "visualDescription": "Gancho de 3 segundos con tipografía cinética y gráfico aperture.",
+      "badge": "A · MANEJO DE CÁMARAS",
+      "headline": "El secreto de un enfoque perfecto",
+      "subheadline": "Por qué cambiar de AF-S a AF-C salva tus retratos.",
+      "highlightWords": [
+        "El",
+        "secreto",
+        "de"
+      ],
+      "narration": {
+        "text": "¿Alguna vez enfocaste perfecto y al abrir la foto los ojos salieron desenfocados? El error suele estar en el modo de enfoque.",
+        "wordTimestamps": [
+          {
+            "word": "¿Alguna",
+            "startSec": 0.22,
+            "endSec": 0.703
+          },
+          {
+            "word": "vez",
+            "startSec": 0.703,
+            "endSec": 0.944
+          },
+          {
+            "word": "enfocaste",
+            "startSec": 0.944,
+            "endSec": 1.668
+          },
+          {
+            "word": "perfecto",
+            "startSec": 1.668,
+            "endSec": 2.312
+          },
+          {
+            "word": "y",
+            "startSec": 2.312,
+            "endSec": 2.472
+          },
+          {
+            "word": "al",
+            "startSec": 2.472,
+            "endSec": 2.633
+          },
+          {
+            "word": "abrir",
+            "startSec": 2.633,
+            "endSec": 3.035
+          },
+          {
+            "word": "la",
+            "startSec": 3.035,
+            "endSec": 3.196
+          },
+          {
+            "word": "foto",
+            "startSec": 3.196,
+            "endSec": 3.518
+          },
+          {
+            "word": "los",
+            "startSec": 3.518,
+            "endSec": 3.759
+          },
+          {
+            "word": "ojos",
+            "startSec": 3.759,
+            "endSec": 4.081
+          },
+          {
+            "word": "salieron",
+            "startSec": 4.081,
+            "endSec": 4.725
+          },
+          {
+            "word": "desenfocados?",
+            "startSec": 4.725,
+            "endSec": 5.948
+          },
+          {
+            "word": "El",
+            "startSec": 5.948,
+            "endSec": 6.108
+          },
+          {
+            "word": "error",
+            "startSec": 6.108,
+            "endSec": 6.511
+          },
+          {
+            "word": "suele",
+            "startSec": 6.511,
+            "endSec": 6.913
+          },
+          {
+            "word": "estar",
+            "startSec": 6.913,
+            "endSec": 7.315
+          },
+          {
+            "word": "en",
+            "startSec": 7.315,
+            "endSec": 7.476
+          },
+          {
+            "word": "el",
+            "startSec": 7.476,
+            "endSec": 7.637
+          },
+          {
+            "word": "modo",
+            "startSec": 7.637,
+            "endSec": 7.959
+          },
+          {
+            "word": "de",
+            "startSec": 7.959,
+            "endSec": 8.119
+          },
+          {
+            "word": "enfoque.",
+            "startSec": 8.119,
+            "endSec": 8.94
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [
+        {
+          "id": "vis-hook",
+          "kind": "svg-illustration",
+          "label": "aperture",
+          "preset": "aperture",
+          "animationIn": "popScale",
+          "idleMotion": "float"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomIn",
+        "intensity": 0.55,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "slide",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-02-explainer",
+      "order": 2,
+      "template": "explainer",
+      "durationSec": 9.6,
+      "durationFrames": 288,
+      "visualDescription": "Explicación clara con mentor animado y dato verificado: AF-S (Single) bloquea el foco al presionar medio obturador; ideal para sujetos estáticos..",
+      "badge": "CONCEPTO CLAVE",
+      "headline": "Cada sujeto exige su modo de enfoque",
+      "subheadline": "AF-S (Single) bloquea el foco al presionar medio obturador; ideal para sujetos estáticos.",
+      "highlightWords": [
+        "Cada",
+        "sujeto",
+        "exige"
+      ],
+      "narration": {
+        "text": "Si tu sujeto respira, camina o es un niño riendo, AF-S se queda atrás en décimas de segundo. Ahí entra el enfoque continuo.",
+        "wordTimestamps": [
+          {
+            "word": "Si",
+            "startSec": 0.22,
+            "endSec": 0.391
+          },
+          {
+            "word": "tu",
+            "startSec": 0.391,
+            "endSec": 0.561
+          },
+          {
+            "word": "sujeto",
+            "startSec": 0.561,
+            "endSec": 1.074
+          },
+          {
+            "word": "respira,",
+            "startSec": 1.074,
+            "endSec": 1.808
+          },
+          {
+            "word": "camina",
+            "startSec": 1.808,
+            "endSec": 2.32
+          },
+          {
+            "word": "o",
+            "startSec": 2.32,
+            "endSec": 2.491
+          },
+          {
+            "word": "es",
+            "startSec": 2.491,
+            "endSec": 2.661
+          },
+          {
+            "word": "un",
+            "startSec": 2.661,
+            "endSec": 2.832
+          },
+          {
+            "word": "niño",
+            "startSec": 2.832,
+            "endSec": 3.174
+          },
+          {
+            "word": "riendo,",
+            "startSec": 3.174,
+            "endSec": 3.822
+          },
+          {
+            "word": "AF-S",
+            "startSec": 3.822,
+            "endSec": 4.079
+          },
+          {
+            "word": "se",
+            "startSec": 4.079,
+            "endSec": 4.249
+          },
+          {
+            "word": "queda",
+            "startSec": 4.249,
+            "endSec": 4.676
+          },
+          {
+            "word": "atrás",
+            "startSec": 4.676,
+            "endSec": 5.103
+          },
+          {
+            "word": "en",
+            "startSec": 5.103,
+            "endSec": 5.274
+          },
+          {
+            "word": "décimas",
+            "startSec": 5.274,
+            "endSec": 5.871
+          },
+          {
+            "word": "de",
+            "startSec": 5.871,
+            "endSec": 6.042
+          },
+          {
+            "word": "segundo.",
+            "startSec": 6.042,
+            "endSec": 6.913
+          },
+          {
+            "word": "Ahí",
+            "startSec": 6.913,
+            "endSec": 7.169
+          },
+          {
+            "word": "entra",
+            "startSec": 7.169,
+            "endSec": 7.596
+          },
+          {
+            "word": "el",
+            "startSec": 7.596,
+            "endSec": 7.766
+          },
+          {
+            "word": "enfoque",
+            "startSec": 7.766,
+            "endSec": 8.364
+          },
+          {
+            "word": "continuo.",
+            "startSec": 8.364,
+            "endSec": 9.32
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "explaining",
+        "position": "right",
+        "lipSyncEnabled": true
+      },
+      "visuals": [
+        {
+          "id": "vis-exp",
+          "kind": "svg-illustration",
+          "label": "aperture",
+          "preset": "aperture",
+          "animationIn": "fadeUp",
+          "idleMotion": "pulse"
+        }
+      ],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "panRight",
+        "intensity": 0.45,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-03-steps",
+      "order": 3,
+      "template": "steps_list",
+      "durationSec": 9.2,
+      "durationFrames": 276,
+      "visualDescription": "Secuencia animada de 3 pasos prácticos con entrada escalonada.",
+      "badge": "PASO A PASO",
+      "headline": "Configuración rápida infalible",
+      "subheadline": "Aplícalo hoy mismo en tu próxima sesión.",
+      "highlightWords": [
+        "Configuración",
+        "rápida",
+        "infalible"
+      ],
+      "bullets": [
+        {
+          "title": "1. AF-C / AI Servo",
+          "detail": "Sigue el movimiento real sin perder el foco en los ojos.",
+          "icon": "focus"
+        },
+        {
+          "title": "2. Medición ponderada",
+          "detail": "Evita rostros oscuros cuando hay ventanas detrás.",
+          "icon": "sun"
+        },
+        {
+          "title": "3. Disparo en ráfaga",
+          "detail": "Toma 3 cuadros por gesto para capturar la mejor expresión.",
+          "icon": "camera"
+        }
+      ],
+      "narration": {
+        "text": "Activa enfoque continuo con detección de ojos, usa punto único o zona pequeña y mide la exposición sobre la piel iluminada.",
+        "wordTimestamps": [
+          {
+            "word": "Activa",
+            "startSec": 0.22,
+            "endSec": 0.704
+          },
+          {
+            "word": "enfoque",
+            "startSec": 0.704,
+            "endSec": 1.269
+          },
+          {
+            "word": "continuo",
+            "startSec": 1.269,
+            "endSec": 1.915
+          },
+          {
+            "word": "con",
+            "startSec": 1.915,
+            "endSec": 2.157
+          },
+          {
+            "word": "detección",
+            "startSec": 2.157,
+            "endSec": 2.883
+          },
+          {
+            "word": "de",
+            "startSec": 2.883,
+            "endSec": 3.045
+          },
+          {
+            "word": "ojos,",
+            "startSec": 3.045,
+            "endSec": 3.497
+          },
+          {
+            "word": "usa",
+            "startSec": 3.497,
+            "endSec": 3.739
+          },
+          {
+            "word": "punto",
+            "startSec": 3.739,
+            "endSec": 4.142
+          },
+          {
+            "word": "único",
+            "startSec": 4.142,
+            "endSec": 4.546
+          },
+          {
+            "word": "o",
+            "startSec": 4.546,
+            "endSec": 4.707
+          },
+          {
+            "word": "zona",
+            "startSec": 4.707,
+            "endSec": 5.03
+          },
+          {
+            "word": "pequeña",
+            "startSec": 5.03,
+            "endSec": 5.595
+          },
+          {
+            "word": "y",
+            "startSec": 5.595,
+            "endSec": 5.756
+          },
+          {
+            "word": "mide",
+            "startSec": 5.756,
+            "endSec": 6.079
+          },
+          {
+            "word": "la",
+            "startSec": 6.079,
+            "endSec": 6.241
+          },
+          {
+            "word": "exposición",
+            "startSec": 6.241,
+            "endSec": 7.048
+          },
+          {
+            "word": "sobre",
+            "startSec": 7.048,
+            "endSec": 7.451
+          },
+          {
+            "word": "la",
+            "startSec": 7.451,
+            "endSec": 7.613
+          },
+          {
+            "word": "piel",
+            "startSec": 7.613,
+            "endSec": 7.935
+          },
+          {
+            "word": "iluminada.",
+            "startSec": 7.935,
+            "endSec": 8.92
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "kenBurns",
+        "intensity": 0.42,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "wipe",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-04-comparison",
+      "order": 4,
+      "template": "comparison",
+      "durationSec": 7.8,
+      "durationFrames": 234,
+      "visualDescription": "Comparativa visual clara entre error común y técnica profesional.",
+      "badge": "ANTES VS. DESPUÉS",
+      "headline": "AF-S vs. AF-C en acción",
+      "subheadline": "La diferencia técnica se nota desde el primer disparo.",
+      "highlightWords": [
+        "AF-S",
+        "vs.",
+        "AF-C"
+      ],
+      "comparison": {
+        "leftLabel": "Sujeto quieto",
+        "leftTitle": "AF-S (Enfoque único)",
+        "leftPoints": [
+          "Ideal para producto, paisajes y bodegones",
+          "Falla si el retrato se inclina hacia adelante"
+        ],
+        "rightLabel": "Personas / Niños",
+        "rightTitle": "AF-C (Enfoque continuo)",
+        "rightPoints": [
+          "Rastrea el ojo en tiempo real cuadro a cuadro",
+          "Multiplica las fotos utilizables por sesión"
+        ]
+      },
+      "narration": {
+        "text": "Usa AF-S para arquitectura o producto fijo, y cambia a AF-C siempre que fotografíes personas en movimiento.",
+        "wordTimestamps": [
+          {
+            "word": "Usa",
+            "startSec": 0.22,
+            "endSec": 0.451
+          },
+          {
+            "word": "AF-S",
+            "startSec": 0.451,
+            "endSec": 0.682
+          },
+          {
+            "word": "para",
+            "startSec": 0.682,
+            "endSec": 0.99
+          },
+          {
+            "word": "arquitectura",
+            "startSec": 0.99,
+            "endSec": 1.914
+          },
+          {
+            "word": "o",
+            "startSec": 1.914,
+            "endSec": 2.068
+          },
+          {
+            "word": "producto",
+            "startSec": 2.068,
+            "endSec": 2.684
+          },
+          {
+            "word": "fijo,",
+            "startSec": 2.684,
+            "endSec": 3.115
+          },
+          {
+            "word": "y",
+            "startSec": 3.115,
+            "endSec": 3.269
+          },
+          {
+            "word": "cambia",
+            "startSec": 3.269,
+            "endSec": 3.731
+          },
+          {
+            "word": "a",
+            "startSec": 3.731,
+            "endSec": 3.885
+          },
+          {
+            "word": "AF-C",
+            "startSec": 3.885,
+            "endSec": 4.116
+          },
+          {
+            "word": "siempre",
+            "startSec": 4.116,
+            "endSec": 4.655
+          },
+          {
+            "word": "que",
+            "startSec": 4.655,
+            "endSec": 4.886
+          },
+          {
+            "word": "fotografíes",
+            "startSec": 4.886,
+            "endSec": 5.734
+          },
+          {
+            "word": "personas",
+            "startSec": 5.734,
+            "endSec": 6.35
+          },
+          {
+            "word": "en",
+            "startSec": 6.35,
+            "endSec": 6.504
+          },
+          {
+            "word": "movimiento.",
+            "startSec": 6.504,
+            "endSec": 7.52
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "focusPoint",
+        "intensity": 0.48,
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "transitionOut": {
+        "type": "fade",
+        "durationFrames": 12,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    },
+    {
+      "id": "scene-05-cta",
+      "order": 5,
+      "template": "cta_outro",
+      "durationSec": 7.28,
+      "durationFrames": 218,
+      "visualDescription": "Cierre con identidad visual de FotoAprendizaje e invitación a seguir en Instagram.",
+      "badge": "FOTOAPRENDIZAJE",
+      "headline": "Menos fotos perdidas, más nitidez",
+      "subheadline": "Sigue a @fotoaprendizaje para 3 clases nuevas cada semana.",
+      "highlightWords": [
+        "Menos",
+        "fotos",
+        "perdidas,"
+      ],
+      "cta": {
+        "buttonText": "Sigue a @fotoaprendizaje",
+        "summaryPoints": [
+          "1. AF-C / AI Servo",
+          "2. Medición ponderada",
+          "3. Disparo en ráfaga"
+        ],
+        "website": "fotoaprendizaje.com",
+        "handle": "@fotoaprendizaje"
+      },
+      "narration": {
+        "text": "Configura tu cámara hoy antes de salir a disparar y sigue a FotoAprendizaje para más guías prácticas.",
+        "wordTimestamps": [
+          {
+            "word": "Configura",
+            "startSec": 0.22,
+            "endSec": 0.896
+          },
+          {
+            "word": "tu",
+            "startSec": 0.896,
+            "endSec": 1.047
+          },
+          {
+            "word": "cámara",
+            "startSec": 1.047,
+            "endSec": 1.498
+          },
+          {
+            "word": "hoy",
+            "startSec": 1.498,
+            "endSec": 1.723
+          },
+          {
+            "word": "antes",
+            "startSec": 1.723,
+            "endSec": 2.099
+          },
+          {
+            "word": "de",
+            "startSec": 2.099,
+            "endSec": 2.249
+          },
+          {
+            "word": "salir",
+            "startSec": 2.249,
+            "endSec": 2.625
+          },
+          {
+            "word": "a",
+            "startSec": 2.625,
+            "endSec": 2.776
+          },
+          {
+            "word": "disparar",
+            "startSec": 2.776,
+            "endSec": 3.377
+          },
+          {
+            "word": "y",
+            "startSec": 3.377,
+            "endSec": 3.527
+          },
+          {
+            "word": "sigue",
+            "startSec": 3.527,
+            "endSec": 3.903
+          },
+          {
+            "word": "a",
+            "startSec": 3.903,
+            "endSec": 4.053
+          },
+          {
+            "word": "FotoAprendizaje",
+            "startSec": 4.053,
+            "endSec": 5.181
+          },
+          {
+            "word": "para",
+            "startSec": 5.181,
+            "endSec": 5.482
+          },
+          {
+            "word": "más",
+            "startSec": 5.482,
+            "endSec": 5.707
+          },
+          {
+            "word": "guías",
+            "startSec": 5.707,
+            "endSec": 6.083
+          },
+          {
+            "word": "prácticas.",
+            "startSec": 6.083,
+            "endSec": 7
+          }
+        ]
+      },
+      "subtitlesEnabled": true,
+      "character": {
+        "characterId": "mentor-fotoaprendizaje",
+        "expression": "happy",
+        "position": "center",
+        "lipSyncEnabled": true
+      },
+      "visuals": [],
+      "layers": [],
+      "animations": {
+        "entrance": "maskSweep",
+        "exit": "fadeOut",
+        "speed": 1
+      },
+      "camera": {
+        "preset": "zoomOut",
+        "intensity": 0.4,
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "transitionOut": {
+        "type": "none",
+        "durationFrames": 0,
+        "sfx": "none"
+      },
+      "sfxCues": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "1.0.0",
+  "meta": {
+    "id": "hybrid-pixar-fotografia-escolar",
+    "slug": "hybrid-pixar-escolar",
+    "title": "FotoAprendizaje Pixar Híbrido — Fotografía Escolar",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "totalDurationSec": 10.462
+  },
+  "masterCharacterRef": "projects/hybrid-pixar-escolar-demo/johnny-pixar-master-ref.jpg",
+  "clips": [
+    {
+      "id": "veo-clip-1",
+      "label": "Plano Principal Veo Pixar — Fotografía Escolar",
+      "src": "clips/veo-escolar-01.mp4",
+      "startSec": 0,
+      "durationSec": 10.462,
+      "trimStartSec": 0,
+      "playbackRate": 0.958,
+      "muteVeoAudio": true,
+      "zoomFrom": 1,
+      "zoomTo": 1.06
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov-escolar-1",
+      "startSec": 0.7,
+      "endSec": 4.78,
+      "eyebrow": "NICHO RENTABLE · RD",
+      "title": "Fotografía Escolar Profesional",
+      "highlight": "ALTA DEMANDA",
+      "bullets": [
+        "Colegios todo el año",
+        "Ingresos recurrentes"
+      ],
+      "accentColor": "#FF6B4A"
+    },
+    {
+      "id": "ov-escolar-2",
+      "startSec": 5.03,
+      "endSec": 10.16,
+      "eyebrow": "MÉTODO FOTOAPRENDIZAJE",
+      "title": "Escala tu negocio paso a paso",
+      "highlight": "V2 VOZ + PIXAR",
+      "bullets": [
+        "Propuesta comercial",
+        "Flujo ágil de entrega"
+      ],
+      "accentColor": "#38BDF8"
+    }
+  ],
+  "captions": [
+    {
+      "startSec": 0.12,
+      "endSec": 2.31,
+      "text": "¿Eres fotógrafo y todavía no exploras",
+      "highlightWords": [
+        "fotógrafo"
+      ]
+    },
+    {
+      "startSec": 2.31,
+      "endSec": 4.85,
+      "text": "el mundo de la fotografía escolar?",
+      "highlightWords": [
+        "fotografía",
+        "escolar"
+      ]
+    },
+    {
+      "startSec": 4.93,
+      "endSec": 7.8,
+      "text": "Quizás estás dejando pasar una gran oportunidad",
+      "highlightWords": [
+        "gran",
+        "oportunidad"
+      ]
+    },
+    {
+      "startSec": 7.8,
+      "endSec": 10.462,
+      "text": "para crecer con FotoAprendizaje.",
+      "highlightWords": [
+        "crecer",
+        "FotoAprendizaje"
+      ]
+    }
+  ],
+  "audio": {
+    "voiceEngine": "f5-spanish-v2",
+    "masterAudioPath": "audio/hybrid-pixar-escolar-master.mp3"
+  },
+  "branding": {
+    "name": "FotoAprendizaje",
+    "handle": "@fotoaprendizaje",
+    "tagline": "Aprende fotografía escolar y vive de tu cámara",
+    "accentColor": "#FF6B4A",
+    "secondaryAccent": "#38BDF8",
+    "endCardStartSec": 7.46
+  }
+}

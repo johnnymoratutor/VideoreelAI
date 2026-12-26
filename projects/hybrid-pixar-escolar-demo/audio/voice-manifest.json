@@ -1,0 +1,14 @@
+[
+  {
+    "id": "clip-1-hook",
+    "text": "Eres fotógrafo y todavía no has explorado el mundo de la fotografía escolar?",
+    "wav": "projects/hybrid-pixar-escolar-demo/audio/clip-1-hook.wav",
+    "durationSec": 4.559
+  },
+  {
+    "id": "clip-2-cta",
+    "text": "Quizás estás dejando pasar una gran oportunidad para crecer con Foto Aprendizaje.",
+    "wav": "projects/hybrid-pixar-escolar-demo/audio/clip-2-cta.wav",
+    "durationSec": 5.133
+  }
+]

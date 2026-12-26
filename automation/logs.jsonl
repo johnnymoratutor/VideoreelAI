@@ -1,0 +1,3 @@
+{"ts":"2026-12-24T19:42:41.383Z","event":"weekly_batch.completed","createdCount":3,"skippedDuplicates":0,"renderVideos":false}
+{"ts":"2026-12-25T20:10:08.408Z","event":"config.updated","videosPerWeek":3,"slots":[{"dayOfWeek":1,"timeHHmm":"12:00"},{"dayOfWeek":3,"timeHHmm":"18:00"},{"dayOfWeek":5,"timeHHmm":"12:00"}],"publishMode":"dry-run"}
+{"ts":"2026-12-25T20:48:58.957Z","event":"live_publish.video2","postId":"post-2026-w53-2-fotografia-escolar","mediaId":"make-c3344d3abd49"}

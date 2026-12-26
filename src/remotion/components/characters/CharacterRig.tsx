@@ -69,12 +69,14 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
       : 0;
 
   const handWave =
-    expression === 'explaining' || expression === 'excited'
-      ? Math.sin(t / 10) * (isSpeaking ? 10 : 4.5)
+    expression === 'explaining' || expression === 'excited' || expression === 'happy'
+      ? Math.sin(t / 9) * (isSpeaking ? 13 : 6.5)
       : Math.sin(t / 22) * 2;
 
-  const leftBrowY = expression === 'thinking' ? -4 : expression === 'excited' ? -5 : 0;
-  const rightBrowY = expression === 'thinking' ? 2 : expression === 'excited' ? -5 : 0;
+  const speechBrowBounce = isSpeaking ? -Math.abs(Math.sin(t / 11)) * 2.6 : 0;
+  const eyeGazeX = Math.sin(t / 38) * 1.8;
+  const leftBrowY = (expression === 'thinking' ? -4 : expression === 'excited' ? -5 : 0) + speechBrowBounce;
+  const rightBrowY = (expression === 'thinking' ? 2 : expression === 'excited' ? -5 : 0) + speechBrowBounce;
   const gradId = `shirtGrad-${character.id}-${phaseOffset}`;
   const haloId = `charHalo-${character.id}-${phaseOffset}`;
 
@@ -209,8 +211,8 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
             </g>
           ) : null}
 
-          {/* Expressive gesturing hand for explaining/excited adults */}
-          {!isChild && (expression === 'explaining' || expression === 'excited') ? (
+          {/* Expressive gesturing hand for explaining/excited/happy adults */}
+          {!isChild && (expression === 'explaining' || expression === 'excited' || expression === 'happy') ? (
             <g transform={`translate(256, 286) rotate(${handWave.toFixed(2)})`}>
               <path
                 d="M0 44 C10 18 22 -4 34 -12"
@@ -308,13 +310,13 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
               strokeLinecap="round"
             />
 
-            {/* Expressive sparkling eyes with blinking */}
-            <g transform={`translate(-22, -3) scale(1, ${eyeScaleY})`}>
+            {/* Expressive sparkling eyes with blinking & subtle gaze tracking */}
+            <g transform={`translate(${(-22 + eyeGazeX).toFixed(2)}, -3) scale(1, ${eyeScaleY})`}>
               <ellipse cx="0" cy="0" rx={isChild ? 8.2 : 7.5} ry={isChild ? 9.5 : 8.5} fill="#0F172A" />
               <circle cx="2.8" cy="-3" r="2.8" fill="#FFFFFF" />
               <circle cx="-2.2" cy="3" r="1.2" fill="#FFFFFF" fillOpacity="0.6" />
             </g>
-            <g transform={`translate(22, -3) scale(1, ${eyeScaleY})`}>
+            <g transform={`translate(${(22 + eyeGazeX).toFixed(2)}, -3) scale(1, ${eyeScaleY})`}>
               <ellipse cx="0" cy="0" rx={isChild ? 8.2 : 7.5} ry={isChild ? 9.5 : 8.5} fill="#0F172A" />
               <circle cx="2.8" cy="-3" r="2.8" fill="#FFFFFF" />
               <circle cx="-2.2" cy="3" r="1.2" fill="#FFFFFF" fillOpacity="0.6" />
