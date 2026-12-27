@@ -21,3 +21,6 @@ export * from './store/comment-store';
 export * from './community/comments-adapter';
 export * from './community/comment-classifier';
 export * from './community/comment-sync';
+export * from './community/reply-drafter';
+export * from './community/reply-publisher';
+export * from './community/approval-service';

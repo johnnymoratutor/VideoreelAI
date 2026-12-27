@@ -4,6 +4,7 @@ import {
   classifyCommentLocal,
   COMMENT_CATEGORIES,
   COMMENT_CATEGORY_META,
+  CommentApprovalService,
   CommentStore,
   CommentSyncService,
   computeSnapshotDelta,
@@ -181,12 +182,15 @@ async function buildCommentsPayload(commentStore: CommentStore) {
   }
   let pending = 0;
   let replied = 0;
+  let rejected = 0;
   let requiresHuman = 0;
   for (const item of file.items) {
     countsByCategory[item.classification.category] =
       (countsByCategory[item.classification.category] ?? 0) + 1;
     if (item.alreadyRepliedByAccount || item.workflowStatus === 'replied') {
       replied += 1;
+    } else if (item.workflowStatus === 'rejected' || item.workflowStatus === 'ignored_spam') {
+      rejected += 1;
     } else {
       pending += 1;
     }
@@ -201,6 +205,7 @@ async function buildCommentsPayload(commentStore: CommentStore) {
       total: file.items.length,
       pending,
       replied,
+      rejected,
       requiresHuman,
     },
     categoryMeta: COMMENT_CATEGORY_META,
@@ -377,6 +382,69 @@ export async function handleIntelligenceRequest(
         postTitle: typeof body.postTitle === 'string' ? body.postTitle : undefined,
       });
       helpers.sendJson(res, 200, { classification });
+      return true;
+    }
+
+    const approvalService = new CommentApprovalService({ store, commentStore });
+
+    if (method === 'POST' && pathname === '/api/intelligence/comments/draft-all') {
+      const stats = await approvalService.draftAllPending();
+      const comments = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, { ...stats, comments });
+      return true;
+    }
+
+    const commentDraftMatch = pathname.match(
+      /^\/api\/intelligence\/comments\/([a-zA-Z0-9_-]+)\/draft$/,
+    );
+    if (method === 'POST' && commentDraftMatch) {
+      const igCommentId = commentDraftMatch[1]!;
+      const comment = await approvalService.draftReplyForComment(igCommentId);
+      const comments = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, { comment, comments });
+      return true;
+    }
+
+    const commentEditMatch = pathname.match(
+      /^\/api\/intelligence\/comments\/([a-zA-Z0-9_-]+)\/edit$/,
+    );
+    if (method === 'POST' && commentEditMatch) {
+      const igCommentId = commentEditMatch[1]!;
+      const body = await helpers.readJsonBody(req);
+      const text = String(body.text ?? '');
+      const comment = await approvalService.editDraft(igCommentId, text);
+      const comments = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, { comment, comments });
+      return true;
+    }
+
+    const commentApproveMatch = pathname.match(
+      /^\/api\/intelligence\/comments\/([a-zA-Z0-9_-]+)\/approve$/,
+    );
+    if (method === 'POST' && commentApproveMatch) {
+      const igCommentId = commentApproveMatch[1]!;
+      const body = await helpers.readJsonBody(req);
+      const overrideText =
+        typeof body.text === 'string' && body.text.trim() ? body.text : undefined;
+      const result = await approvalService.approveAndReply(igCommentId, {
+        overrideText,
+        actor: 'human-admin',
+      });
+      const comments = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, { ...result, comments });
+      return true;
+    }
+
+    const commentRejectMatch = pathname.match(
+      /^\/api\/intelligence\/comments\/([a-zA-Z0-9_-]+)\/reject$/,
+    );
+    if (method === 'POST' && commentRejectMatch) {
+      const igCommentId = commentRejectMatch[1]!;
+      const body = await helpers.readJsonBody(req);
+      const reason = typeof body.reason === 'string' ? body.reason : undefined;
+      const comment = await approvalService.rejectDraft(igCommentId, reason);
+      const comments = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, { comment, comments });
       return true;
     }
 
