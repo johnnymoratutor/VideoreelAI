@@ -27,6 +27,7 @@
     "motion:ig-connect": "tsx src/cli/motion-ig-connect.ts",
     "motion:make-test": "tsx src/cli/motion-make-test.ts",
     "motion:cloudinary-test": "tsx src/cli/motion-cloudinary-test.ts",
+    "intelligence:sync": "tsx src/cli/stage5-sync-analytics.ts",
     "verify:env": "tsx src/cli/verify-env.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",

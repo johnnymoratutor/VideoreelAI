@@ -28,3 +28,6 @@ public/clips/*.mp4
 public/audio/*.mp3
 public/audio/*.wav
 !assets/**
+
+# Stage 5 runtime analytics & community data
+data/stage5/
