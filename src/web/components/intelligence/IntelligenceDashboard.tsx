@@ -21,6 +21,7 @@ import {
   Users,
 } from 'lucide-react';
 import './intelligence.css';
+import { CommentsPanel } from './CommentsPanel';
 import { RecommendationsPanel } from './RecommendationsPanel';
 import { ReportsPanel } from './ReportsPanel';
 
@@ -1019,17 +1020,7 @@ export const IntelligenceDashboard: React.FC = () => {
 
       {/* SUBVIEW 4: CENTRO DE COMENTARIOS (ETAPAS 5F-5H) */}
       {subView === 'comments' ? (
-        <div className="intel-placeholder">
-          <MessageCircle size={28} color="#10b981" />
-          <h3 style={{ margin: 0 }}>Centro de Comentarios con Aprobación Humana — Etapas 5F–5H</h3>
-          <p style={{ margin: 0, maxWidth: 540, fontSize: 12, color: '#94a3b8' }}>
-            Aquí se mostrarán los comentarios clasificados (categorías A–I), las respuestas
-            sugeridas por IA con botones <strong>Aprobar y responder</strong>,{' '}
-            <strong>Editar</strong> y <strong>Rechazar</strong>, y las alertas de intervención
-            humana obligatoria. Actualmente las respuestas automáticas están bloqueadas (
-            <code>autoReplyEnabled: false</code>).
-          </p>
-        </div>
+        <CommentsPanel killSwitch={Boolean(config?.killSwitch)} />
       ) : null}
 
       {/* SUBVIEW 5: RECOMENDACIONES EDITORIALES (ETAPA 5E) */}

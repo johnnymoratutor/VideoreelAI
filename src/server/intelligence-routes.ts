@@ -1,6 +1,11 @@
 import { type IncomingMessage, type ServerResponse } from 'node:http';
 import {
   AnalyticsCollector,
+  classifyCommentLocal,
+  COMMENT_CATEGORIES,
+  COMMENT_CATEGORY_META,
+  CommentStore,
+  CommentSyncService,
   computeSnapshotDelta,
   ContentRecommendationEngine,
   createAnalyticsAdapter,
@@ -162,9 +167,43 @@ export async function buildIntelligenceOverview(store: IntelligenceStore) {
       analyticsActive: true,
       geminiReportsReady: true,
       recommendationsReady: true,
-      commentsReady: false,
+      commentsReady: true,
       autoReplyReady: false,
     },
+  };
+}
+
+async function buildCommentsPayload(commentStore: CommentStore) {
+  const file = await commentStore.load();
+  const countsByCategory: Record<string, number> = {};
+  for (const code of COMMENT_CATEGORIES) {
+    countsByCategory[code] = 0;
+  }
+  let pending = 0;
+  let replied = 0;
+  let requiresHuman = 0;
+  for (const item of file.items) {
+    countsByCategory[item.classification.category] =
+      (countsByCategory[item.classification.category] ?? 0) + 1;
+    if (item.alreadyRepliedByAccount || item.workflowStatus === 'replied') {
+      replied += 1;
+    } else {
+      pending += 1;
+    }
+    if (item.classification.requiresHumanAttention) {
+      requiresHuman += 1;
+    }
+  }
+  return {
+    items: file.items,
+    countsByCategory,
+    summary: {
+      total: file.items.length,
+      pending,
+      replied,
+      requiresHuman,
+    },
+    categoryMeta: COMMENT_CATEGORY_META,
   };
 }
 
@@ -187,6 +226,7 @@ export async function handleIntelligenceRequest(
   const store = new IntelligenceStore(options.dataDir);
   const reportStore = new IntelligenceReportStore(store.baseDir);
   const recommendationStore = new RecommendationStore(store.baseDir);
+  const commentStore = new CommentStore(store.baseDir);
 
   try {
     if (method === 'GET' && pathname === '/api/intelligence/overview') {
@@ -220,7 +260,7 @@ export async function handleIntelligenceRequest(
     if (method === 'POST' && pathname === '/api/intelligence/config') {
       const body = await helpers.readJsonBody(req);
       const patch: Record<string, unknown> = {
-        // Hard safety lock in Stage 5C-5E: auto-replies remain disabled until Stage 5H
+        // Hard safety lock in Stage 5C-5F: auto-replies remain disabled until Stage 5H
         autoReplyEnabled: false,
       };
       if (typeof body.killSwitch === 'boolean') {
@@ -309,6 +349,34 @@ export async function handleIntelligenceRequest(
       });
       const recommendations = await recommendationStore.load();
       helpers.sendJson(res, 200, { item, recommendations });
+      return true;
+    }
+
+    if (method === 'GET' && pathname === '/api/intelligence/comments') {
+      const payload = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, payload);
+      return true;
+    }
+
+    if (method === 'POST' && pathname === '/api/intelligence/comments/sync') {
+      const syncService = new CommentSyncService({ store, commentStore });
+      const summary = await syncService.syncComments();
+      const comments = await buildCommentsPayload(commentStore);
+      helpers.sendJson(res, 200, { summary, comments });
+      return true;
+    }
+
+    if (method === 'POST' && pathname === '/api/intelligence/comments/classify') {
+      const body = await helpers.readJsonBody(req);
+      const text = String(body.text ?? '').trim();
+      if (!text) {
+        helpers.sendJson(res, 400, { error: 'Debes proporcionar el texto del comentario.' });
+        return true;
+      }
+      const classification = classifyCommentLocal(text, {
+        postTitle: typeof body.postTitle === 'string' ? body.postTitle : undefined,
+      });
+      helpers.sendJson(res, 200, { classification });
       return true;
     }
 

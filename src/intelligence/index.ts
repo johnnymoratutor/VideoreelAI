@@ -16,3 +16,8 @@ export * from './gemini/analytics-interpreter';
 export * from './schema/recommendations.schema';
 export * from './store/recommendation-store';
 export * from './analytics/content-recommender';
+export * from './schema/comments.schema';
+export * from './store/comment-store';
+export * from './community/comments-adapter';
+export * from './community/comment-classifier';
+export * from './community/comment-sync';
