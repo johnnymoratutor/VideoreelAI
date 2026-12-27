@@ -2,7 +2,9 @@ import { type IncomingMessage, type ServerResponse } from 'node:http';
 import {
   AnalyticsCollector,
   computeSnapshotDelta,
+  ContentRecommendationEngine,
   createAnalyticsAdapter,
+  editorialObjectiveSchema,
   GeminiAnalyticsInterpreter,
   type InstagramAdapterMode,
   instagramAdapterModeSchema,
@@ -11,6 +13,8 @@ import {
   IntelligenceStore,
   type MediaMetricsSnapshot,
   metaAuthHostSchema,
+  recommendationStatusSchema,
+  RecommendationStore,
   reportPeriodTypeSchema,
   type SnapshotEvolutionDelta,
   type TrackedMediaItem,
@@ -157,7 +161,7 @@ export async function buildIntelligenceOverview(store: IntelligenceStore) {
     stageCapabilities: {
       analyticsActive: true,
       geminiReportsReady: true,
-      recommendationsReady: false,
+      recommendationsReady: true,
       commentsReady: false,
       autoReplyReady: false,
     },
@@ -182,6 +186,7 @@ export async function handleIntelligenceRequest(
   const method = req.method ?? 'GET';
   const store = new IntelligenceStore(options.dataDir);
   const reportStore = new IntelligenceReportStore(store.baseDir);
+  const recommendationStore = new RecommendationStore(store.baseDir);
 
   try {
     if (method === 'GET' && pathname === '/api/intelligence/overview') {
@@ -215,7 +220,7 @@ export async function handleIntelligenceRequest(
     if (method === 'POST' && pathname === '/api/intelligence/config') {
       const body = await helpers.readJsonBody(req);
       const patch: Record<string, unknown> = {
-        // Hard safety lock in Stage 5C-5D: auto-replies remain disabled until Stage 5H
+        // Hard safety lock in Stage 5C-5E: auto-replies remain disabled until Stage 5H
         autoReplyEnabled: false,
       };
       if (typeof body.killSwitch === 'boolean') {
@@ -255,6 +260,55 @@ export async function handleIntelligenceRequest(
       const report = await interpreter.generateReport({ periodType, provider, windowDays });
       const reports = await reportStore.listReports(20);
       helpers.sendJson(res, 200, { report, reports });
+      return true;
+    }
+
+    if (method === 'GET' && pathname === '/api/intelligence/recommendations') {
+      const recommendations = await recommendationStore.load();
+      helpers.sendJson(res, 200, { recommendations });
+      return true;
+    }
+
+    if (method === 'POST' && pathname === '/api/intelligence/recommendations/generate') {
+      const body = await helpers.readJsonBody(req);
+      const count =
+        typeof body.count === 'number' && body.count >= 3 && body.count <= 12
+          ? Math.round(body.count)
+          : 8;
+      const focusObjective =
+        body.focusObjective === 'all' || !body.focusObjective
+          ? 'all'
+          : editorialObjectiveSchema.parse(body.focusObjective);
+      const audienceQuestions = Array.isArray(body.audienceQuestions)
+        ? body.audienceQuestions.map((q) => String(q))
+        : [];
+
+      const engine = new ContentRecommendationEngine({ store, recommendationStore });
+      const recommendations = await engine.generateRecommendations({
+        count,
+        focusObjective,
+        audienceQuestions,
+      });
+      helpers.sendJson(res, 200, { recommendations });
+      return true;
+    }
+
+    const recStatusMatch = pathname.match(
+      /^\/api\/intelligence\/recommendations\/([a-zA-Z0-9_-]+)\/status$/,
+    );
+    if (method === 'POST' && recStatusMatch) {
+      const recId = recStatusMatch[1]!;
+      const body = await helpers.readJsonBody(req);
+      const status = recommendationStatusSchema.parse(body.status);
+      const note = typeof body.note === 'string' ? body.note : undefined;
+      const item = await recommendationStore.updateStatus(recId, status, note);
+      await store.appendAudit('recommendations.status_updated', 'info', {
+        id: recId,
+        status,
+        autoApplyToStage4: false,
+      });
+      const recommendations = await recommendationStore.load();
+      helpers.sendJson(res, 200, { item, recommendations });
       return true;
     }
 

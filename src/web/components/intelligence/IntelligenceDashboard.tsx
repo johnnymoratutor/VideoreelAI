@@ -21,6 +21,7 @@ import {
   Users,
 } from 'lucide-react';
 import './intelligence.css';
+import { RecommendationsPanel } from './RecommendationsPanel';
 import { ReportsPanel } from './ReportsPanel';
 
 interface DerivedKpis {
@@ -1033,15 +1034,7 @@ export const IntelligenceDashboard: React.FC = () => {
 
       {/* SUBVIEW 5: RECOMENDACIONES EDITORIALES (ETAPA 5E) */}
       {subView === 'recommendations' ? (
-        <div className="intel-placeholder">
-          <Lightbulb size={28} color="#f59e0b" />
-          <h3 style={{ margin: 0 }}>Recomendaciones de Contenido (8 Categorías) — Etapa 5E</h3>
-          <p style={{ margin: 0, maxWidth: 540, fontSize: 12, color: '#94a3b8' }}>
-            Aquí se presentarán propuestas de nuevos temas basadas en rendimiento histórico,
-            detección de temas repetidos y preguntas frecuentes de tu audiencia, listas para tu
-            revisión sin alterar automáticamente la cola de la Etapa 4.
-          </p>
-        </div>
+        <RecommendationsPanel categories={data?.categories ?? {}} />
       ) : null}
     </div>
   );

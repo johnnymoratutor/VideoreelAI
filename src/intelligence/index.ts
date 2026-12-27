@@ -13,3 +13,6 @@ export * from './schema/reports.schema';
 export * from './store/report-store';
 export * from './analytics/report-dataset';
 export * from './gemini/analytics-interpreter';
+export * from './schema/recommendations.schema';
+export * from './store/recommendation-store';
+export * from './analytics/content-recommender';
