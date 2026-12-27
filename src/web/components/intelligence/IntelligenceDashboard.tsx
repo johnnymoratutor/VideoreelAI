@@ -21,6 +21,7 @@ import {
   Users,
 } from 'lucide-react';
 import './intelligence.css';
+import { ReportsPanel } from './ReportsPanel';
 
 interface DerivedKpis {
   replayRatio: number | null;
@@ -1009,16 +1010,10 @@ export const IntelligenceDashboard: React.FC = () => {
 
       {/* SUBVIEW 3: INFORMES INTELIGENTES (ETAPA 5D) */}
       {subView === 'reports' ? (
-        <div className="intel-placeholder">
-          <Sparkles size={28} color="#38bdf8" />
-          <h3 style={{ margin: 0 }}>Informes Inteligentes con Gemini — Etapa 5D</h3>
-          <p style={{ margin: 0, maxWidth: 540, fontSize: 12, color: '#94a3b8' }}>
-            Aquí aparecerán los informes semanales, mensuales y comparativos generados a partir de
-            tus mediciones reales en <code>data/stage5/snapshots.jsonl</code> (con las 7 secciones
-            obligatorias y verificación anti-alucinación). Se habilitará al aprobar la{' '}
-            <strong>Etapa 5D</strong>.
-          </p>
-        </div>
+        <ReportsPanel
+          geminiConfigured={Boolean(data?.credentialsStatus.geminiConfigured)}
+          categories={data?.categories ?? {}}
+        />
       ) : null}
 
       {/* SUBVIEW 4: CENTRO DE COMENTARIOS (ETAPAS 5F-5H) */}

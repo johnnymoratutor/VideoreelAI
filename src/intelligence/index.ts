@@ -9,3 +9,7 @@ export * from './instagram/make-bridge.adapter';
 export * from './analytics/metrics-engine';
 export * from './analytics/reconciler';
 export * from './analytics/collector';
+export * from './schema/reports.schema';
+export * from './store/report-store';
+export * from './analytics/report-dataset';
+export * from './gemini/analytics-interpreter';

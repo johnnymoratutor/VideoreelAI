@@ -3,12 +3,15 @@ import {
   AnalyticsCollector,
   computeSnapshotDelta,
   createAnalyticsAdapter,
+  GeminiAnalyticsInterpreter,
   type InstagramAdapterMode,
   instagramAdapterModeSchema,
   INTELLIGENCE_CATEGORY_LABELS,
+  IntelligenceReportStore,
   IntelligenceStore,
   type MediaMetricsSnapshot,
   metaAuthHostSchema,
+  reportPeriodTypeSchema,
   type SnapshotEvolutionDelta,
   type TrackedMediaItem,
 } from '../intelligence';
@@ -153,7 +156,7 @@ export async function buildIntelligenceOverview(store: IntelligenceStore) {
     audit: [...audit].reverse(),
     stageCapabilities: {
       analyticsActive: true,
-      geminiReportsReady: false,
+      geminiReportsReady: true,
       recommendationsReady: false,
       commentsReady: false,
       autoReplyReady: false,
@@ -178,6 +181,7 @@ export async function handleIntelligenceRequest(
 
   const method = req.method ?? 'GET';
   const store = new IntelligenceStore(options.dataDir);
+  const reportStore = new IntelligenceReportStore(store.baseDir);
 
   try {
     if (method === 'GET' && pathname === '/api/intelligence/overview') {
@@ -211,7 +215,7 @@ export async function handleIntelligenceRequest(
     if (method === 'POST' && pathname === '/api/intelligence/config') {
       const body = await helpers.readJsonBody(req);
       const patch: Record<string, unknown> = {
-        // Hard safety lock in Stage 5C: auto-replies remain disabled until Stage 5H
+        // Hard safety lock in Stage 5C-5D: auto-replies remain disabled until Stage 5H
         autoReplyEnabled: false,
       };
       if (typeof body.killSwitch === 'boolean') {
@@ -228,6 +232,29 @@ export async function handleIntelligenceRequest(
       }
       const saved = await store.saveConfig(patch);
       helpers.sendJson(res, 200, { config: saved });
+      return true;
+    }
+
+    if (method === 'GET' && pathname === '/api/intelligence/reports') {
+      const reports = await reportStore.listReports(20);
+      helpers.sendJson(res, 200, { reports });
+      return true;
+    }
+
+    if (method === 'POST' && pathname === '/api/intelligence/reports/generate') {
+      const body = await helpers.readJsonBody(req);
+      const periodType = reportPeriodTypeSchema.parse(body.periodType ?? 'weekly');
+      const provider =
+        body.provider === 'gemini' || body.provider === 'local' ? body.provider : 'auto';
+      const windowDays =
+        typeof body.windowDays === 'number' && body.windowDays >= 1 && body.windowDays <= 90
+          ? Math.round(body.windowDays)
+          : undefined;
+
+      const interpreter = new GeminiAnalyticsInterpreter({ store, reportStore });
+      const report = await interpreter.generateReport({ periodType, provider, windowDays });
+      const reports = await reportStore.listReports(20);
+      helpers.sendJson(res, 200, { report, reports });
       return true;
     }
 
