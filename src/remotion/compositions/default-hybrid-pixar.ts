@@ -16,6 +16,7 @@ export const DEFAULT_HYBRID_PIXAR_SPEC: HybridPixarProjectSpec = {
     {
       id: 'veo-clip-1',
       label: 'Plano Principal Veo Pixar — Fotografía Escolar',
+      mediaType: 'video',
       src: 'clips/veo-escolar-01.mp4',
       startSec: 0,
       durationSec: 10.0,
@@ -24,6 +25,12 @@ export const DEFAULT_HYBRID_PIXAR_SPEC: HybridPixarProjectSpec = {
       muteVeoAudio: true,
       zoomFrom: 1.0,
       zoomTo: 1.06,
+      panXFrom: 0,
+      panXTo: 0,
+      panYFrom: 0,
+      panYTo: 0,
+      hudMode: 'none',
+      shutterFlashOnEnter: false,
     },
   ],
   overlays: [

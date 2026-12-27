@@ -1,6 +1,6 @@
 {
   "version": "4.0.0",
-  "updatedAt": "2026-12-25T20:48:58.956Z",
+  "updatedAt": "2026-12-27T00:02:59.420Z",
   "entries": [
     {
       "id": "hist-live-my3gqxxn",
@@ -14,6 +14,20 @@
       "status": "published",
       "mediaId": "make-c3344d3abd49",
       "publishedAt": "2026-12-25T20:48:58.951Z"
+    },
+    {
+      "id": "hist-live-my534al4",
+      "postId": "post-pixar-triangulo-exposicion-v4",
+      "idempotencyKey": "c8177749abae6883d740bcee",
+      "topicId": "cam-triangulo-exposicion-pixar-v4",
+      "category": "camaras",
+      "topicTitle": "El Triángulo de la Exposición en 45 segundos (ISO, Velocidad y Diafragma)",
+      "projectSlug": "reel-pixar-triangulo-exposicion-v4",
+      "publishMode": "live",
+      "status": "published",
+      "mediaId": "make-c8177749abae",
+      "videoUrl": "https://res.cloudinary.com/gkcwkx2q/video/upload/v1798329757/fotoaprendizaje-reels/reel-pixar-triangulo-exposicion-v4.mp4",
+      "publishedAt": "2026-12-27T00:02:59.420Z"
     }
   ]
 }

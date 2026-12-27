@@ -1,10 +1,23 @@
 import { z } from 'zod';
 import { CaptionChunk3DSchema } from './scene3d.schema';
 
+export const OpticalHudModeSchema = z.enum([
+  'none',
+  'overview',
+  'aperture',
+  'shutter',
+  'iso',
+  'cta',
+]);
+
+export type OpticalHudMode = z.infer<typeof OpticalHudModeSchema>;
+
 export const VeoClipSegmentSchema = z.object({
   id: z.string().min(1),
   label: z.string().min(1),
-  /** Path relative to public/ (e.g. "clips/veo-escolar-01.mp4") */
+  /** Supports both Veo MP4 clips ('video') and Pixar 3D scenes ('image') */
+  mediaType: z.enum(['video', 'image']).default('video'),
+  /** Path relative to public/ (e.g. "clips/veo-escolar-01.mp4" or "projects/.../sh01.jpg") */
   src: z.string().min(1),
   startSec: z.number().nonnegative(),
   durationSec: z.number().positive(),
@@ -13,7 +26,13 @@ export const VeoClipSegmentSchema = z.object({
   /** Always mute Veo's native audio so Johnny's clean V2 cloned voice owns speech */
   muteVeoAudio: z.boolean().default(true),
   zoomFrom: z.number().min(1).max(1.3).default(1.0),
-  zoomTo: z.number().min(1).max(1.3).default(1.05),
+  zoomTo: z.number().min(1).max(1.3).default(1.06),
+  panXFrom: z.number().min(-60).max(60).default(0),
+  panXTo: z.number().min(-60).max(60).default(0),
+  panYFrom: z.number().min(-60).max(60).default(0),
+  panYTo: z.number().min(-60).max(60).default(0),
+  hudMode: OpticalHudModeSchema.default('none'),
+  shutterFlashOnEnter: z.boolean().default(false),
 });
 
 export type VeoClipSegment = z.infer<typeof VeoClipSegmentSchema>;

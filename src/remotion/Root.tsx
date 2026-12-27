@@ -18,6 +18,14 @@ import {
   type Cinematic3DReelProps,
 } from './compositions/Cinematic3DReel';
 import { HybridPixarReel } from './compositions/HybridPixarReel';
+import {
+  PixarTrianguloMasterReel,
+  PIXAR_TRIANGULO_MASTER_DURATION_FRAMES,
+} from './compositions/PixarTrianguloMasterReel';
+import {
+  PixarRetoqueMasterReel,
+  PIXAR_RETOQUE_MASTER_DURATION_FRAMES,
+} from './compositions/PixarRetoqueMasterReel';
 import { DEFAULT_STORYBOARD_SPEC } from './compositions/default-storyboard';
 import { DEFAULT_3D_PROTOTYPE_SPEC } from './compositions/default-3d-prototype';
 import { DEFAULT_HYBRID_PIXAR_SPEC } from './compositions/default-hybrid-pixar';
@@ -28,6 +36,8 @@ export const STORYBOARD_COMPOSITION_ID = 'StoryboardReel';
 export const ANIMATIC_COMPOSITION_ID = 'AnimaticReel';
 export const CINEMATIC_3D_COMPOSITION_ID = 'Cinematic3DReel';
 export const HYBRID_PIXAR_COMPOSITION_ID = 'HybridPixarReel';
+export const PIXAR_TRIANGULO_MASTER_ID = 'PixarTrianguloMasterReel';
+export const PIXAR_RETOQUE_MASTER_ID = 'PixarRetoqueMasterReel';
 export const ANIMATIC_FPS = 15;
 export const ANIMATIC_WIDTH = 540;
 export const ANIMATIC_HEIGHT = 960;
@@ -177,6 +187,32 @@ export const RemotionRoot: React.FC = () => {
           width: props.spec.meta.width,
           height: props.spec.meta.height,
         })}
+      />
+
+      {/* Final Pixar Veo + ElevenLabs Exposure Triangle Master Composition (45s @ 1080x1920 30fps) */}
+      <Composition
+        id={PIXAR_TRIANGULO_MASTER_ID}
+        component={PixarTrianguloMasterReel}
+        durationInFrames={PIXAR_TRIANGULO_MASTER_DURATION_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          audioSrc: 'audio/reel-pixar-triangulo-elevenlabs-master.mp3',
+        }}
+      />
+
+      {/* Reel #3 (100% Free Local US$0): Pixar + Live Photoshop Motion Graphics Retoque de Piel (55.2s @ 1080x1920 30fps) */}
+      <Composition
+        id={PIXAR_RETOQUE_MASTER_ID}
+        component={PixarRetoqueMasterReel}
+        durationInFrames={PIXAR_RETOQUE_MASTER_DURATION_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          audioSrc: 'audio/reel-pixar-retoque-master.mp3',
+        }}
       />
     </>
   );

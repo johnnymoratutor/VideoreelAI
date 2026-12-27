@@ -20,6 +20,7 @@
     "motion:render": "tsx src/cli/motion-render.ts",
     "motion:render:3d": "tsx src/cli/motion-render-3d.ts",
     "motion:veo:prompts": "tsx src/cli/motion-hybrid-veo.ts prompts",
+    "motion:veo:generate": "tsx src/cli/motion-veo-generate.ts",
     "motion:hybrid:render": "tsx src/cli/motion-hybrid-veo.ts render",
     "motion:weekly": "tsx src/cli/motion-weekly.ts",
     "motion:publish": "tsx src/cli/motion-publish.ts",

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "sh01-hook",
+    "text": "Tus fotos salen muy oscuras, quemadas o movidas? Todo se resuelve dominando el triángulo de exposición.",
+    "wav": "projects/pixar-triangulo-exposicion/audio/sh01-hook.wav",
+    "durationSec": 6.7
+  },
+  {
+    "id": "sh02-apertura",
+    "text": "Primero, la apertura. Controla cuánta luz entra por el lente y crea ese fondo desenfocado tan cinematográfico en retratos.",
+    "wav": "projects/pixar-triangulo-exposicion/audio/sh02-apertura.wav",
+    "durationSec": 8.012
+  },
+  {
+    "id": "sh03-velocidad",
+    "text": "Segundo, la velocidad de obturación. Una velocidad rápida congela saltos y sonrisas en el aire con total nitidez.",
+    "wav": "projects/pixar-triangulo-exposicion/audio/sh03-velocidad.wav",
+    "durationSec": 7.372
+  },
+  {
+    "id": "sh04-iso",
+    "text": "Y tercero, el iso. Regula la sensibilidad a la luz cuando fotografías de noche, manteniéndolo bajo para evitar ruido digital.",
+    "wav": "projects/pixar-triangulo-exposicion/audio/sh04-iso.wav",
+    "durationSec": 7.84
+  },
+  {
+    "id": "sh05-cta",
+    "text": "Equilibra estos tres controles y tus fotos cambiarán para siempre. Síguenos aquí en Foto Aprendizaje.",
+    "wav": "projects/pixar-triangulo-exposicion/audio/sh05-cta.wav",
+    "durationSec": 6.542
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "projectSlug": "reel-pixar-retoque-piel",
+  "topic": "Retoque natural de piel y color en Photoshop sin perder textura real",
+  "category": "retoque",
+  "scheduledLocalLabel": "Miércoles 2026-12-30 18:00 (RD · UTC-4)",
+  "shots": [
+    {
+      "slug": "retoque-intro-hook",
+      "model": "veo-3.0-fast-generate-001",
+      "durationSeconds": 8,
+      "referenceImagePath": "public/projects/pixar-triangulo-exposicion/sh01-hook.jpg",
+      "prompt": "Disney Pixar 3D animated short film quality, vertical 9:16 framing. The exact friendly Black male photographer from the reference image (short fade hair, thick black glasses, neatly trimmed salt-and-pepper beard, brown leather moto jacket over black t-shirt) sits at a warm modern photo retouching studio desk with a glowing monitor and pen tablet behind him. He leans slightly forward toward camera with expressive eyebrows and warm confident gestures holding a digital stylus pen, nodding enthusiastically as if sharing a pro secret. Soft golden studio rim light, shallow depth of field, smooth slow push-in camera move. ZERO on-screen text, ZERO floating graphics, ZERO subtitles, silent/ambient audio only."
+    },
+    {
+      "slug": "retoque-outro-studio",
+      "model": "veo-3.0-fast-generate-001",
+      "durationSeconds": 8,
+      "referenceImagePath": "public/projects/pixar-triangulo-exposicion/sh01-hook.jpg",
+      "prompt": "Disney Pixar 3D animated short film quality, vertical 9:16 framing. Inside a bright warm photo retouching studio, the exact friendly Black male photographer from the reference image (short fade hair, thick black glasses, salt-and-pepper beard, brown leather moto jacket over black t-shirt) finishes tapping his stylus on a drawing tablet, looks back at the monitor satisfied, then turns to camera with a proud warm smile and gives a natural friendly nod while lifting his camera lightly. Warm cinematic golden-hour window light, soft studio bokeh, gentle smooth dolly camera movement. ZERO on-screen text, ZERO subtitles, silent/ambient audio only."
+    }
+  ]
+}

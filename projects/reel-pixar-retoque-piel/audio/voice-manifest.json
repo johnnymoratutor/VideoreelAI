@@ -1,0 +1,61 @@
+{
+  "totalDurationSec": 55.16,
+  "shots": [
+    {
+      "id": "01-hook",
+      "text": "¿Tus retratos en Photoshop terminan pareciendo de plástico? Entonces tienes que dominar el retoque natural de piel sin borrar un solo poro.",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/01-hook.wav",
+      "startSec": 0.25,
+      "endSec": 9.553,
+      "durationSec": 9.303
+    },
+    {
+      "id": "02-intro-sep",
+      "text": "El secreto profesional está en la separación de frecuencias: dividimos la imagen en dos capas independientes.",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/02-intro-sep.wav",
+      "startSec": 9.893,
+      "endSec": 17.078,
+      "durationSec": 7.186
+    },
+    {
+      "id": "03-capa-textura",
+      "text": "En la capa superior trabajamos únicamente la textura real, limpiando imperfecciones puntuales sin tocar el color.",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/03-capa-textura.wav",
+      "startSec": 17.418,
+      "endSec": 24.84,
+      "durationSec": 7.422
+    },
+    {
+      "id": "04-capa-color",
+      "text": "En la capa inferior suavizamos las rojeces, ojeras y transiciones de luz sin perder ni un detalle de la piel.",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/04-capa-color.wav",
+      "startSec": 25.18,
+      "endSec": 32.534,
+      "durationSec": 7.354
+    },
+    {
+      "id": "05-truco-70",
+      "text": "Y aquí va el truco editorial que marca la diferencia: al terminar, baja la opacidad de todo tu grupo de retoque al setenta por ciento.",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/05-truco-70.wav",
+      "startSec": 32.874,
+      "endSec": 42.102,
+      "durationSec": 9.228
+    },
+    {
+      "id": "06-natural",
+      "text": "Así el rostro se ve limpio, luminoso y cien por ciento humano, tanto de cerca como de lejos.",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/06-natural.wav",
+      "startSec": 42.442,
+      "endSec": 48.424,
+      "durationSec": 5.983
+    },
+    {
+      "id": "07-cierre",
+      "text": "¡Retocar bien no es transformar a la persona, es resaltar su mejor versión!",
+      "wav": "projects/reel-pixar-retoque-piel/audio/shots/07-cierre.wav",
+      "startSec": 48.764,
+      "endSec": 53.91,
+      "durationSec": 5.145
+    }
+  ]
+}
