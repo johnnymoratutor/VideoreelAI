@@ -2,3 +2,4 @@
 {"ts":"2026-12-25T20:10:08.408Z","event":"config.updated","videosPerWeek":3,"slots":[{"dayOfWeek":1,"timeHHmm":"12:00"},{"dayOfWeek":3,"timeHHmm":"18:00"},{"dayOfWeek":5,"timeHHmm":"12:00"}],"publishMode":"dry-run"}
 {"ts":"2026-12-25T20:48:58.957Z","event":"live_publish.video2","postId":"post-2026-w53-2-fotografia-escolar","mediaId":"make-c3344d3abd49"}
 {"ts":"2026-12-27T00:02:59.420Z","event":"live_publish.pixar_triangulo_v4","postId":"post-pixar-triangulo-exposicion-v4","idempotencyKey":"c8177749abae6883d740bcee","mediaId":"make-c8177749abae","httpStatus":200,"makeResponse":"Accepted"}
+{"ts":"2026-12-27T17:12:47.458Z","event":"live_publish.retoque_piel_3d_lowpoly","postId":"post-retoque-piel-3d-lowpoly-v1","idempotencyKey":"dd632497cf2c395f91d7930c","mediaId":"make-dd632497cf2c","httpStatus":200,"makeResponse":"Accepted"}

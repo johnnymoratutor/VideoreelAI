@@ -1,0 +1,658 @@
+{
+  "voiceId": "6HAnL3qMGlc5quCfbjSG",
+  "modelId": "eleven_multilingual_v2",
+  "durationSec": 55.774,
+  "characterCount": 783,
+  "words": [
+    {
+      "word": "¿Tus",
+      "startSec": 0,
+      "endSec": 0.221
+    },
+    {
+      "word": "retratos",
+      "startSec": 0.255,
+      "endSec": 0.906
+    },
+    {
+      "word": "en",
+      "startSec": 0.964,
+      "endSec": 1.057
+    },
+    {
+      "word": "Photoshop",
+      "startSec": 1.103,
+      "endSec": 1.579
+    },
+    {
+      "word": "terminan",
+      "startSec": 1.672,
+      "endSec": 2.009
+    },
+    {
+      "word": "pareciendo",
+      "startSec": 2.067,
+      "endSec": 2.74
+    },
+    {
+      "word": "de",
+      "startSec": 2.821,
+      "endSec": 2.926
+    },
+    {
+      "word": "plástico?",
+      "startSec": 2.972,
+      "endSec": 3.564
+    },
+    {
+      "word": "Entonces",
+      "startSec": 3.808,
+      "endSec": 4.331
+    },
+    {
+      "word": "tienes",
+      "startSec": 4.412,
+      "endSec": 4.667
+    },
+    {
+      "word": "que",
+      "startSec": 4.702,
+      "endSec": 4.795
+    },
+    {
+      "word": "dominar",
+      "startSec": 4.83,
+      "endSec": 5.224
+    },
+    {
+      "word": "el",
+      "startSec": 5.341,
+      "endSec": 5.48
+    },
+    {
+      "word": "retoque",
+      "startSec": 5.55,
+      "endSec": 6.026
+    },
+    {
+      "word": "natural",
+      "startSec": 6.118,
+      "endSec": 6.525
+    },
+    {
+      "word": "de",
+      "startSec": 6.594,
+      "endSec": 6.664
+    },
+    {
+      "word": "piel",
+      "startSec": 6.711,
+      "endSec": 7.012
+    },
+    {
+      "word": "sin",
+      "startSec": 7.291,
+      "endSec": 7.5
+    },
+    {
+      "word": "borrar",
+      "startSec": 7.535,
+      "endSec": 7.895
+    },
+    {
+      "word": "un",
+      "startSec": 8.011,
+      "endSec": 8.127
+    },
+    {
+      "word": "solo",
+      "startSec": 8.185,
+      "endSec": 8.394
+    },
+    {
+      "word": "poro.",
+      "startSec": 8.429,
+      "endSec": 8.754
+    },
+    {
+      "word": "El",
+      "startSec": 8.8,
+      "endSec": 8.928
+    },
+    {
+      "word": "secreto",
+      "startSec": 8.986,
+      "endSec": 9.52
+    },
+    {
+      "word": "profesional",
+      "startSec": 9.59,
+      "endSec": 10.24
+    },
+    {
+      "word": "está",
+      "startSec": 10.565,
+      "endSec": 11.076
+    },
+    {
+      "word": "en",
+      "startSec": 11.227,
+      "endSec": 11.331
+    },
+    {
+      "word": "la",
+      "startSec": 11.378,
+      "endSec": 11.436
+    },
+    {
+      "word": "separación",
+      "startSec": 11.482,
+      "endSec": 12.156
+    },
+    {
+      "word": "de",
+      "startSec": 12.307,
+      "endSec": 12.411
+    },
+    {
+      "word": "frecuencias:",
+      "startSec": 12.457,
+      "endSec": 13.166
+    },
+    {
+      "word": "dividimos",
+      "startSec": 13.34,
+      "endSec": 13.862
+    },
+    {
+      "word": "la",
+      "startSec": 13.886,
+      "endSec": 13.944
+    },
+    {
+      "word": "imagen",
+      "startSec": 13.978,
+      "endSec": 14.443
+    },
+    {
+      "word": "en",
+      "startSec": 14.501,
+      "endSec": 14.629
+    },
+    {
+      "word": "dos",
+      "startSec": 14.698,
+      "endSec": 14.977
+    },
+    {
+      "word": "capas",
+      "startSec": 15.128,
+      "endSec": 15.581
+    },
+    {
+      "word": "independientes.",
+      "startSec": 15.662,
+      "endSec": 16.579
+    },
+    {
+      "word": "En",
+      "startSec": 16.904,
+      "endSec": 17.032
+    },
+    {
+      "word": "la",
+      "startSec": 17.079,
+      "endSec": 17.148
+    },
+    {
+      "word": "capa",
+      "startSec": 17.195,
+      "endSec": 17.415
+    },
+    {
+      "word": "superior",
+      "startSec": 17.45,
+      "endSec": 17.81
+    },
+    {
+      "word": "trabajamos",
+      "startSec": 17.926,
+      "endSec": 18.495
+    },
+    {
+      "word": "únicamente",
+      "startSec": 18.611,
+      "endSec": 19.342
+    },
+    {
+      "word": "la",
+      "startSec": 19.668,
+      "endSec": 19.772
+    },
+    {
+      "word": "textura",
+      "startSec": 19.818,
+      "endSec": 20.167
+    },
+    {
+      "word": "real,",
+      "startSec": 20.236,
+      "endSec": 20.678
+    },
+    {
+      "word": "limpiando",
+      "startSec": 20.852,
+      "endSec": 21.397
+    },
+    {
+      "word": "imperfecciones",
+      "startSec": 21.467,
+      "endSec": 22.361
+    },
+    {
+      "word": "puntuales",
+      "startSec": 22.57,
+      "endSec": 23.267
+    },
+    {
+      "word": "sin",
+      "startSec": 23.383,
+      "endSec": 23.58
+    },
+    {
+      "word": "tocar",
+      "startSec": 23.638,
+      "endSec": 23.905
+    },
+    {
+      "word": "el",
+      "startSec": 23.952,
+      "endSec": 23.998
+    },
+    {
+      "word": "color.",
+      "startSec": 24.044,
+      "endSec": 24.439
+    },
+    {
+      "word": "En",
+      "startSec": 24.648,
+      "endSec": 24.753
+    },
+    {
+      "word": "la",
+      "startSec": 24.811,
+      "endSec": 24.88
+    },
+    {
+      "word": "capa",
+      "startSec": 24.927,
+      "endSec": 25.136
+    },
+    {
+      "word": "inferior",
+      "startSec": 25.159,
+      "endSec": 25.623
+    },
+    {
+      "word": "suavizamos",
+      "startSec": 25.751,
+      "endSec": 26.564
+    },
+    {
+      "word": "las",
+      "startSec": 26.808,
+      "endSec": 27.133
+    },
+    {
+      "word": "rojeces,",
+      "startSec": 27.458,
+      "endSec": 28.189
+    },
+    {
+      "word": "ojeras",
+      "startSec": 28.305,
+      "endSec": 28.932
+    },
+    {
+      "word": "y",
+      "startSec": 29.257,
+      "endSec": 29.339
+    },
+    {
+      "word": "transiciones",
+      "startSec": 29.42,
+      "endSec": 30.035
+    },
+    {
+      "word": "de",
+      "startSec": 30.07,
+      "endSec": 30.128
+    },
+    {
+      "word": "luz",
+      "startSec": 30.175,
+      "endSec": 30.5
+    },
+    {
+      "word": "sin",
+      "startSec": 30.743,
+      "endSec": 30.952
+    },
+    {
+      "word": "perder",
+      "startSec": 31.01,
+      "endSec": 31.428
+    },
+    {
+      "word": "ni",
+      "startSec": 31.603,
+      "endSec": 31.765
+    },
+    {
+      "word": "un",
+      "startSec": 31.823,
+      "endSec": 31.881
+    },
+    {
+      "word": "detalle",
+      "startSec": 31.939,
+      "endSec": 32.426
+    },
+    {
+      "word": "de",
+      "startSec": 32.519,
+      "endSec": 32.601
+    },
+    {
+      "word": "la",
+      "startSec": 32.647,
+      "endSec": 32.728
+    },
+    {
+      "word": "piel.",
+      "startSec": 32.786,
+      "endSec": 33.135
+    },
+    {
+      "word": "Y",
+      "startSec": 33.646,
+      "endSec": 33.704
+    },
+    {
+      "word": "aquí",
+      "startSec": 33.773,
+      "endSec": 34.064
+    },
+    {
+      "word": "va",
+      "startSec": 34.191,
+      "endSec": 34.458
+    },
+    {
+      "word": "el",
+      "startSec": 34.54,
+      "endSec": 34.644
+    },
+    {
+      "word": "truco",
+      "startSec": 34.725,
+      "endSec": 34.992
+    },
+    {
+      "word": "editorial",
+      "startSec": 35.039,
+      "endSec": 35.515
+    },
+    {
+      "word": "que",
+      "startSec": 35.631,
+      "endSec": 35.747
+    },
+    {
+      "word": "marca",
+      "startSec": 35.828,
+      "endSec": 36.165
+    },
+    {
+      "word": "la",
+      "startSec": 36.246,
+      "endSec": 36.327
+    },
+    {
+      "word": "diferencia:",
+      "startSec": 36.374,
+      "endSec": 37.094
+    },
+    {
+      "word": "al",
+      "startSec": 37.175,
+      "endSec": 37.291
+    },
+    {
+      "word": "terminar,",
+      "startSec": 37.349,
+      "endSec": 38.011
+    },
+    {
+      "word": "baja",
+      "startSec": 38.185,
+      "endSec": 38.603
+    },
+    {
+      "word": "la",
+      "startSec": 38.719,
+      "endSec": 38.8
+    },
+    {
+      "word": "opacidad",
+      "startSec": 38.835,
+      "endSec": 39.334
+    },
+    {
+      "word": "de",
+      "startSec": 39.381,
+      "endSec": 39.451
+    },
+    {
+      "word": "todo",
+      "startSec": 39.52,
+      "endSec": 39.718
+    },
+    {
+      "word": "tu",
+      "startSec": 39.764,
+      "endSec": 39.868
+    },
+    {
+      "word": "grupo",
+      "startSec": 39.892,
+      "endSec": 40.345
+    },
+    {
+      "word": "de",
+      "startSec": 40.437,
+      "endSec": 40.553
+    },
+    {
+      "word": "retoque",
+      "startSec": 40.623,
+      "endSec": 41.157
+    },
+    {
+      "word": "al",
+      "startSec": 41.285,
+      "endSec": 41.401
+    },
+    {
+      "word": "setenta",
+      "startSec": 41.447,
+      "endSec": 42.028
+    },
+    {
+      "word": "por",
+      "startSec": 42.144,
+      "endSec": 42.33
+    },
+    {
+      "word": "ciento.",
+      "startSec": 42.388,
+      "endSec": 42.922
+    },
+    {
+      "word": "Así",
+      "startSec": 43.201,
+      "endSec": 43.607
+    },
+    {
+      "word": "el",
+      "startSec": 43.723,
+      "endSec": 43.851
+    },
+    {
+      "word": "rostro",
+      "startSec": 43.92,
+      "endSec": 44.408
+    },
+    {
+      "word": "se",
+      "startSec": 44.524,
+      "endSec": 44.663
+    },
+    {
+      "word": "ve",
+      "startSec": 44.721,
+      "endSec": 44.93
+    },
+    {
+      "word": "limpio,",
+      "startSec": 45.105,
+      "endSec": 45.743
+    },
+    {
+      "word": "luminoso",
+      "startSec": 45.824,
+      "endSec": 46.533
+    },
+    {
+      "word": "y",
+      "startSec": 46.916,
+      "endSec": 46.997
+    },
+    {
+      "word": "cien",
+      "startSec": 47.078,
+      "endSec": 47.264
+    },
+    {
+      "word": "por",
+      "startSec": 47.322,
+      "endSec": 47.461
+    },
+    {
+      "word": "ciento",
+      "startSec": 47.519,
+      "endSec": 48.03
+    },
+    {
+      "word": "humano,",
+      "startSec": 48.1,
+      "endSec": 48.704
+    },
+    {
+      "word": "tanto",
+      "startSec": 48.773,
+      "endSec": 49.098
+    },
+    {
+      "word": "de",
+      "startSec": 49.133,
+      "endSec": 49.191
+    },
+    {
+      "word": "cerca",
+      "startSec": 49.226,
+      "endSec": 49.737
+    },
+    {
+      "word": "como",
+      "startSec": 49.853,
+      "endSec": 50.108
+    },
+    {
+      "word": "de",
+      "startSec": 50.143,
+      "endSec": 50.213
+    },
+    {
+      "word": "lejos.",
+      "startSec": 50.259,
+      "endSec": 50.759
+    },
+    {
+      "word": "¡Retocar",
+      "startSec": 51.037,
+      "endSec": 51.548
+    },
+    {
+      "word": "bien",
+      "startSec": 51.606,
+      "endSec": 51.873
+    },
+    {
+      "word": "no",
+      "startSec": 52.024,
+      "endSec": 52.152
+    },
+    {
+      "word": "es",
+      "startSec": 52.187,
+      "endSec": 52.245
+    },
+    {
+      "word": "transformar",
+      "startSec": 52.279,
+      "endSec": 52.721
+    },
+    {
+      "word": "a",
+      "startSec": 52.755,
+      "endSec": 52.779
+    },
+    {
+      "word": "la",
+      "startSec": 52.802,
+      "endSec": 52.848
+    },
+    {
+      "word": "persona,",
+      "startSec": 52.918,
+      "endSec": 53.394
+    },
+    {
+      "word": "es",
+      "startSec": 53.475,
+      "endSec": 53.603
+    },
+    {
+      "word": "resaltar",
+      "startSec": 53.719,
+      "endSec": 54.323
+    },
+    {
+      "word": "su",
+      "startSec": 54.497,
+      "endSec": 54.671
+    },
+    {
+      "word": "mejor",
+      "startSec": 54.729,
+      "endSec": 54.985
+    },
+    {
+      "word": "versión!",
+      "startSec": 55.031,
+      "endSec": 55.774
+    }
+  ]
+}

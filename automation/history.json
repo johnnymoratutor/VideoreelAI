@@ -1,6 +1,6 @@
 {
   "version": "4.0.0",
-  "updatedAt": "2026-12-27T00:02:59.420Z",
+  "updatedAt": "2026-12-27T17:12:47.458Z",
   "entries": [
     {
       "id": "hist-live-my3gqxxn",
@@ -28,6 +28,21 @@
       "mediaId": "make-c8177749abae",
       "videoUrl": "https://res.cloudinary.com/gkcwkx2q/video/upload/v1798329757/fotoaprendizaje-reels/reel-pixar-triangulo-exposicion-v4.mp4",
       "publishedAt": "2026-12-27T00:02:59.420Z"
+    },
+    {
+      "id": "hist-live-my63wmid",
+      "postId": "post-retoque-piel-3d-lowpoly-v1",
+      "idempotencyKey": "dd632497cf2c395f91d7930c",
+      "topicId": "ret-retoque-piel-natural-3d-lowpoly",
+      "category": "retoque",
+      "topicTitle": "Retoque Natural de Piel en Photoshop (Separación de Frecuencias + Regla del 70%)",
+      "projectSlug": "reel-retoque-piel-3d-lowpoly-v1",
+      "publishMode": "live",
+      "status": "published",
+      "mediaId": "make-dd632497cf2c",
+      "videoUrl": "https://res.cloudinary.com/gkcwkx2q/video/upload/v1798391566/fotoaprendizaje-reels/reel-retoque-piel-3d-lowpoly-v1.mp4",
+      "sourceDriveFile": "Retoque de piel .mp4 (1jWtUQc1oA2rk0MAegaHI8nd0UyATOTK1)",
+      "publishedAt": "2026-12-27T17:12:47.458Z"
     }
   ]
 }

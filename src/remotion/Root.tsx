@@ -26,6 +26,10 @@ import {
   PixarRetoqueMasterReel,
   PIXAR_RETOQUE_MASTER_DURATION_FRAMES,
 } from './compositions/PixarRetoqueMasterReel';
+import {
+  RetoquePiel3DOriginalReel,
+  RETOQUE_PIEL_3D_ORIGINAL_DURATION_FRAMES,
+} from './compositions/RetoquePiel3DOriginalReel';
 import { DEFAULT_STORYBOARD_SPEC } from './compositions/default-storyboard';
 import { DEFAULT_3D_PROTOTYPE_SPEC } from './compositions/default-3d-prototype';
 import { DEFAULT_HYBRID_PIXAR_SPEC } from './compositions/default-hybrid-pixar';
@@ -38,6 +42,7 @@ export const CINEMATIC_3D_COMPOSITION_ID = 'Cinematic3DReel';
 export const HYBRID_PIXAR_COMPOSITION_ID = 'HybridPixarReel';
 export const PIXAR_TRIANGULO_MASTER_ID = 'PixarTrianguloMasterReel';
 export const PIXAR_RETOQUE_MASTER_ID = 'PixarRetoqueMasterReel';
+export const RETOQUE_PIEL_3D_ORIGINAL_ID = 'RetoquePiel3DOriginalReel';
 export const ANIMATIC_FPS = 15;
 export const ANIMATIC_WIDTH = 540;
 export const ANIMATIC_HEIGHT = 960;
@@ -212,6 +217,19 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{
           audioSrc: 'audio/reel-pixar-retoque-master.mp3',
+        }}
+      />
+
+      {/* Brand-New From-Scratch Full-Bleed 9:16 3D Retoque de Piel Reel synced to emailed Voz retoque.mp3 */}
+      <Composition
+        id={RETOQUE_PIEL_3D_ORIGINAL_ID}
+        component={RetoquePiel3DOriginalReel}
+        durationInFrames={RETOQUE_PIEL_3D_ORIGINAL_DURATION_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          audioSrc: 'audio/reel-retoque-3d-v2-master.mp3',
         }}
       />
     </>

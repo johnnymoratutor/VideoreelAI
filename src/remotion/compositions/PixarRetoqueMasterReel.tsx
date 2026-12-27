@@ -41,22 +41,21 @@ type RetoqueBeat = {
   pillText?: { tag: string; label: string; color: string };
 };
 
-const TOTAL_DURATION_SEC = 55.2;
+const TOTAL_DURATION_SEC = 57.2;
 
 /**
- * 100% Free Local (US$0) Broadcast-Grade Reel #3:
- * "Retoque natural de piel y color en Photoshop sin perder textura real"
- * Synced to exact millisecond timings of Johnny's local organic cloned voice (F5-Spanish).
+ * Broadcast-Grade Reel #3 synced to exact millisecond word alignment returned by ElevenLabs API
+ * (Johnny Mora IVC voiceId 6HAnL3qMGlc5quCfbjSG + ducked music + 3 custom 30fps Photoshop animations).
  */
 const BEATS: RetoqueBeat[] = [
   {
     id: 'beat-1-veo-intro',
     startSec: 0.0,
-    durationSec: 2.9,
+    durationSec: 3.9,
     mediaType: 'video',
     src: 'clips/veo-triangulo-silent.mp4',
     trimStartSec: 8.5,
-    playbackRate: 0.52,
+    playbackRate: 0.39,
     zoomFrom: 1.0,
     zoomTo: 1.06,
     shutterFlash: false,
@@ -68,8 +67,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-2-infographic-piel',
-    startSec: 2.9,
-    durationSec: 6.82,
+    startSec: 3.9,
+    durationSec: 5.05,
     mediaType: 'showcase-card',
     src: 'projects/reel-pixar-retoque-piel/01-piel-natural.jpg',
     zoomFrom: 1.0,
@@ -80,8 +79,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-3-infographic-separacion',
-    startSec: 9.72,
-    durationSec: 7.53,
+    startSec: 8.95,
+    durationSec: 8.1,
     mediaType: 'showcase-card',
     src: 'projects/reel-pixar-retoque-piel/02-separacion-frecuencias.jpg',
     zoomFrom: 1.0,
@@ -92,8 +91,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-4-motion-capa-textura',
-    startSec: 17.25,
-    durationSec: 7.76,
+    startSec: 17.05,
+    durationSec: 7.75,
     mediaType: 'ps-frequency-texture',
     src: 'projects/reel-pixar-retoque-piel/02-separacion-frecuencias.jpg',
     zoomFrom: 1.0,
@@ -102,8 +101,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-5-motion-capa-color',
-    startSec: 25.01,
-    durationSec: 7.69,
+    startSec: 24.8,
+    durationSec: 8.95,
     mediaType: 'ps-frequency-color',
     src: 'projects/reel-pixar-retoque-piel/02-separacion-frecuencias.jpg',
     zoomFrom: 1.0,
@@ -112,8 +111,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-6-motion-opacidad-70',
-    startSec: 32.7,
-    durationSec: 4.1,
+    startSec: 33.75,
+    durationSec: 4.45,
     mediaType: 'ps-opacity-slider',
     src: 'projects/reel-pixar-retoque-piel/03-opacidad-70.jpg',
     zoomFrom: 1.0,
@@ -122,8 +121,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-7-infographic-opacidad',
-    startSec: 36.8,
-    durationSec: 5.47,
+    startSec: 38.2,
+    durationSec: 5.15,
     mediaType: 'showcase-card',
     src: 'projects/reel-pixar-retoque-piel/03-opacidad-70.jpg',
     zoomFrom: 1.0,
@@ -134,8 +133,8 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-8-editorial-zoom',
-    startSec: 42.27,
-    durationSec: 6.33,
+    startSec: 43.35,
+    durationSec: 7.8,
     mediaType: 'editorial-zoom',
     src: 'projects/reel-pixar-retoque-piel/01-piel-natural.jpg',
     zoomFrom: 1.0,
@@ -144,11 +143,11 @@ const BEATS: RetoqueBeat[] = [
   },
   {
     id: 'beat-9-veo-finale',
-    startSec: 48.6,
-    durationSec: 6.6,
+    startSec: 51.15,
+    durationSec: 6.05,
     mediaType: 'video',
     src: 'clips/veo-ref2-silent.mp4',
-    trimStartSec: 3.4,
+    trimStartSec: 3.9,
     playbackRate: 1.0,
     zoomFrom: 1.0,
     zoomTo: 1.04,
@@ -158,74 +157,80 @@ const BEATS: RetoqueBeat[] = [
 
 const CAPTIONS: CaptionChunk3D[] = [
   {
-    startSec: 0.2,
-    endSec: 4.5,
+    startSec: 0.15,
+    endSec: 3.85,
     text: '¿Tus retratos en Photoshop terminan pareciendo de plástico?',
     highlightWords: ['Photoshop', 'plástico'],
   },
   {
-    startSec: 4.55,
-    endSec: 9.55,
-    text: 'Domina el retoque natural de piel sin borrar un solo poro.',
+    startSec: 3.95,
+    endSec: 8.85,
+    text: 'Entonces tienes que dominar el retoque natural de piel sin borrar un solo poro.',
     highlightWords: ['retoque', 'natural', 'poro'],
   },
   {
-    startSec: 9.85,
+    startSec: 8.95,
     endSec: 13.45,
     text: 'El secreto profesional está en la separación de frecuencias:',
     highlightWords: ['separación', 'frecuencias'],
   },
   {
-    startSec: 13.5,
-    endSec: 17.1,
+    startSec: 13.48,
+    endSec: 16.95,
     text: 'dividimos la imagen en dos capas independientes.',
     highlightWords: ['dos', 'capas'],
   },
   {
-    startSec: 17.4,
-    endSec: 21.1,
+    startSec: 17.05,
+    endSec: 20.95,
     text: 'En la capa superior trabajamos únicamente la textura real,',
     highlightWords: ['capa', 'superior', 'textura'],
   },
   {
-    startSec: 21.15,
-    endSec: 24.85,
+    startSec: 20.98,
+    endSec: 24.75,
     text: 'limpiando imperfecciones puntuales sin tocar el color.',
     highlightWords: ['imperfecciones', 'color'],
   },
   {
-    startSec: 25.15,
-    endSec: 28.8,
-    text: 'En la capa inferior suavizamos rojeces, ojeras y luz',
+    startSec: 24.8,
+    endSec: 29.35,
+    text: 'En la capa inferior suavizamos las rojeces, ojeras',
     highlightWords: ['capa', 'inferior', 'rojeces'],
   },
   {
-    startSec: 28.85,
-    endSec: 32.55,
-    text: 'sin perder ni un solo detalle de la piel.',
-    highlightWords: ['detalle', 'piel'],
+    startSec: 29.38,
+    endSec: 33.7,
+    text: 'y transiciones de luz sin perder ni un detalle de la piel.',
+    highlightWords: ['luz', 'detalle', 'piel'],
   },
   {
-    startSec: 32.85,
-    endSec: 37.25,
+    startSec: 33.75,
+    endSec: 37.35,
     text: 'Y aquí va el truco editorial que marca la diferencia:',
     highlightWords: ['truco', 'editorial', 'diferencia'],
   },
   {
-    startSec: 37.3,
-    endSec: 42.15,
-    text: 'baja la opacidad de todo tu grupo de retoque al 70%.',
+    startSec: 37.38,
+    endSec: 43.2,
+    text: 'al terminar, baja la opacidad de todo tu grupo de retoque al 70%.',
     highlightWords: ['opacidad', '70%'],
   },
   {
-    startSec: 42.4,
-    endSec: 48.45,
-    text: 'Así el rostro se ve limpio, luminoso y 100% humano, de cerca y de lejos.',
+    startSec: 43.35,
+    endSec: 48.9,
+    text: 'Así el rostro se ve limpio, luminoso y 100% humano,',
     highlightWords: ['limpio', 'luminoso', '100%', 'humano'],
   },
   {
-    startSec: 48.7,
-    endSec: 55.1,
+    startSec: 48.92,
+    endSec: 51.05,
+    text: 'tanto de cerca como de lejos.',
+    highlightWords: ['cerca', 'lejos'],
+  },
+  {
+    startSec: 51.15,
+    endSec: 56.9,
     text: '¡Retocar bien no es transformar a la persona, es resaltar su mejor versión!',
     highlightWords: ['resaltar', 'mejor', 'versión'],
   },
@@ -893,7 +898,7 @@ export const PixarRetoqueMasterReel: React.FC<PixarRetoqueMasterProps> = ({
 
   const activeBeat =
     [...BEATS].reverse().find((b) => currentSec >= b.startSec) ?? BEATS[0]!;
-  const showBrandEndCard = currentSec >= 48.6;
+  const showBrandEndCard = currentSec >= 51.15;
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#091024' }}>

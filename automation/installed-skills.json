@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2026-12-27T02:06:00.000Z",
+  "skills": [
+    {
+      "name": "viral-factory",
+      "installedPath": "/home/antigravity/.gemini/config/skills/viral-factory",
+      "workspaceBase": "/home/antigravity/Videos IA/_base",
+      "channelProfile": "/home/antigravity/Videos IA/mi-canal.md",
+      "licenseType": "personal-hotmart",
+      "licenseStatus": "PRUEBA 7 (activar con clave de Hotmart mediante licencia.mjs)",
+      "engines": ["Remotion 4", "Three.js 0.186", "@react-three/fiber 9.8.2"],
+      "styles3D": [
+        "Maqueta 3D",
+        "Fábrica por dentro 3D",
+        "Stickman 3D Pro",
+        "Pueblo de juguete 3D",
+        "Mundo de cubos 3D",
+        "Sala del Dilema 3D",
+        "Busca en la multitud 3D",
+        "Negocio Premium 3D"
+      ],
+      "styles2D": [
+        "Caricatura",
+        "Tablero",
+        "Papel",
+        "Mapa explorador",
+        "Nocturno neón",
+        "Pixel retro",
+        "Taller de cartón",
+        "Ruedo plano",
+        "Biblia que cobra vida"
+      ],
+      "sfxPacksCount": 13,
+      "commitToPublicGit": false
+    },
+    {
+      "name": "videos-animados",
+      "installedPath": "/home/antigravity/.gemini/config/skills/videos-animados",
+      "motor3DPath": "/home/antigravity/.reel-mascote/3d",
+      "licenseType": "MIT-based (animate, lowpoly-reel, Lemo-Opuscar)",
+      "modes": [
+        "3D Low-Poly con Ayudante y Holograma (6 escenarios Three.js)",
+        "Avatar Animado con lip-sync",
+        "Dibujado (papel recortado, cuaderno, garabato)",
+        "Estilos de Cine (66 estilos)"
+      ],
+      "commitToPublicGit": false
+    }
+  ]
+}
