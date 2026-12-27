@@ -36,6 +36,7 @@ import {
 } from '../automation/orchestrator/weekly-runner';
 import { AutomationStore } from '../automation/queue/store';
 import { CATEGORY_LABELS } from '../automation/schema/automation.schema';
+import { handleIntelligenceRequest } from './intelligence-routes';
 
 interface ExportJobState {
   jobId: string;
@@ -137,7 +138,9 @@ async function listSavedProjects() {
   return results;
 }
 
-export function createStudioApiServer(): http.Server {
+export function createStudioApiServer(
+  options: { intelligenceDataDir?: string } = {},
+): http.Server {
   return http.createServer(async (req, res) => {
     try {
       const method = req.method ?? 'GET';
@@ -770,6 +773,21 @@ export function createStudioApiServer(): http.Server {
             : 'Cancelada por el usuario';
         const item = await automationStore.cancelPost(postId, reason);
         sendJson(res, 200, { item });
+        return;
+      }
+
+      // =========================================================================
+      // STAGE 5: ANALYTICS, INTELLIGENCE & COMMUNITY (ISOLATED FROM STAGE 4)
+      // =========================================================================
+      if (
+        await handleIntelligenceRequest(
+          req,
+          res,
+          pathname,
+          { sendJson, readJsonBody },
+          { dataDir: options.intelligenceDataDir },
+        )
+      ) {
         return;
       }
 

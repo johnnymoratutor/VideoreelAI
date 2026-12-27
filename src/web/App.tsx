@@ -3,6 +3,7 @@ import { Player, type PlayerRef } from '@remotion/player';
 import {
   ArrowDown,
   ArrowUp,
+  BarChart3,
   CalendarClock,
   CheckCircle2,
   Clapperboard,
@@ -57,12 +58,20 @@ import { StoryboardReel } from '../remotion/compositions/StoryboardReel';
 import { brandConfig } from '../remotion/theme/brand';
 import { VISUAL_STYLE_LIST } from '../remotion/theme/visual-styles';
 import { AutomationDashboard } from './components/automation/AutomationDashboard';
+import { IntelligenceDashboard } from './components/intelligence/IntelligenceDashboard';
 import {
   PreProductionWorkspace,
   type AnimaticExportState,
 } from './components/preproduction/PreProductionWorkspace';
 
-type CenterTab = 'preprod' | 'storyboard' | 'script' | 'editor' | 'assets' | 'automation';
+type CenterTab =
+  | 'preprod'
+  | 'storyboard'
+  | 'script'
+  | 'editor'
+  | 'assets'
+  | 'automation'
+  | 'intelligence';
 type PreviewMode = 'production' | 'animatic';
 
 interface ExportStatus {
@@ -707,6 +716,13 @@ export const App: React.FC = () => {
             >
               <CalendarClock size={14} /> Automatización IG
             </button>
+            <button
+              type="button"
+              className={`tab ${activeTab === 'intelligence' ? 'active' : ''}`}
+              onClick={() => setActiveTab('intelligence')}
+            >
+              <BarChart3 size={14} /> Analítica IG
+            </button>
           </div>
 
           <div style={{ fontSize: 12, color: '#94a3b8' }}>{statusNote}</div>
@@ -716,6 +732,8 @@ export const App: React.FC = () => {
               onOpenProjectSlug={(slug) => void handleOpenProjectSlug(slug)}
             />
           ) : null}
+
+          {activeTab === 'intelligence' ? <IntelligenceDashboard /> : null}
 
           {activeTab === 'preprod' ? (
             <PreProductionWorkspace
