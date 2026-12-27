@@ -60,6 +60,76 @@ export const rateLimitConfigSchema = z.object({
   baseBackoffMs: z.number().int().min(100).max(10000).default(500),
 });
 
+/**
+ * Categories that MAY be authorized by the human admin for controlled auto-replies (Stage 5H).
+ * Categories D, F, G, H, I are structurally excluded at schema + runtime level and always require
+ * human intervention.
+ */
+export const AUTO_REPLY_SAFE_CATEGORIES = ['A', 'B', 'C', 'E'] as const;
+export const autoReplySafeCategorySchema = z.enum(AUTO_REPLY_SAFE_CATEGORIES);
+export type AutoReplySafeCategory = z.infer<typeof autoReplySafeCategorySchema>;
+
+export const AUTO_REPLY_HARD_BLOCKED_CATEGORIES = ['D', 'F', 'G', 'H', 'I'] as const;
+
+export const preApprovedTemplateSchema = z.object({
+  id: z.string().min(1),
+  category: autoReplySafeCategorySchema,
+  title: z.string().min(1),
+  text: z.string().min(8).max(450),
+  active: z.boolean().default(true),
+});
+export type PreApprovedTemplate = z.infer<typeof preApprovedTemplateSchema>;
+
+export const DEFAULT_PRE_APPROVED_TEMPLATES: PreApprovedTemplate[] = [
+  {
+    id: 'tpl-e-thanks',
+    category: 'E',
+    title: 'Agradecimiento cálido FotoAprendizaje',
+    text: '¡Muchísimas gracias, @{{username}}! Nos alegra un montón saber que este contenido sobre "{{postTitle}}" te resultó útil. ¿Qué otro tema de fotografía te gustaría ver próximamente?',
+    active: true,
+  },
+  {
+    id: 'tpl-a-exposure',
+    category: 'A',
+    title: 'Orientación rápida de fotografía',
+    text: '¡Excelente pregunta, @{{username}}! Equilibrar apertura, velocidad e ISO según la luz del lugar es la clave. Si quieres que profundicemos en un caso concreto, cuéntanos qué escena estás fotografiando.',
+    active: true,
+  },
+  {
+    id: 'tpl-b-gear',
+    category: 'B',
+    title: 'Orientación general de cámaras y lentes',
+    text: '¡Hola @{{username}}! Cualquier cámara o lente luminoso sirve para empezar bien si dominas la luz y la composición. Cuéntanos qué tipo de fotografía haces más y te damos una recomendación general.',
+    active: true,
+  },
+  {
+    id: 'tpl-c-photoshop',
+    category: 'C',
+    title: 'Orientación básica de Photoshop y retoque',
+    text: '¡Buenísima consulta, @{{username}}! En retoque natural recomendamos trabajar siempre de forma no destructiva con capas suaves para conservar la textura real de la fotografía.',
+    active: true,
+  },
+];
+
+export const autoReplyPolicySchema = z.object({
+  /** Only safe categories (A, B, C, E) can ever be enabled; default is E (thanks) only */
+  enabledCategories: z.array(autoReplySafeCategorySchema).default(['E']),
+  /** Minimum classifier confidence required before any auto-reply can fire */
+  minConfidence: z.number().min(0.6).max(1).default(0.75),
+  /** Hard frequency caps to protect account reputation and stay well within Meta limits */
+  maxAutoRepliesPerHour: z.number().int().min(1).max(30).default(5),
+  maxAutoRepliesPerDay: z.number().int().min(1).max(100).default(20),
+  /** Minimum delay in seconds between two consecutive automatic replies */
+  minCooldownSecondsBetweenReplies: z.number().int().min(0).max(3600).default(60),
+  /** Optional strict mode: only send exact pre-approved templates */
+  requirePreApprovedTemplateOnly: z.boolean().default(false),
+  preApprovedTemplates: z
+    .array(preApprovedTemplateSchema)
+    .default(DEFAULT_PRE_APPROVED_TEMPLATES),
+});
+
+export type AutoReplyPolicy = z.infer<typeof autoReplyPolicySchema>;
+
 export const intelligenceConfigSchema = z.object({
   version: z.literal('5.0.0').default('5.0.0'),
   igHandle: z.string().default('@fotoaprendizaje'),
@@ -70,8 +140,9 @@ export const intelligenceConfigSchema = z.object({
   metaApiVersion: z.string().default('v27.0'),
   /** Emergency stop switch: halts all Stage 5 external polling & replies immediately */
   killSwitch: z.boolean().default(false),
-  /** Hard safety lock for future Phases 5G-5H; remains false by default */
+  /** Hard safety default: auto-replies remain OFF unless explicitly enabled by admin */
   autoReplyEnabled: z.boolean().default(false),
+  autoReplyPolicy: autoReplyPolicySchema.default({}),
   syncPolicy: syncPolicySchema.default({}),
   rateLimit: rateLimitConfigSchema.default({}),
   updatedAt: z.string().optional(),

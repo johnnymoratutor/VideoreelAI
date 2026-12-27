@@ -1,6 +1,8 @@
 import { type IncomingMessage, type ServerResponse } from 'node:http';
 import {
   AnalyticsCollector,
+  AutoReplyExecutor,
+  autoReplyPolicySchema,
   classifyCommentLocal,
   COMMENT_CATEGORIES,
   COMMENT_CATEGORY_META,
@@ -169,7 +171,7 @@ export async function buildIntelligenceOverview(store: IntelligenceStore) {
       geminiReportsReady: true,
       recommendationsReady: true,
       commentsReady: true,
-      autoReplyReady: false,
+      autoReplyReady: true,
     },
   };
 }
@@ -445,6 +447,60 @@ export async function handleIntelligenceRequest(
       const comment = await approvalService.rejectDraft(igCommentId, reason);
       const comments = await buildCommentsPayload(commentStore);
       helpers.sendJson(res, 200, { comment, comments });
+      return true;
+    }
+
+    const autoReplyExecutor = new AutoReplyExecutor({
+      store,
+      commentStore,
+      approvalService,
+    });
+
+    if (method === 'GET' && pathname === '/api/intelligence/auto-reply/policy') {
+      const status = await autoReplyExecutor.getPolicyStatus();
+      helpers.sendJson(res, 200, status);
+      return true;
+    }
+
+    if (method === 'POST' && pathname === '/api/intelligence/auto-reply/policy') {
+      const body = await helpers.readJsonBody(req);
+      const current = await store.loadConfig();
+
+      if (body.autoReplyEnabled === true && current.killSwitch) {
+        helpers.sendJson(res, 400, {
+          error:
+            'No se pueden activar respuestas automáticas mientras el Kill Switch de Etapa 5 esté encendido.',
+        });
+        return true;
+      }
+
+      const patch: Record<string, unknown> = {};
+      if (typeof body.autoReplyEnabled === 'boolean') {
+        patch.autoReplyEnabled = body.autoReplyEnabled;
+      }
+      if (body.policy && typeof body.policy === 'object') {
+        const mergedPolicy = autoReplyPolicySchema.parse({
+          ...current.autoReplyPolicy,
+          ...(body.policy as Record<string, unknown>),
+        });
+        patch.autoReplyPolicy = mergedPolicy;
+      }
+
+      const saved = await store.saveConfig(patch);
+      const status = await autoReplyExecutor.getPolicyStatus();
+      helpers.sendJson(res, 200, { config: saved, status });
+      return true;
+    }
+
+    if (method === 'POST' && pathname === '/api/intelligence/auto-reply/run') {
+      const body = await helpers.readJsonBody(req);
+      const dryRun = body.dryRun !== false;
+      const result = await autoReplyExecutor.runCycle({ dryRun });
+      const [comments, status] = await Promise.all([
+        buildCommentsPayload(commentStore),
+        autoReplyExecutor.getPolicyStatus(),
+      ]);
+      helpers.sendJson(res, 200, { result, comments, status });
       return true;
     }
 

@@ -11,6 +11,7 @@ import {
   Sparkles,
   XCircle,
 } from 'lucide-react';
+import { AutoReplyPolicyCard } from './AutoReplyPolicyCard';
 
 interface CommentCategoryMeta {
   code: string;
@@ -390,6 +391,14 @@ export const CommentsPanel: React.FC<{ killSwitch: boolean }> = ({ killSwitch })
           </div>
         ) : null}
       </div>
+
+      {/* Stage 5H Controlled Auto-Reply Policy Card */}
+      <AutoReplyPolicyCard
+        killSwitch={killSwitch}
+        onCommentsChanged={() => {
+          void loadComments();
+        }}
+      />
 
       {/* Interactive classifier tester */}
       <div className="intel-card">

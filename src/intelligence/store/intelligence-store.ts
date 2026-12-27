@@ -69,6 +69,10 @@ export class IntelligenceStore {
     const merged = intelligenceConfigSchema.parse({
       ...current,
       ...patch,
+      autoReplyPolicy: {
+        ...current.autoReplyPolicy,
+        ...(patch.autoReplyPolicy ?? {}),
+      },
       syncPolicy: {
         ...current.syncPolicy,
         ...(patch.syncPolicy ?? {}),
@@ -84,6 +88,7 @@ export class IntelligenceStore {
       adapterMode: merged.adapterMode,
       killSwitch: merged.killSwitch,
       autoReplyEnabled: merged.autoReplyEnabled,
+      autoReplyCategories: merged.autoReplyPolicy.enabledCategories,
     });
     return merged;
   }

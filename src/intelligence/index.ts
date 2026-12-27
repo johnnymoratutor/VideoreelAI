@@ -24,3 +24,4 @@ export * from './community/comment-sync';
 export * from './community/reply-drafter';
 export * from './community/reply-publisher';
 export * from './community/approval-service';
+export * from './community/auto-reply-policy';
