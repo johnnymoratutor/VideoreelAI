@@ -21,6 +21,7 @@ import {
   Unlock,
   Upload,
   Volume2,
+  PlaySquare,
 } from 'lucide-react';
 import {
   SUPPORTED_TARGET_DURATIONS,
@@ -59,6 +60,7 @@ import { brandConfig } from '../remotion/theme/brand';
 import { VISUAL_STYLE_LIST } from '../remotion/theme/visual-styles';
 import { AutomationDashboard } from './components/automation/AutomationDashboard';
 import { IntelligenceDashboard } from './components/intelligence/IntelligenceDashboard';
+import { YouTubeDashboard } from './components/youtube/YouTubeDashboard';
 import {
   PreProductionWorkspace,
   type AnimaticExportState,
@@ -71,7 +73,8 @@ type CenterTab =
   | 'editor'
   | 'assets'
   | 'automation'
-  | 'intelligence';
+  | 'intelligence'
+  | 'youtube';
 type PreviewMode = 'production' | 'animatic';
 
 interface ExportStatus {
@@ -723,6 +726,13 @@ export const App: React.FC = () => {
             >
               <BarChart3 size={14} /> Analítica IG
             </button>
+            <button
+              type="button"
+              className={`tab ${activeTab === 'youtube' ? 'active' : ''}`}
+              onClick={() => setActiveTab('youtube')}
+            >
+              <PlaySquare size={14} /> YouTube Shorts
+            </button>
           </div>
 
           <div style={{ fontSize: 12, color: '#94a3b8' }}>{statusNote}</div>
@@ -734,6 +744,8 @@ export const App: React.FC = () => {
           ) : null}
 
           {activeTab === 'intelligence' ? <IntelligenceDashboard /> : null}
+
+          {activeTab === 'youtube' ? <YouTubeDashboard /> : null}
 
           {activeTab === 'preprod' ? (
             <PreProductionWorkspace

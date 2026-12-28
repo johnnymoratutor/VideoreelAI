@@ -37,6 +37,7 @@ import {
 import { AutomationStore } from '../automation/queue/store';
 import { CATEGORY_LABELS } from '../automation/schema/automation.schema';
 import { handleIntelligenceRequest } from './intelligence-routes';
+import { handleYouTubeRequest } from './youtube-routes';
 
 interface ExportJobState {
   jobId: string;
@@ -139,7 +140,7 @@ async function listSavedProjects() {
 }
 
 export function createStudioApiServer(
-  options: { intelligenceDataDir?: string } = {},
+  options: { intelligenceDataDir?: string; youtubeDataDir?: string } = {},
 ): http.Server {
   return http.createServer(async (req, res) => {
     try {
@@ -786,6 +787,24 @@ export function createStudioApiServer(
           pathname,
           { sendJson, readJsonBody },
           { dataDir: options.intelligenceDataDir },
+        )
+      ) {
+        return;
+      }
+
+      // =========================================================================
+      // STAGE 6: YOUTUBE SHORTS DISTRIBUTION & ANALYTICS (ISOLATED FROM 4 & 5)
+      // =========================================================================
+      if (
+        await handleYouTubeRequest(
+          req,
+          res,
+          pathname,
+          { sendJson, readJsonBody },
+          {
+            dataDir: options.youtubeDataDir,
+            stage5DataDir: options.intelligenceDataDir,
+          },
         )
       ) {
         return;

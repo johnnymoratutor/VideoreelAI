@@ -31,3 +31,6 @@ public/audio/*.wav
 
 # Stage 5 runtime analytics & community data
 data/stage5/
+
+# Stage 6 YouTube Shorts runtime queue, history & analytics
+data/youtube/
