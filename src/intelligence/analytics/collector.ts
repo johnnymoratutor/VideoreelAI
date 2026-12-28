@@ -230,7 +230,9 @@ export class AnalyticsCollector {
       }
 
       try {
-        rateLimiter.acquire();
+        if (!adapter.isCachedInsight?.(remote.igMediaId)) {
+          rateLimiter.acquire();
+        }
         const { result: rawInsights } = await executeWithRetry(
           () => adapter.fetchMediaInsights(remote),
           {
@@ -311,7 +313,9 @@ export class AnalyticsCollector {
       const lastAccountAt = accountHistory.at(-1)?.capturedAt;
       if (shouldSyncAccount(lastAccountAt, nowDate, config.syncPolicy, Boolean(params.force))) {
         try {
-          rateLimiter.acquire();
+          if (!adapter.isCachedInsight?.()) {
+            rateLimiter.acquire();
+          }
           const { result: rawAcc } = await executeWithRetry(
             () => adapter.fetchAccountInsights(),
             {

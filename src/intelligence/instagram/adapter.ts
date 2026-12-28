@@ -53,4 +53,6 @@ export interface InstagramAnalyticsAdapter {
   listMedia(limit: number): Promise<{ items: RemoteInstagramMedia[]; apiCallsUsed: number }>;
   fetchMediaInsights(media: RemoteInstagramMedia): Promise<RawMediaInsightsResult>;
   fetchAccountInsights(): Promise<RawAccountInsightsResult>;
+  /** Returns true when insights were already fetched in-band by listMedia (zero extra HTTP calls) */
+  isCachedInsight?(igMediaId?: string): boolean;
 }
