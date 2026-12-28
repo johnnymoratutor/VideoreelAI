@@ -99,9 +99,14 @@ export class YouTubeOAuthTokenManager {
     creds: YouTubeOAuthCredentials = {},
     fetchFn: YouTubeFetchLike = fetch as unknown as YouTubeFetchLike,
   ) {
-    this.clientId = creds.clientId ?? process.env.YOUTUBE_CLIENT_ID;
-    this.clientSecret = creds.clientSecret ?? process.env.YOUTUBE_CLIENT_SECRET;
-    this.refreshToken = creds.refreshToken ?? process.env.YOUTUBE_REFRESH_TOKEN;
+    let cid = (creds.clientId ?? process.env.YOUTUBE_CLIENT_ID)?.trim();
+    let csec = (creds.clientSecret ?? process.env.YOUTUBE_CLIENT_SECRET)?.trim();
+    if (cid?.startsWith('GOCSPX-') && csec?.endsWith('.apps.googleusercontent.com')) {
+      [cid, csec] = [csec, cid];
+    }
+    this.clientId = cid;
+    this.clientSecret = csec;
+    this.refreshToken = (creds.refreshToken ?? process.env.YOUTUBE_REFRESH_TOKEN)?.trim();
     this.fetchFn = fetchFn;
   }
 

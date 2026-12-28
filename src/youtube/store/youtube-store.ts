@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import { appendFile, mkdir, readdir, readFile, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -62,7 +63,7 @@ export class YouTubeStore {
 
   private async writeJsonAtomic(filePath: string, data: unknown): Promise<void> {
     await this.ensureDir();
-    const tmpPath = `${filePath}.tmp-${process.pid}-${Date.now()}`;
+    const tmpPath = `${filePath}.tmp-${process.pid}-${randomUUID()}`;
     await writeFile(tmpPath, JSON.stringify(data, null, 2) + '\n', 'utf-8');
     await rename(tmpPath, filePath);
   }
